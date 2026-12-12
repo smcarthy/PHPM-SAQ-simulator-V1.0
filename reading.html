@@ -6,11 +6,13 @@
     <title>Foundational Reading | PHPM Exam Hub</title>
     <link rel="stylesheet" href="style.css" />
     <!-- Bump the Reading Room asset versions together when the template or data format changes. -->
-    <link rel="stylesheet" href="reading.css?v=3" />
+    <link rel="stylesheet" href="reading.css?v=4" />
     <link rel="preload" as="image" href="assets/reading/library.webp" />
+    <link rel="stylesheet" href="banner-motion.css?v=4" />
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
-    <script src="phpm-topics.js?v=3" defer></script>
-    <script src="reading.js?v=3" defer></script>
+    <script src="phpm-topics.js?v=4" defer></script>
+    <script src="reading.js?v=4" defer></script>
+    <script src="banner-motion.js?v=4" defer></script>
   </head>
   <body>
     <a href="#collection" class="skip">Skip to reading collection</a>
@@ -30,6 +32,12 @@
     </header>
     <main>
       <section class="library-hero" aria-labelledby="title">
+        <div class="library-art" aria-hidden="true">
+          <div class="library-scene">
+            <img src="assets/reading/library.webp" width="1774" height="887" alt="" />
+            <canvas width="830" height="640" hidden></canvas>
+          </div>
+        </div>
         <div class="wrap">
           <p class="eyebrow"><svg aria-hidden="true"><use href="#open-book"/></svg> Foundational reading</p>
           <h1 id="title">The PHPM<br />Reading Room</h1>
@@ -38,6 +46,7 @@
             <svg aria-hidden="true"><use href="#info"/></svg> Getting the most out of the Reading Room
           </button>
         </div>
+        <button class="banner-toggle" type="button" aria-label="Pause banner animation" hidden></button>
       </section>
 
       <div class="wrap shelves" id="collection" tabindex="-1">

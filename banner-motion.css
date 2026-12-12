@@ -1,0 +1,35 @@
+/* Over the art, clear of the headline and reading controls. */
+.banner-toggle {
+  position: absolute;
+  bottom: 14px;
+  right: 16px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  color: white;
+  background: rgb(12 41 53 / 76%);
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.banner-toggle:hover { background: #10394a; }
+.banner-toggle:focus-visible { outline: 3px solid white; outline-offset: 2px; box-shadow: 0 0 0 6px #123849; }
+.banner-toggle::before {
+  content: "";
+  width: 4px;
+  height: 13px;
+  border-inline: 3px solid;
+}
+.banner-toggle.paused::before {
+  width: 0;
+  height: 0;
+  margin-left: 3px;
+  border: solid transparent;
+  border-width: 7px 0 7px 11px;
+  border-left-color: currentColor;
+}
+@media (max-width: 700px) {
+  .banner-toggle { bottom: 8px; right: 8px; width: 34px; height: 34px; }
+}

@@ -24,7 +24,6 @@
     <g id="grove">
       <use href="#pine" transform="translate(0 14) scale(.6)"/><use href="#pine" transform="translate(19) scale(.8)"/><use href="#pine" transform="translate(36 22) scale(.56)"/><use href="#pine" transform="translate(51 8) scale(.68)"/><use href="#pine" transform="translate(66 32) scale(.48)"/>
     </g>
-    <path id="bird" d="M0 0Q8 0 12 6Q16-2 27-2Q17 1 13 10H11Q8 3 0 0" fill="#25607a"/>
     <g id="wing">
       <path d="M2 0h45l8 15H-6z" fill="#29878b"/><path d="M-5 15h59v22H-5z" fill="#366e83"/>
       <path d="M-4 18h57v18H-4z" fill="url(#windows)"/>
@@ -37,14 +36,17 @@
   <path fill="url(#mist)" d="M0 0h860v350H0z"/>
   <circle cx="593" cy="131" r="91" fill="#ffebba" opacity=".43"/>
   <circle cx="593" cy="131" r="72" fill="#ffdb91"/>
-  <g fill="#fff" opacity=".85">
+  <g id="clouds" fill="#fff" opacity=".85">
     <path d="M275 92h162q-17-6-38-5-17-19-36-8-28-37-53 1-18-1-35 12"/>
-    <path d="M541 102h95q-6-5-19-5-9-16-26-7-12-6-27 8zM636 74h136q-21-8-37-7-27-31-47-4-21-1-25 7z"/>
+    <path d="M541 102h95q-6-5-19-5-9-16-26-7-12-6-27 8z"/>
+    <path d="M636 74h136q-21-8-37-7-27-31-47-4-21-1-25 7z"/>
     <path d="M179 128h153q-20-7-40-7-12-20-34-13-24-23-47 10-19-2-32 10"/>
   </g>
-  <use href="#bird" transform="translate(397 61) scale(.7) rotate(-8)"/>
-  <use href="#bird" transform="translate(360 43) scale(.9) rotate(-5)"/>
-  <use href="#bird" transform="translate(346 66) scale(.55) rotate(7)"/>
+  <g id="gulls" fill="#25607a">
+    <path transform="translate(397 61) scale(.7) rotate(-8)" d="M0 0Q8 0 12 6Q16-2 27-2Q17 1 13 10H11Q8 3 0 0"/>
+    <path transform="translate(360 43) scale(.9) rotate(-5)" d="M0 0Q8 0 12 6Q16-2 27-2Q17 1 13 10H11Q8 3 0 0"/>
+    <path transform="translate(346 66) scale(.55) rotate(7)" d="M0 0Q8 0 12 6Q16-2 27-2Q17 1 13 10H11Q8 3 0 0"/>
+  </g>
   <path fill="#afd5e1" d="m20 240 187-85 29 11 49-33 47 24 20-7 45 33 68-43 36 13 62-36 59 42 60-57 35 24 102-65 41 24v190H0z"/>
   <path fill="url(#rock)" d="m88 220 87-62 31 16 87-65 14 14 14 3 34 32 25-9 72 66 133-30 108-54 28 7 59-59 16 13 12-5 52 42v139H88z"/>
   <path fill="#f4fbfc" d="m206 174 87-65 14 14 14 3 34 32-33-15-13-11-3 8-10-7 4 17-17-17-29 21 7-12zm55-32-20 24 8-17zm126 38-33-22 26-9 32 31-31-19zM721 138l59-59 16 13 12-5 52 42-46-25-4 8-22-12 7 16-18-17-18 23 3-12z"/>
@@ -77,12 +79,20 @@
   <path fill="#3b8890" d="M180 249c7-17 63-23 81-16q18-11 39-4l37 15q53-10 80-1l80 3q56-2 96-14 49-18 102-5l165-6v38z"/>
   <path fill="url(#water)" d="M0 248h860v102H0z"/>
   <path fill="#d2eeed" d="M221 248h416l-113 6 55 3-91 2 18 2-124 4 86 2-228 6-25-16z"/>
-  <path fill="#fff1c8" d="m550 248 90 1-30 3 21 1-81 3 44-4zm-9 12h50l-65 3zm32 7 47-1-42 4h-23z"/>
+  <path id="sunlight" fill="#fff1c8" d="m550 248 90 1-30 3 21 1-81 3 44-4zm-9 12h50l-65 3zm32 7 47-1-42 4h-23z"/>
   <path fill="#3b90aa" opacity=".38" d="m354 248 80 1-59 3zm84 1h25l-14 5 10 1-17 2 6 2-15 2 19 1-15 5 13 3-3 35-5-29-10-5 5-5-6-5 11-7zm28 15 44-2-26 4z"/>
-  <g stroke="#edf9f9" stroke-width="2" stroke-linecap="round" opacity=".86">
-    <path d="M314 273h69m-4 11h112m-59-17h59m-86 38h43m-70 19h68m22-9h85m-10-35h103m-49 11h44m-139-16h19M290 295h60m274 7h62M215 278h71m36-15h22m287-8h30"/>
+  <g id="ripples" stroke="#edf9f9" stroke-width="2" stroke-linecap="round" opacity=".86">
+    <path d="M314 273h69m-4 11h112m-59-17h59"/>
+    <path d="M405 305h43m-70 19h68m22-9h85"/>
+    <path d="M543 280h103m-49 11h44m-139-16h19"/>
+    <path d="M290 295h60m274 7h62M215 278h71m36-15h22m287-8h30"/>
   </g>
-  <g transform="translate(520 265)">
+  <g id="glints" opacity="0" stroke-linecap="round" fill="none">
+    <path stroke="#fff7d4" stroke-width="2.3" d="M557 258h45m-59 8h19m-22 5h34m-30 15h21m16 9h12"/>
+    <path stroke="#e6fcff" stroke-width="1.8" d="M318 287h23m39-22h30m35 30h40m111 14h37m-135 13h36m-144-9h17m-79 16h50"/>
+    <path stroke="#347990" stroke-width="1.6" d="M425 272h45m-38 15h22m-18 5h19m-26 9h14m8-23h23"/>
+  </g>
+  <g id="sailboat" transform="translate(520 265)">
     <path fill="#fffcf0" d="M0 0v34h-24zM3 7l12 27H3z"/>
     <path fill="#397086" d="M-26 36h45l-6 6h-33z"/><path fill="#ffe5b8" d="M-10 34 0 0v34z"/>
     <path fill="#428fab" d="m-21 45 35 1-15 2 8 2-15 3-10-1 10-3z"/>
