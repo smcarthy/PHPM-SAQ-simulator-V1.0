@@ -19,7 +19,12 @@ async function scene(page) {
     }
     const svg = document.querySelector('.shore-art').contentDocument;
     const position = id => svg.querySelector('#' + id + ' path').getAttribute('transform');
-    return { clouds: position('clouds'), birds: position('gulls'), water: position('ripples') };
+    return {
+      clouds: position('clouds'), birds: position('gulls'), water: position('ripples'),
+      flag: svg.querySelector('#flag-cloth').getAttribute('d'),
+      leaf: svg.querySelector('#flag-leaf').getAttribute('transform'),
+      pines: svg.querySelector('g > use[href="#pine"]:last-child').getAttribute('transform')
+    };
   });
 }
 
@@ -85,4 +90,36 @@ test('pausing one banner also pauses the other in the same tab', async ({ page }
   await page.locator('.site-tabs').getByText('Public Health News').click();
   await expect(page.getByRole('button', { name: 'Play banner animation' })).toBeVisible();
   await expectStill(page);
+});
+
+test('the cat lifts its head briefly and settles back down once a minute', async ({ page }) => {
+  const start = new Date('2026-01-01T10:00:00Z');
+  await page.clock.install({ time: start });
+  await page.clock.pauseAt(new Date(start.getTime() + 1000));
+  await page.goto('reading.html');
+  await expect(page.locator('.banner-toggle')).toBeInViewport();
+
+  // Check a patch of empty chair above the left ear, clear of the breathing
+  // shoulder. Only the raised head should paint over it.
+  const headRaised = () => page.locator('.library-scene canvas').evaluate(canvas => {
+    const pixels = canvas.getContext('2d').getImageData(638, 535, 8, 8).data;
+    return pixels.some((value, i) => i % 4 === 3 && value > 200);
+  });
+  await page.clock.runFor(5000);
+  expect(await headRaised()).toBe(false);
+  await page.clock.runFor(4000);
+  expect(await headRaised()).toBe(true);
+  const toggle = page.locator('.banner-toggle');
+  await toggle.evaluate(button => button.click());
+  await page.clock.runFor(6000);
+  expect(await headRaised()).toBe(true);
+  await toggle.evaluate(button => button.click());
+  await page.clock.runFor(5000);
+  expect(await headRaised()).toBe(false);
+  await page.clock.runFor(50000);
+  expect(await headRaised()).toBe(false);
+  await page.clock.runFor(5000);
+  expect(await headRaised()).toBe(true);
+  await page.clock.runFor(5000);
+  expect(await headRaised()).toBe(false);
 });

@@ -5,6 +5,46 @@
   if (!toggle) return;
   const { sin, cos, PI } = Math;
 
+  // The same breeze lifts the fly of the flag and bends the treetops.
+  function waterfrontWind(svg) {
+    const cloth = svg.querySelector('#flag-cloth');
+    const field = svg.querySelector('#flag-field');
+    const leaf = svg.querySelector('#flag-leaf');
+    if (!cloth || !field || !leaf) return () => {};
+    const trees = Array.from(svg.querySelectorAll('use[href="#pine"]'), tree => ({
+      tree, rest: tree.getAttribute('transform')
+    }));
+
+    return time => {
+      const breeze = .58 + .25 * sin(time * 1.08) + .17 * sin(time * 1.81);
+      trees.forEach(({ tree, rest }, i) => {
+        // Local pine coordinates run from the tip at y=0 to the roots at 102.
+        const gust = .011 * breeze + .009 * sin(time * 1.08 - i * .53) +
+          .003 * sin(time * 2.36 + i * 1.7);
+        tree.setAttribute('transform', `${rest} matrix(1 0 ${-gust} 1 ${102 * gust} 0)`);
+      });
+
+      // A travelling fold, anchored along the pole. The red and white
+      // sections share the same cloth edge so no gaps can open between them.
+      const phase = time * 3.25 + .6 * sin(time * .93);
+      const wave = x => (x / 24) * ((1.3 + breeze) * sin(phase - x * .27) +
+        .48 * sin(phase * 1.72 - x * .48));
+      const width = 1 - .028 * sin(phase - .5);
+      function strip(start, end) {
+        const point = x => `${634.5 + width * x} ${92 + wave(x)}`;
+        let path = 'M' + point(start);
+        for (let x = start; x < end; x += 3) path += ' L' + point(x + 3);
+        path += ' v12';
+        for (let x = end - 3; x >= start; x -= 3) path += ` L${634.5 + width * x} ${104 + wave(x)}`;
+        return path + 'Z';
+      }
+      cloth.setAttribute('d', strip(0, 24));
+      field.setAttribute('d', strip(6, 18));
+      const tilt = (wave(14) - wave(10)) * 11;
+      leaf.setAttribute('transform', `translate(${634.5 + width * 12} ${98 + wave(12)}) rotate(${tilt})`);
+    };
+  }
+
   // Animate the illustration itself so the trees, skyline and shoreline occlude
   // the moving elements in the same order as the static artwork.
   function shoreScene(svg) {
@@ -15,10 +55,12 @@
     const sun = svg.querySelector('#sunlight');
     const boat = svg.querySelector('#sailboat');
     if (!glints || !sun || !boat) return null;
+    const wind = waterfrontWind(svg);
     const formation = [[397, 61, .7, -8], [360, 43, .9, -5], [346, 66, .55, 7]];
     const move = (node, x, y) => node.setAttribute('transform', 'translate(' + x + ' ' + y + ')');
 
     return time => {
+      wind(time);
       if (time === 0) glints.setAttribute('opacity', '1');
       clouds.forEach((cloud, i) => {
         const phase = time * (.061 + i * .009) + i * .41;
@@ -57,6 +99,122 @@
       }
       move(sun, 3 * sin(time * 1.45), .55 + .55 * cos(time * 1.45));
       move(boat, 520 + 1.2 * cos(time * .73), 265 + 1.05 * sin(time * 1.45));
+    };
+  }
+
+  // Local coordinates start at (1330, 490) in the painting. The cat's head
+  // pivots above a tucked chest, with the tail still curled in front.
+  function curiousCat(ctx, painting) {
+    const head = new Path2D(
+      'M26 72Q32 74 42 75Q52 65 68 65L65 64Q75 62 81 64Q87 56 91 54Q94 58 94 79' +
+      'Q105 86 102 99L104 98L101 103L104 102Q101 108 94 111L95 112' +
+      'Q89 119 78 122Q68 124 57 122L46 120Q32 116 31 106L29 105L31 104' +
+      'L29 100L31 101L30 95L32 96L28 87L30 88Z');
+    const chest = new Path2D(
+      'M42 75L78 57L94 47Q108 74 113 114Q98 113 90 119Q80 125 55 122L33 124' +
+      'Q37 119 35 113L37 114Q32 95 42 75Z');
+    const chair = new Path2D('M24 70L46 75L50 119L33 124L31 129L18 130L18 108L28 108Z');
+    const ease = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
+
+    // The eyelids open before the chin lifts. The irises track the window.
+    function eye(x, y, angle, open, gaze) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(angle);
+      ctx.beginPath();
+      ctx.moveTo(-7.8, 0);
+      ctx.quadraticCurveTo(0, -1 - 9 * open, 7.8, 0);
+      ctx.quadraticCurveTo(0, -1 + 10 * open, -7.8, 0);
+      ctx.closePath();
+      const iris = ctx.createLinearGradient(0, -5, 0, 5);
+      iris.addColorStop(0, '#4e471b');
+      iris.addColorStop(.72, '#c1b555');
+      iris.addColorStop(1, '#f1cb6d');
+      ctx.fillStyle = iris;
+      ctx.fill();
+      ctx.lineWidth = 1.6;
+      ctx.strokeStyle = '#492413';
+      ctx.stroke();
+      ctx.clip();
+      ctx.translate(-1.7 * gaze, -1.45 * gaze);
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 3.8, 5.4, 0, 0, PI * 2);
+      ctx.fillStyle = '#221a11';
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(-1.5, -1.5, 1.25, 0, PI * 2);
+      ctx.fillStyle = '#fff8d5';
+      ctx.fill();
+      ctx.restore();
+    }
+
+    return time => {
+      // First glance after seven visible seconds, then one per minute.
+      const firstGlance = 7;
+      const t = (time + 60 - firstGlance) % 60;
+      if (t > 5.4) return;
+      const lift = ease((t - .35) / 1.1) * ease((5.4 - t) / 1.45);
+      const gaze = ease((t - .8) / .95) * ease((4.65 - t) / .95);
+      const blink = ease(Math.abs(t - 3.14) / .19);
+      const open = ease(t / .5) * ease((4.85 - t) / .8) * blink;
+      ctx.save();
+      ctx.translate(1330, 490);
+
+      if (lift > 0) {
+        // Reveal matching upholstery and striped shoulder fur under the jaw.
+        ctx.save();
+        ctx.globalAlpha = ease(lift * 7);
+        ctx.clip(chair);
+        ctx.drawImage(painting, 1332, 560, 19, 60, 18, 70, 35, 60);
+        ctx.restore();
+        ctx.save();
+        ctx.globalAlpha = ease(lift * 7);
+        ctx.clip(chest);
+        ctx.drawImage(painting, 1431, 533, 61, 36, 30, 46, 85, 79);
+        const shadow = ctx.createRadialGradient(64, 78, 8, 73, 85, 46);
+        shadow.addColorStop(0, '#341709ee');
+        shadow.addColorStop(.5, '#531c06b0');
+        shadow.addColorStop(1, '#4e140500');
+        ctx.fillStyle = shadow;
+        ctx.fillRect(32, 47, 82, 78);
+        ctx.restore();
+      }
+
+      ctx.translate(68 - 5.5 * lift, 98 - 30 * lift - 2 * gaze);
+      ctx.rotate(.32 * lift - .095 * gaze);
+      ctx.translate(-68, -98);
+      if (lift > 0) {
+        ctx.save();
+        ctx.globalAlpha = ease(lift * 4);
+        const chin = ctx.createLinearGradient(75, 120, 77, 129);
+        chin.addColorStop(0, '#ffebc7');
+        chin.addColorStop(.38, '#f8d69a');
+        chin.addColorStop(1, '#9c5124');
+        ctx.fillStyle = chin;
+        ctx.fill(new Path2D('M50 115Q61 129 73 128L72 127Q85 127 94 110Z'));
+        ctx.restore();
+        ctx.save();
+        ctx.clip(head);
+        ctx.drawImage(painting, 1355, 542, 80, 74, 25, 52, 80, 74);
+        ctx.restore();
+        ctx.globalAlpha = ease(lift * 7);
+        ctx.strokeStyle = 'rgba(255,237,190,.62)';
+        ctx.lineWidth = .55;
+        for (const side of [-1, 1]) {
+          for (let i = 0; i < 3; i++) {
+            ctx.beginPath();
+            ctx.moveTo(74 + 13 * side, 117 + i);
+            ctx.quadraticCurveTo(74 + 37 * side, 112 - 5 * side + i * 3,
+              74 + 52 * side, 108 - 9 * side + i * 6);
+            ctx.stroke();
+          }
+        }
+      }
+      if (open > 0) {
+        eye(58, 107.5, .21, open, gaze);
+        eye(86, 100, -.59, open, gaze);
+      }
+      ctx.restore();
     };
   }
 
@@ -133,8 +291,10 @@
       ctx.restore();
     }
 
+    const glance = curiousCat(ctx, painting);
+
     // Lift just the fur over the rib cage. Feather the edges into the
-    // resting shoulder, keeping the face, paws, chair and tail stationary.
+    // resting shoulder, independently of the glance towards the window.
     const fur = document.createElement('canvas');
     fur.width = 160;
     fur.height = 92;
@@ -157,6 +317,7 @@
       const phase = time * 2 * PI / 3.65 + .14 * sin(time * .76);
       const breath = (.5 - .5 * cos(phase + .33 * (1 - cos(phase)))) * (6.3 + .6 * sin(time));
       ctx.drawImage(fur, 1376 + .45 * breath, 508 - breath);
+      glance(time);
     };
   }
 
