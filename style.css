@@ -4325,3 +4325,13 @@ button:disabled, .open-gpt-btn-disabled { cursor: not-allowed; opacity: 0.6; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Keep the four main destinations together on phones and narrow tablets. */
+@media (max-width: 760px) {
+  .site-tabs:not(.is-hidden) {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tab-link { display: grid; place-items: center; overflow-wrap: anywhere; }
+}
