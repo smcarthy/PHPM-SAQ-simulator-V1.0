@@ -224,9 +224,9 @@ test('returning readers see the matching cards even with the previous assets cac
   await page.goto('/reading.html');
   const version = new URL((await data).url()).searchParams.get('v');
   expect(version).toBeTruthy();
-  const versions = await page.locator('script[src], link[href*="reading.css"]').evaluateAll(nodes =>
+  const versions = await page.locator('script[src], link[href*="reading.css"], link[href*="banner-motion.css"]').evaluateAll(nodes =>
     nodes.map(el => new URL(el.src || el.href).searchParams.get('v')));
-  expect(versions).toEqual([version, version, version]);
+  expect(versions).toEqual(Array(5).fill(version));
   const heading = 'Getting the most out of the Reading Room';
   await page.getByRole('button', { name: heading }).click();
   await expect(page.getByRole('dialog', { name: heading })).toBeVisible();

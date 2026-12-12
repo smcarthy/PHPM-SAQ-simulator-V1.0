@@ -33,13 +33,24 @@ h1, h2, article h3 { font-family: var(--serif); letter-spacing: -.03em; }
   background: linear-gradient(110deg, #fff8eb, #faebd1 65%);
   border-bottom: 1px solid #e4d8c5;
 }
-.library-hero::before {
+.library-art {
   position: absolute;
-  content: "";
   inset: 0 0 0 auto;
   width: min(65%, 1160px);
-  background: url("assets/reading/library.webp") center 61% / cover no-repeat;
+  container-type: size;
+  overflow: hidden;
+  pointer-events: none;
   mask-image: linear-gradient(to right, transparent 0%, #0003 10%, #000 28%);
+}
+/* Keep the painting and the animated details on the very same crop. */
+.library-scene {
+  position: absolute; width: 100%; width: max(100%, 200cqh);
+  left: 50%; top: 61%; transform: translate(-50%, -61%);
+}
+.library-scene img { width: 100%; height: auto; display: block; }
+.library-scene canvas {
+  position: absolute; top: 0; left: calc(730 / 1774 * 100%);
+  width: calc(830 / 1774 * 100%); height: auto;
 }
 .library-hero .wrap { position: relative; padding-block: 35px 25px; }
 .eyebrow { display: flex; align-items: center; gap: 10px; font-size: .765rem; letter-spacing: .155em; font-weight: 700; text-transform: uppercase; color: #884d1c; }
@@ -169,7 +180,8 @@ footer { font-size: .85rem; line-height: 1.7; color: var(--muted); padding: 24px
   .library-header .site-header-inner { grid-template-columns: 1fr; gap: 12px; }
   .library-hero .wrap { padding-block: 25px 16px; }
   .intro { font-size: .96rem; width: 45%; }
-  .library-hero::before { width: 60%; background-position: 58% 58%; }
+  .library-art { width: 60%; }
+  .library-scene { left: 70%; top: 58%; transform: translate(-70%, -58%); }
   .shelves { grid-template-columns: 1fr; gap: 18px; padding-block: 22px 36px; }
   .collection { grid-column: 1; }
   aside { padding: 0; border: 0; background: transparent; }
@@ -183,9 +195,9 @@ footer { font-size: .85rem; line-height: 1.7; color: var(--muted); padding: 24px
   .library-header .site-brand-mark { width: 36px; height: 36px; flex-basis: 36px; }
   .library-header .site-branding { font-size: 1.23rem; gap: 8px; }
   .library-hero .wrap { padding: 23px 0 48vw; }
-  .library-hero::before {
+  .library-scene { width: 114%; left: 100%; top: 64%; transform: translate(-100%, -64%); }
+  .library-art {
     width: 100%; height: 48vw; inset: auto 0 0;
-    background-size: 114% auto; background-position: right 64%;
     mask-image: linear-gradient(transparent, black 22%);
   }
   .library-hero { background: linear-gradient(#fffaef, #ffe8c6); }

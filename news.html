@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Canadian Public Health News | PHPM Exam Hub</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="news.css" />
+    <link rel="stylesheet" href="news.css?v=5" />
+    <link rel="stylesheet" href="banner-motion.css?v=5" />
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
     <script src="news.js" defer></script>
+    <script src="banner-motion.js?v=5" defer></script>
   </head>
   <body>
     <a href="#updates" class="skip">Skip to updates</a>
@@ -27,6 +29,9 @@
     </header>
     <main>
       <section class="briefing" aria-labelledby="headline">
+        <object class="shore-art" type="image/svg+xml" data="assets/news/shore.svg?v=5" aria-hidden="true" tabindex="-1" inert>
+          <img src="assets/news/shore.svg" alt="" />
+        </object>
         <div class="wrap">
           <p class="kicker">
             <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#cf4146" d="M15 30l.5-6.2-8 1.2 1.2-3L1 16l2.8-1.2-1.3-5.3 5.2 1.2L9 8l4 5-2-10 3 1.7L16 0l2.3 4.7L21 3l-2 10 4-5 1.3 2.7 5.2-1.2-1.3 5.3L31 16l-7.7 6 1.2 3-8-1.2L17 30z"/></svg>
@@ -36,6 +41,7 @@
           <p class="intro">Track the latest guidance, policy changes and population health research from Canadian public health organizations.</p>
           <p id="freshness" role="status" hidden></p>
         </div>
+        <button class="banner-toggle" type="button" aria-label="Pause banner animation" hidden></button>
       </section>
 
       <section class="wrap feed" id="updates" aria-labelledby="heading" tabindex="-1">
