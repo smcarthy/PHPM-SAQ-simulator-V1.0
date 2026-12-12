@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Decorative bookplates for the reading list, independent of the publishers' covers. -->
+  <defs>
+    <g id="trim" stroke="#ffdfa1" fill="none" stroke-width="1">
+      <path d="M14 9H103V136H14Z M17 12H100V133H17Z" opacity=".82"/>
+      <path d="M17 24q12 0 12-12M88 12q0 12 12 12M17 121q12 0 12 12m59 0q0-12 12-12"/>
+      <path d="M39 30h13m13 0h13M39 115h13m13 0h13"/>
+      <path d="m59 26 3 4-3 4-3-4zm0 85 3 4-3 4-3-4z" fill="#ffdfa1"/>
+      <path d="M1 18h8m-8 3h8m-8 102h8m-8 3h8" stroke-width="2"/>
+    </g>
+    <path id="fir" d="m0 0-4 12 2-1-4 8 4-1-6 10 5-1-7 11h9v5h2v-5h9l-7-11 5 1-6-10 4 1-4-8 2 1z" fill="#f9d58b"/>
+    <g id="leaf" stroke="#ffdfa1" stroke-width="1.3" fill="none">
+      <path d="M0 0C-13-7-18-15-17-30-3-24 2-15 0 0ZM0 0l-13-23M-6-11l-8-4m6 0v-7"/>
+    </g>
+    <path id="ray" stroke="#ffdfa1" d="M59 41v11m5-12-2 12m8-10-4 11m9-9-6 11m10-7-7 9m10-6-8 8m11-4-9 7m12-2-10 5m12 0-11 3"/>
+  </defs>
+  <symbol id="all" viewBox="0 0 110 146">
+    <use href="#trim"/><circle cx="66" cy="58" r="11" fill="#ffdb8a"/>
+    <g stroke="#ffdfa1" stroke-width="1.35" fill="none">
+      <path d="m24 75 16-16 18 18 12-10 8 6 7-4 10 12M31 73l10-8 6 8 4-2m0 12 19-16m-16 2 2-4"/>
+      <path d="M33 84h53m-59 5h38m3 0h11m-41 5h32m-25 4h14m3 0h10m-21 4h12"/>
+    </g>
+    <use href="#fir" transform="translate(31 51) scale(.88)"/><use href="#fir" transform="translate(41 65) scale(.6)"/>
+    <use href="#fir" transform="translate(86 54) scale(.96)"/><use href="#fir" transform="translate(77 72) scale(.55)"/>
+  </symbol>
+  <symbol id="health-promotion" viewBox="0 0 110 146">
+    <use href="#trim"/><path d="M59 104V51M39 97q20 12 40 0" stroke="#ffdfa1" stroke-width="2" fill="none"/>
+    <use href="#leaf" transform="translate(59 64) rotate(29) scale(.78)"/>
+    <use href="#leaf" transform="translate(59 78)"/><use href="#leaf" transform="translate(59 78) scale(-1 1)"/>
+    <use href="#leaf" transform="translate(59 95) rotate(-20)"/><use href="#leaf" transform="translate(59 95) scale(-1 1) rotate(-20)"/>
+  </symbol>
+  <symbol id="communicable" viewBox="0 0 110 146">
+    <use href="#trim"/><g fill="none" stroke="#ffdfa1" stroke-width="1.6">
+      <path d="M59 43Q46 53 33 53q0 37 26 49 26-12 26-49-13 0-26-10Z"/>
+      <path d="M59 49q-8 7-21 9 0 27 21 38 21-11 21-38-13-2-21-9Z"/>
+      <path d="M59 58v29m-3-6q-7-4 4-7t2-7q-14 0-9-5 2-2 4 0m4 19q4 3-2 6" stroke-width="2.5"/>
+    </g>
+  </symbol>
+  <symbol id="environment" viewBox="0 0 110 146">
+    <use href="#trim"/><g stroke="#ffdfa1" fill="none" stroke-width="1.5">
+      <path d="M59 40q-15 20-15 29a15 15 0 0 0 30 0q0-9-15-29ZM49 69q0 9 9 10"/>
+      <path d="M24 87q9-6 18 0t17 0 17 0 18 0M30 94q8-6 16 0t16 0 17 0l7 1M41 101q9 5 18 0t17 0"/>
+    </g>
+  </symbol>
+  <symbol id="systems" viewBox="0 0 110 146">
+    <use href="#trim"/><g stroke="#ffdfa1" fill="none" stroke-width="1.6">
+      <path d="M59 45v46M46 94h26m-32 4h38M30 56q13-7 29 0 15-7 29 0M36 54 25 76h22L36 54M82 54 71 76h22L82 54"/>
+      <path fill="#ffdfa1" d="M25 76q11 17 22 0zm46 0q11 17 22 0zM59 41l4 6-4 6-4-6z"/>
+    </g>
+  </symbol>
+  <symbol id="methods" viewBox="0 0 110 146">
+    <use href="#trim"/><g stroke="#ffdfa1" fill="none" stroke-width="1.4">
+      <circle cx="59" cy="72" r="30"/><ellipse cx="59" cy="72" rx="17" ry="30"/>
+      <path d="M59 42V102M29 72H89M35 54Q59 67 83 54M35 90Q59 77 83 90"/>
+      <path d="m36 81 14-10 13 3 19-16" stroke-width="3"/>
+    </g>
+  </symbol>
+  <symbol id="management" viewBox="0 0 110 146">
+    <use href="#trim"/><g stroke="#ffdfa1" fill="none" stroke-width="1.5">
+      <circle cx="59" cy="72" r="28"/><path d="M59 37v10m0 50v10M24 72h10m50 0h10"/>
+      <path d="M59 47 64 67 84 72 64 77 59 97 54 77 34 72 54 67Z"/>
+      <path fill="#ffdfa1" d="M59 47v25l-5-5zm0 50V72l5 5zm-25-25h25l-5 5zm50 0H59l5-5z"/>
+    </g>
+  </symbol>
+  <symbol id="emergency" viewBox="0 0 110 146">
+    <use href="#trim"/><g stroke="#ffdfa1" stroke-width="1.5" fill="none">
+      <path d="m59 41-11 13h22L59 41ZM51 55v9h16v-9M45 66h28M52 66l-5 26m19-26 5 26M24 46l22 12-22-4m70-8L72 58l22-4"/>
+      <path d="M24 95q9-6 18 0t17 0 17 0 18 0M35 102q9-6 18 0t17 0 15 0"/>
+      <path fill="#ffdfa1" d="M51 73l15-5 1 6-17 5zm-1 12 18-6 1 6-20 6z"/>
+    </g>
+  </symbol>
+  <symbol id="maternal" viewBox="0 0 110 146">
+    <use href="#trim"/><use href="#ray"/><use href="#ray" transform="translate(118 0) scale(-1 1)"/>
+    <path fill="#ffdfa1" d="M41 72a18 18 0 0 1 36 0Z"/>
+    <path fill="none" stroke="#ffdfa1" stroke-width="1.7" d="M28 73h62m-57 7q13-4 26 2 14-7 26-3M39 88q12-3 20 2 10-6 20-3M46 96q6-2 13 2 7-4 13-2"/>
+  </symbol>
+</svg>

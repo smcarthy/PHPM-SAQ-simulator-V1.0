@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Foundational Reading | PHPM Exam Hub</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="reading.css" />
+    <link rel="preload" as="image" href="assets/reading/library.webp" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <script src="phpm-topics.js" defer></script>
+    <script src="reading.js" defer></script>
+  </head>
+  <body>
+    <a href="#collection" class="skip">Skip to reading collection</a>
+    <header class="site-header library-header">
+      <div class="site-header-inner">
+        <div class="site-branding">
+          <div class="site-brand-mark" aria-hidden="true"><img src="assets/applied/medicine rod.png" alt="" /></div>
+          <span>PHPM Exam Hub</span>
+        </div>
+        <nav class="site-tabs" aria-label="PHPM simulator pages">
+          <a href="index.html" class="tab-link">Written SAQ Simulator</a>
+          <a href="applied-exam.html" class="tab-link">Applied Exam Hub</a>
+          <a href="reading.html" class="tab-link active" aria-current="page">Foundational Reading</a>
+          <a href="news.html" class="tab-link">Public Health News</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="library-hero" aria-labelledby="title">
+        <div class="wrap">
+          <p class="eyebrow"><svg aria-hidden="true"><use href="#open-book"/></svg> Foundational reading</p>
+          <h1 id="title">The PHPM<br />Reading Room</h1>
+          <p class="intro">Explore core public health readings during your rotations and revisit them with your study group before exams.</p>
+          <button id="help" type="button" aria-haspopup="dialog" hidden>
+            <svg aria-hidden="true"><use href="#info"/></svg> How to use the Reading Room
+          </button>
+        </div>
+      </section>
+
+      <div class="wrap shelves" id="collection" tabindex="-1">
+        <aside aria-label="Browse by subject" hidden>
+          <h2>Browse by subject</h2>
+          <button type="button" id="browse" aria-expanded="false" aria-controls="subjects">
+            <span></span><svg aria-hidden="true"><use href="#down"/></svg>
+          </button>
+          <div id="subjects" role="group" aria-label="Subjects"></div>
+        </aside>
+        <section class="collection" aria-labelledby="collection-title">
+          <div class="collection-head">
+            <h2 id="collection-title">Reading collection</h2>
+            <span id="count" role="status"></span>
+            <button type="button" id="saved" aria-pressed="false" hidden>
+              <svg aria-hidden="true"><use href="#bookmark"/></svg> Saved <span id="saved-count">0</span>
+            </button>
+          </div>
+          <div id="filters" role="search" hidden>
+            <label>
+              <svg aria-hidden="true"><use href="#search"/></svg>
+              <input type="search" id="query" aria-label="Search readings" placeholder="Title, publisher or keyword…" />
+            </label>
+            <label>
+              <svg aria-hidden="true"><use href="#layers"/></svg>
+              <select id="level" aria-label="Reading level">
+                <option value="">All reading levels</option>
+                <option>Essential</option>
+                <option>Recommended</option>
+                <option>Further reading</option>
+              </select>
+              <svg aria-hidden="true"><use href="#down"/></svg>
+            </label>
+          </div>
+          <div class="options-row">
+            <p id="saved-tip" hidden>Saved in this browser only.</p>
+            <button id="clear" type="button" hidden>Clear filters</button>
+          </div>
+          <noscript>Enable JavaScript to browse the collection or <a href="content/reading.json">view the reading list as text</a>.</noscript>
+          <p id="notice" role="status"></p>
+          <button type="button" id="retry" class="action" hidden>Try again</button>
+          <div id="readings"></div>
+          <button type="button" id="more" class="action" hidden>Show more readings</button>
+        </section>
+      </div>
+    </main>
+    <footer class="wrap">
+      <p>Reading levels and study questions are suggestions from the PHPM Exam Hub. Check the publisher’s site for current editions and local requirements.</p>
+      <p>This independent study resource is not affiliated with or endorsed by the Royal College or any university PHPM program.</p>
+    </footer>
+    <dialog id="guide" aria-labelledby="guide-heading">
+      <form method="dialog"><button aria-label="Close guide" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form>
+      <h2 id="guide-heading">How to use the Reading Room</h2>
+      <h3>During a core rotation</h3>
+      <p>Pick your subject and start with an <strong>Essential</strong> reading. Open its study guide for a section to focus on alongside your notes. Use the bookmark to save a reading in this browser.</p>
+      <p>Try <strong>Recommended</strong> readings for more depth or <strong>Further reading</strong> for a particular interest. The same reading may appear under several subjects.</p>
+      <h3>In the year before exams</h3>
+      <p>Agree on one reading before your study group meets. Take turns answering the discussion question without notes, then compare your reasoning with the source.</p>
+      <h3>In the final six months</h3>
+      <p>Once you’ve covered the foundations, use <a href="news.html">Public Health News</a> to find recent examples for written and oral practice.</p>
+    </dialog>
+    <template id="reading">
+      <article>
+        <div class="book" aria-hidden="true"><svg viewBox="0 0 110 146"><use/></svg></div>
+        <div class="entry">
+          <div class="metadata">
+            <span class="level"></span>
+            <span class="topic"></span>
+          </div>
+          <button type="button" class="save" aria-pressed="false">
+            <svg aria-hidden="true"><use href="#bookmark"/></svg>
+          </button>
+          <h3><a class="title" target="_blank" rel="noopener noreferrer"></a></h3>
+          <p class="citation"></p>
+          <div class="actions">
+            <a class="open" target="_blank" rel="noopener noreferrer">Open resource <svg aria-hidden="true"><use href="#external"/></svg></a>
+            <button type="button" class="expand" aria-expanded="false">Study guide <svg aria-hidden="true"><use href="#down"/></svg></button>
+          </div>
+        </div>
+        <div class="notes" hidden>
+          <h4>When to read</h4><p class="when"></p>
+          <h4>Where to start</h4><p class="focus"></p>
+          <h4>Discuss with your study group</h4><p class="question"></p>
+          <p class="also"></p>
+        </div>
+      </article>
+    </template>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="open-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+      <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+      <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+      <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.5z"/></symbol>
+      <symbol id="external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4 10 14M9 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-4"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+    </svg>
+  </body>
+</html>
