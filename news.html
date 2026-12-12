@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Canadian Public Health News | PHPM Exam Hub</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="news.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <script src="news.js" defer></script>
+  </head>
+  <body>
+    <a href="#updates" class="skip">Skip to updates</a>
+    <header class="site-header news-header">
+      <div class="site-header-inner">
+        <div class="site-branding">
+          <div class="site-brand-mark" aria-hidden="true"><img src="assets/applied/medicine rod.png" alt="" /></div>
+          <span>PHPM Exam Hub</span>
+        </div>
+        <nav class="site-tabs" aria-label="PHPM simulator pages">
+          <a href="index.html" class="tab-link">Written SAQ Simulator</a>
+          <a href="applied-exam.html" class="tab-link">Applied Exam Hub</a>
+          <a href="news.html" class="tab-link active" aria-current="page">Public Health News</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="briefing" aria-labelledby="headline">
+        <div class="wrap">
+          <p class="kicker">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#cf4146" d="M15 30l.5-6.2-8 1.2 1.2-3L1 16l2.8-1.2-1.3-5.3 5.2 1.2L9 8l4 5-2-10 3 1.7L16 0l2.3 4.7L21 3l-2 10 4-5 1.3 2.7 5.2-1.2-1.3 5.3L31 16l-7.7 6 1.2 3-8-1.2L17 30z"/></svg>
+            News &amp; hot topics
+          </p>
+          <h1 id="headline">What’s new in<br /> Canadian public health?</h1>
+          <p class="intro">Track the latest guidance, policy changes and population health research from Canadian public health organizations.</p>
+          <p id="freshness" role="status" hidden></p>
+        </div>
+      </section>
+
+      <section class="wrap feed" id="updates" aria-labelledby="heading" tabindex="-1">
+        <p id="source-warning" hidden></p>
+        <form role="search" id="filters" hidden>
+          <label class="search">
+            <svg aria-hidden="true"><use href="assets/news/icons.svg#search"/></svg>
+            <input type="search" placeholder="Search updates…" aria-label="Search updates" id="query" />
+          </label>
+          <label>
+            <svg aria-hidden="true"><use href="assets/news/icons.svg#layers"/></svg>
+            <select id="category" aria-label="Category"><option value="">All categories</option></select>
+          </label>
+          <label>
+            <svg aria-hidden="true"><use href="assets/news/icons.svg#building"/></svg>
+            <select id="source" aria-label="Source"><option value="">All sources</option></select>
+          </label>
+          <label>
+            <svg aria-hidden="true"><use href="assets/news/icons.svg#calendar"/></svg>
+            <select id="period" aria-label="Date range">
+              <option value="">All dates</option>
+              <option value="7">Last 7 days</option>
+              <option value="30">Last 30 days</option>
+              <option value="90">Last 90 days</option>
+            </select>
+          </label>
+        </form>
+        <div class="heading">
+          <h2 id="heading">Latest updates</h2>
+          <span id="count" role="status"></span>
+          <button type="button" id="reset" hidden>Clear filters</button>
+          <div class="views" role="group" aria-label="Display updates" hidden>
+            <button type="button" aria-label="Grid view" title="Grid view" aria-pressed="true">
+              <svg aria-hidden="true"><use href="assets/news/icons.svg#grid"/></svg>
+            </button>
+            <button type="button" aria-label="List view" title="List view" aria-pressed="false">
+              <svg aria-hidden="true"><use href="assets/news/icons.svg#list"/></svg>
+            </button>
+          </div>
+        </div>
+        <noscript>Enable JavaScript to view updates, or visit the official sources below.</noscript>
+        <div id="notice" role="status"></div>
+        <button type="button" class="action" id="retry" hidden>Try again</button>
+        <div id="cards"></div>
+        <button type="button" class="action" id="more" hidden>Show more updates</button>
+      </section>
+    </main>
+    <footer class="wrap">
+      <h2>About these updates</h2>
+      <p>Titles and excerpts come from the original publishers. Dates reflect publication or revision by the source. Categories are assigned by keyword and publisher. Open the original document for full context and current guidance.</p>
+      <ul>
+        <li><a href="https://www.canada.ca/en/public-health.html">Public Health Agency of Canada</a></li>
+        <li><a href="https://www.canada.ca/en/health-canada.html">Health Canada</a></li>
+        <li><a href="https://www.statcan.gc.ca/en/subjects-start/health">Statistics Canada</a></li>
+      </ul>
+      <p>PHPM Exam Hub is an independent study resource. It has no affiliation with or endorsement from the Royal College or any university PHPM program.</p>
+    </footer>
+    <template id="card">
+      <article>
+        <div class="meta">
+          <span class="tag"><svg aria-hidden="true"><use/></svg><span></span></span>
+          <span class="date"></span>
+        </div>
+        <h3><a target="_blank" rel="noopener noreferrer"></a></h3>
+        <p class="excerpt"></p>
+        <div class="byline">
+          <svg aria-hidden="true"><use href="assets/news/icons.svg#building"/></svg>
+          <div><strong></strong><span></span></div>
+          <svg class="external" aria-hidden="true"><use href="assets/news/icons.svg#external"/></svg>
+        </div>
+      </article>
+    </template>
+  </body>
+</html>
