@@ -63,7 +63,7 @@
             <label>
               <svg aria-hidden="true"><use href="#layers"/></svg>
               <select id="level" aria-label="Reading level">
-                <option value="">All reading levels</option>
+                <option value="">All readings</option>
                 <option>Essential</option>
                 <option>Recommended</option>
                 <option>Further reading</option>
@@ -84,19 +84,19 @@
       </div>
     </main>
     <footer class="wrap">
-      <p>Reading levels and study questions are suggestions from the PHPM Exam Hub. Check the publisher’s site for current editions and local requirements.</p>
+      <p>Reading priorities and practice questions are suggestions from the PHPM Exam Hub. Dates refer to the publication unless the label identifies a web page, revision or selected resource. Check the publisher’s site for current editions and local requirements.</p>
       <p>This independent study resource is not affiliated with or endorsed by the Royal College or any university PHPM program.</p>
     </footer>
     <dialog id="guide" aria-labelledby="guide-heading">
       <form method="dialog"><button aria-label="Close guide" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form>
-      <h2 id="guide-heading">How to use the Reading Room</h2>
-      <h3>During a core rotation</h3>
-      <p>Pick your subject and start with an <strong>Essential</strong> reading. Open its study guide for a section to focus on alongside your notes. Use the bookmark to save a reading in this browser.</p>
-      <p>Try <strong>Recommended</strong> readings for more depth or <strong>Further reading</strong> for a particular interest. The same reading may appear under several subjects.</p>
-      <h3>In the year before exams</h3>
-      <p>Agree on one reading before your study group meets. Take turns answering the discussion question without notes, then compare your reasoning with the source.</p>
-      <h3>In the final six months</h3>
-      <p>Once you’ve covered the foundations, use <a href="news.html">Public Health News</a> to find recent examples for written and oral practice.</p>
+      <h2 id="guide-heading">Getting the most out of the Reading Room</h2>
+      <h3>During a core PGY2/3 block</h3>
+      <p>Pick one of the nine subjects and start with an <strong>Essential</strong> reading. Open its study guide for a section to focus on alongside your notes. The goal is familiarity, not yet memorization. Some like the federal TB guidelines should be approached multiple times in your training.</p>
+      <p>Try <strong>Recommended</strong> readings for more depth or <strong>Further reading</strong> for a particular interest. The same reading may appear under different subjects given the cross-cutting nature of public health.</p>
+      <h3>In the 12-months before Royal College exam studying</h3>
+      <p>Discuss essential readings when your study group meets. Consider taking turns answering the suggest SAQ or Mock oral question without notes, then compare your reasoning process with the source material.</p>
+      <h3>In the final six months before the Royal College exams</h3>
+      <p>Once you’ve covered the foundations, use <a href="https://smcarthy.github.io/PHPM-SAQ-simulator-V1.0/news.html">Public Health News</a> to find recent examples for written and oral practice.</p>
     </dialog>
     <template id="reading">
       <article>
@@ -119,7 +119,12 @@
         <div class="notes" hidden>
           <h4>When to read</h4><p class="when"></p>
           <h4>Where to start</h4><p class="focus"></p>
-          <h4>Discuss with your study group</h4><p class="question"></p>
+          <p class="shortcut"><strong>Short on time?</strong> <a class="quick" target="_blank" rel="noopener noreferrer"></a></p>
+          <h4>Discuss with your study group</h4>
+          <div class="practice">
+            <h5>SAQ</h5><p class="saq"></p>
+            <h5>Mock oral</h5><p class="oral"></p>
+          </div>
           <p class="also"></p>
         </div>
       </article>

@@ -55,7 +55,7 @@ test('every reading has an attributed, distinct HTTPS source and a complete stud
   expect(urls.every(url => new URL(url).protocol === 'https:')).toBe(true);
   expect(await page.locator('article .title').evaluateAll(links => links.map(link => link.href))).toEqual(urls);
   expect(await page.locator('article').evaluateAll(cards => cards.every(card =>
-    ['.citation', '.when', '.focus', '.question'].every(selector => card.querySelector(selector).textContent.trim())
+    ['.citation', '.when', '.focus', '.quick', '.saq', '.oral'].every(selector => card.querySelector(selector).textContent.trim())
   ))).toBe(true);
 });
 
@@ -144,4 +144,69 @@ test('subject menu, help and expanded guides fit small screens', async ({ page }
   await page.locator('.expand').first().click();
   await expect(page.locator('.notes').first()).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+});
+
+test('revised help, citations and both forms of practice are available for each reading', async ({ page }) => {
+  await page.goto('/reading.html');
+  await expect(page.locator('#level option').first()).toHaveText('All readings');
+  await page.locator('#help').click();
+  const guide = page.getByRole('dialog');
+  await expect(guide).toHaveAccessibleName('Getting the most out of the Reading Room');
+  await expect(guide.locator('h3')).toHaveCount(3);
+  await expect(guide).toContainText('The goal is familiarity, not yet memorization.');
+  await expect(guide.getByRole('link', { name: 'Public Health News' })).toHaveAttribute('href',
+    'https://smcarthy.github.io/PHPM-SAQ-simulator-V1.0/news.html');
+  await page.keyboard.press('Escape');
+  await expect(page.locator('article')).toHaveCount(9);
+  while (await page.locator('#more').isVisible()) await page.locator('#more').click();
+  const shown = await page.locator('article').evaluateAll(nodes => nodes.map(node => ({
+    citation: node.querySelector('.citation').textContent,
+    url: node.querySelector('.quick').href,
+    saq: node.querySelector('.saq').textContent,
+    oral: node.querySelector('.oral').textContent,
+    topic: node.querySelector('.when a').hash
+  })));
+  expect(shown).toHaveLength(collection.length);
+  for (const [i, book] of collection.entries()) {
+    expect(shown[i].citation).toContain(book.publisher + ' · ' + (/\.pdf(?:$|\?)/i.test(book.url) ? 'PDF' : 'Website') + ' · ');
+    expect(shown[i].citation).toContain(String(book.year));
+    expect(book.year).toBeGreaterThan(1900);
+    expect(shown[i].url).toBe(new URL(book.quickUrl || book.url).href);
+    expect(shown[i].url).toMatch(/^https:\/\//);
+    expect(shown[i].topic).toBe('#practice-' + (book.rotation || book.subjects[0]));
+    expect(shown[i].saq).not.toBe(shown[i].oral);
+  }
+  for (const field of ['saq', 'oral']) expect(new Set(shown.map(row => row[field])).size).toBe(shown.length);
+  const charter = page.locator('article').filter({ hasText: 'Ottawa Charter for Health Promotion' }).first();
+  await charter.locator('.expand').click();
+  await expect(charter.locator('.citation')).toContainText('Website · 1986');
+  await expect(charter.locator('.saq')).toContainText(/five action areas.*alcohol/i);
+  await expect(charter.locator('.oral')).toContainText(/nicotine pouch.*teenagers.*three activities/i);
+});
+
+test('rotation links open the corresponding Start Practising card on all nine subjects', async ({ page }) => {
+  await page.goto('/reading.html');
+  await expect(page.locator('article')).toHaveCount(9);
+  const links = await page.locator('.when a').evaluateAll(nodes => nodes.map(a => ({
+    url: a.href, label: a.textContent, id: a.hash.slice(1)
+  })));
+  expect(new Set(links.map(link => link.id)).size).toBe(9);
+  await page.locator('article').nth(1).locator('.expand').click();
+  await page.locator('article').nth(1).locator('.when a').click();
+  await expect(page.locator('#practice-health-promotion')).toBeFocused();
+  await page.setViewportSize({ width: 375, height: 812 });
+  for (const { url, label, id } of links) {
+    await page.goto(url);
+    const card = page.locator('#' + id);
+    await expect(page.locator('#tab-start-practising')).toHaveAttribute('aria-selected', 'true');
+    await expect(card).toBeInViewport();
+    await expect(card).toBeFocused();
+    if (id !== 'practice-all') await expect(card.locator('.gpt-launcher-descriptor')).toContainText(label, { ignoreCase: true });
+  }
+  await page.goto('/applied-exam.html');
+  await expect(page.locator('[data-home-panel]')).toBeVisible();
+  await page.goto('/applied-exam.html#practice-methods');
+  await expect(page.locator('#practice-methods')).toBeFocused();
+  await page.goto('/applied-exam.html#practice-unknown');
+  await expect(page.locator('[data-home-panel]')).toBeVisible();
 });

@@ -603,7 +603,7 @@
       const hasUrl = Boolean(launcher.url);
 
       return `
-        <article class="applied-shared-card gpt-launcher-item" data-assistant-id="${escapeHtml(launcher.assistantId)}" data-topic-id="${escapeHtml(launcher.topicId)}" style="${getLauncherCardStyles(topic)}">
+        <article class="applied-shared-card gpt-launcher-item" id="practice-${escapeHtml(topic.id)}" tabindex="-1" data-assistant-id="${escapeHtml(launcher.assistantId)}" data-topic-id="${escapeHtml(launcher.topicId)}" style="${getLauncherCardStyles(topic)}">
           <div class="gpt-launcher-top">
             <span class="gpt-launcher-icon-block" aria-hidden="true">
               <img src="${launcher.iconPath}" alt="${escapeHtml(launcher.title)} icon" class="gpt-launcher-icon" loading="lazy" />
@@ -1316,7 +1316,7 @@
     });
 
     showHome();
-    return { activate, tabs };
+    return { activate, tabs, showHome };
   }
 
   function bindAdviceQuickNav(subTabApi) {
@@ -1369,6 +1369,25 @@
     renderTodayChallenge();
     renderFrameworkOfTheDay();
     const subTabApi = bindSubTabs();
+    // Reveal the matching card inside the initially hidden practice panel.
+    function openPracticeLink(event) {
+      const previous = event && new URL(event.oldURL).hash;
+      if (!location.hash && previous?.startsWith('#practice-')) {
+        subTabApi.showHome();
+        return;
+      }
+      if (!location.hash.startsWith('#practice-')) return;
+      const card = document.getElementById(location.hash.slice(1));
+      if (!card?.matches('#gpt-launcher-grid .gpt-launcher-item')) {
+        subTabApi.showHome();
+        return;
+      }
+      subTabApi.activate(document.getElementById('tab-start-practising'));
+      card.focus({ preventScroll: true });
+      card.scrollIntoView({ block: 'center' });
+    }
+    openPracticeLink();
+    window.addEventListener('hashchange', openPracticeLink);
     bindAdviceQuickNav(subTabApi);
     bindCopyActions();
     initializeStationBuilder();

@@ -51,11 +51,30 @@ function toggleBookmark(book, button) {
   }
 }
 
+function isSource(url) {
+  return typeof url === 'string' && /^https:\/\/[^\s/]+\//.test(url);
+}
+
+function rotationTopic(book) {
+  return TOPIC_META[book.rotation || book.subjects[0]];
+}
+
+function practiceLink(topic) {
+  const link = document.createElement('a');
+  link.href = 'applied-exam.html#practice-' + topic.id;
+  link.textContent = topic.rotation;
+  link.setAttribute('aria-label', topic.rotation + ' — Start Practising, ' + topic.label);
+  return link;
+}
+
 // Ignore incomplete records and never interpolate resource data into HTML.
 function isReading(book) {
-  return book && ['id', 'title', 'publisher', 'edition', 'url', 'when', 'focus', 'question'].every(
+  return book && ['id', 'title', 'publisher', 'focus', 'quick', 'saq', 'oral'].every(
     key => typeof book[key] === 'string' && book[key].trim()
-  ) && /^[a-z0-9-]+$/.test(book.id) && /^https:\/\/[^\s/]+\//.test(book.url) &&
+  ) && /^[a-z0-9-]+$/.test(book.id) && isSource(book.url) &&
+    (book.quickUrl === undefined || isSource(book.quickUrl)) &&
+    ['PDF', 'Website'].includes(book.format) && Number.isInteger(book.year) &&
+    (book.rotation === undefined || Object.hasOwn(TOPIC_META, book.rotation)) &&
     levels.includes(book.level) && Array.isArray(book.subjects) && book.subjects.length &&
     book.subjects.every(id => Object.hasOwn(TOPIC_META, id));
 }
@@ -73,7 +92,8 @@ function card(book) {
   get('.title').textContent = book.title;
   get('.title').href = get('.open').href = book.url;
   get('.open').setAttribute('aria-label', 'Open resource in a new tab — ' + book.title);
-  get('.citation').textContent = book.publisher + ' · ' + book.edition;
+  const year = book.yearType ? book.yearType + ' ' + book.year : book.year;
+  get('.citation').textContent = [book.publisher, book.format, year, book.edition].filter(Boolean).join(' · ');
 
   const bookmark = get('.save');
   bookmark.setAttribute('aria-label', 'Save ' + book.title);
@@ -82,7 +102,13 @@ function card(book) {
 
   const notes = get('.notes');
   notes.id = 'guide-' + book.id;
-  for (const field of ['when', 'focus', 'question']) get('.' + field).textContent = book[field];
+  const rotation = rotationTopic(book);
+  const when = get('.when');
+  when.append(practiceLink(rotation));
+  if (rotation.id !== topic.id) when.append(' · ', practiceLink(topic));
+  const quick = get('.quick');
+  quick.href = book.quickUrl || book.url;
+  for (const field of ['focus', 'quick', 'saq', 'oral']) get('.' + field).textContent = book[field];
   const related = book.subjects.slice(1);
   if (related.length) get('.also').textContent = 'Also relevant to ' + related.map(id => TOPIC_META[id].label).join(' · ');
 
@@ -177,7 +203,8 @@ async function loadCollection() {
     for (const book of data) {
       if (!isReading(book) || seen.has(book.id)) continue;
       seen.add(book.id);
-      book.searchText = normalize([book.title, book.publisher, book.edition, book.when, book.focus, book.question,
+      book.searchText = normalize([book.title, book.publisher, book.format, book.year, book.edition,
+        rotationTopic(book).rotation, book.focus, book.quick, book.saq, book.oral,
         book.keywords, ...book.subjects.map(id => TOPIC_META[id].label),
         book.subjects.includes('methods') ? 'population health epidemiology' : '',
         book.subjects.includes('health-promotion') ? 'health promotion chronic diseases' : ''

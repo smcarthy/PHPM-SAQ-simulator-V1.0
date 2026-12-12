@@ -4335,3 +4335,10 @@ button:disabled, .open-gpt-btn-disabled { cursor: not-allowed; opacity: 0.6; }
   }
   .tab-link { display: grid; place-items: center; overflow-wrap: anywhere; }
 }
+
+/* Keep the linked practice card visible when arriving from a study guide. */
+.gpt-launcher-item:target {
+  outline: 3px solid #086775;
+  outline-offset: 4px;
+  scroll-margin-block: 20px;
+}
