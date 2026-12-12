@@ -1,0 +1,38 @@
+name: PHPM news review
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/refresh_news.py'
+      - 'tests/test_news.py'
+      - 'content/news.json'
+      - '.github/workflows/news.yml'
+  schedule:
+    - cron: '17 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request' || vars.NEWS_REVIEW_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check adapters and outage handling offline
+        run: python3 -B -m unittest discover -s tests -p 'test_news.py'
+      - name: Prepare a candidate without modifying the published snapshot
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/refresh_news.py --output news.json
+      - name: Save candidate for review
+        if: github.event_name != 'pull_request' && !cancelled() && hashFiles('news.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: news-review
+          path: news.json
+          if-no-files-found: error
+          retention-days: 7
