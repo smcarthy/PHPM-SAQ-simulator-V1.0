@@ -48,7 +48,7 @@ h1 { font-size: clamp(2.7rem, 4.5vw, 4.1rem); line-height: 1.01; margin: 12px 0 
 .intro { width: min(40%, 440px); line-height: 1.55; color: #3c5160; font-size: 1.03rem; }
 #help { min-height: 42px; margin-top: 10px; font-size: .9rem; color: var(--teal); font-weight: 700; }
 #help:hover, .expand:hover, .title:hover { text-decoration: underline; text-underline-offset: 3px; }
-dialog { width: min(82vw, 490px); border: none; color: var(--ink); background: #fffdf8; padding: 30px; border-radius: 18px; }
+dialog { box-sizing: border-box; width: min(calc(100% - 28px), 570px); max-height: 90dvh; overflow: auto; border: none; color: var(--ink); background: #fffdf8; padding: 30px; border-radius: 18px; }
 dialog::backdrop { background: #10293888; }
 dialog button { float: right; margin: -10px -10px 0 4px; width: 42px; height: 42px; }
 dialog h3 { font-size: 1rem; margin-top: 19px; color: var(--teal); }
@@ -147,7 +147,14 @@ article h3 { margin: 10px 22px 5px 0; line-height: 1.16; font-size: 1.52rem; }
 [aria-expanded="true"] svg { transform: rotate(180deg); }
 .notes { grid-column: 1/-1; padding: 18px 21px; background: #faf7f0; border-radius: 10px; font-size: .93rem; line-height: 1.6; }
 .notes h4 { font-size: .88rem; color: var(--teal); margin-bottom: 2px; }
-.notes h4:not(:first-child) { margin-top: 12px; }
+.notes h4:not(:first-child) { margin-top: 17px; }
+.notes a { text-underline-offset: 3px; }
+.notes a:hover { color: #084458; }
+.when a { font-weight: 600; }
+.shortcut { margin-top: 9px; }
+.practice { margin-top: 7px; border-radius: 9px; background: #fff; padding: 14px 16px; }
+.practice h5 { margin: 0 0 2px; font-size: .83rem; color: #814812; }
+.practice h5:not(:first-child) { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 .also:not(:empty) { padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); }
 footer { font-size: .85rem; line-height: 1.7; color: var(--muted); padding: 24px 0 36px; border-top: 1px solid var(--line); }
 
@@ -202,7 +209,8 @@ footer { font-size: .85rem; line-height: 1.7; color: var(--muted); padding: 24px
   .actions { grid-column: 1/-1; margin-top: 0; justify-content: space-between; gap: 6px; }
   .open, .expand { min-height: 44px; font-size: .82rem; padding: 0 10px; gap: 5px; }
   .save { top: 7px; right: 5px; }
-  .notes { padding: 13px; }
+  .notes, .practice { padding: 13px; }
+  dialog { padding: 22px; }
 }
 @media (max-width: 375px) {
   article { grid-template-columns: 56px minmax(0, 1fr); gap: 13px 11px; padding: 13px; }
