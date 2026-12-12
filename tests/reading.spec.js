@@ -116,7 +116,7 @@ test('the collection recovers on retry and skips invalid or duplicate entries', 
     null, {}, { ...item, subjects: ['unknown'] }, { ...item, url: 'javascript:void(0)' },
     { ...item, title: '<b>Plain text</b>' }, item
   ] }];
-  await page.route('**/content/reading.json', route => route.fulfill(replies.shift()));
+  await page.route('**/content/reading.json*', route => route.fulfill(replies.shift()));
   await page.goto('/reading.html');
   for (let i = 0; i < 3; i++) await page.getByRole('button', { name: 'Try again' }).click();
   await expect(page.locator('#retry')).toBeHidden();
@@ -209,4 +209,34 @@ test('rotation links open the corresponding Start Practising card on all nine su
   await expect(page.locator('#practice-methods')).toBeFocused();
   await page.goto('/applied-exam.html#practice-unknown');
   await expect(page.locator('[data-home-panel]')).toBeVisible();
+});
+
+test('returning readers see the matching cards even with the previous assets cached', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  // The previous script expects a single .question field. Those unversioned
+  // URLs may still be fresh in a returning visitor’s cache after deployment.
+  await page.route('**/reading.js', route => route.fulfill({
+    contentType: 'text/javascript', body: 'throw new Error("Stale Reading Room script")'
+  }));
+  await page.route('**/content/reading.json', route => route.fulfill({ json: [{ question: 'Old guide' }] }));
+  const data = page.waitForResponse('**/content/reading.json*');
+  await page.goto('/reading.html');
+  const version = new URL((await data).url()).searchParams.get('v');
+  expect(version).toBeTruthy();
+  const versions = await page.locator('script[src], link[href*="reading.css"]').evaluateAll(nodes =>
+    nodes.map(el => new URL(el.src || el.href).searchParams.get('v')));
+  expect(versions).toEqual([version, version, version]);
+  const heading = 'Getting the most out of the Reading Room';
+  await page.getByRole('button', { name: heading }).click();
+  await expect(page.getByRole('dialog', { name: heading })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await page.locator('[data-id="health-promotion"]').click();
+  const expected = collection.filter(book => book.subjects.includes('health-promotion'));
+  await expect(page.locator('#count')).toHaveText(String(expected.length));
+  await expect(page.locator('#readings article').first()).toBeInViewport();
+  await expect(page.locator('#readings .title')).toHaveText(expected.slice(0, 9).map(book => book.title));
+  await page.locator('#more').click();
+  await expect(page.locator('#readings .title')).toHaveText(expected.map(book => book.title));
+  expect(errors).toEqual([]);
 });
