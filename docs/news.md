@@ -8,8 +8,8 @@ assistants, banks and scores are outside this change.
 
 ## Review the page
 
-The branch ships an empty snapshot pending project-lead review. The browser
-tests supply offline examples. To try the three proposed sources privately,
+The first approved snapshot contains 36 updates from three publishers. The browser
+tests supply offline examples. To try a fresh snapshot privately,
 run these commands in a **disposable local checkout** using Python 3.11 or later.
 
 ```sh
@@ -55,8 +55,7 @@ read access can download artifacts, including in a public repository.
 The workflow retains the candidate `news-review` for seven days. It cannot
 push, merge or deploy. Before release, review the candidate's source status,
 dates, links, categories and excerpts against the original documents. Put the
-approved subset in `content/news.json` through a reviewed change. Review the
-first snapshot before merging the new navigation into the public site.
+approved subset in `content/news.json` through a reviewed change.
 
 ## Acceptance checks
 
