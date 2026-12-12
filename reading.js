@@ -7,6 +7,8 @@ const list = byId('readings');
 const drawer = byId('browse');
 const savedFilter = byId('saved');
 const pageSize = 9;
+// Use the script's cache key for the matching guide data, even under a GitHub Pages subpath.
+const collectionUrl = 'content/reading.json' + new URL(document.currentScript.src).search;
 const storageKey = 'phpm.reading.saved.v1';
 
 let selected = 'all';
@@ -195,7 +197,7 @@ async function loadCollection() {
   byId('retry').hidden = true;
   notice.textContent = 'Loading the reading collection…';
   try {
-    const response = await fetch('content/reading.json', { signal: AbortSignal.timeout?.(12000) });
+    const response = await fetch(collectionUrl, { signal: AbortSignal.timeout?.(12000) });
     if (!response.ok) throw new Error('Collection unavailable');
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error('Invalid collection');

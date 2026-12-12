@@ -46,7 +46,7 @@ h1, h2, article h3 { font-family: var(--serif); letter-spacing: -.03em; }
 .eyebrow svg { width: 23px; height: 23px; }
 h1 { font-size: clamp(2.7rem, 4.5vw, 4.1rem); line-height: 1.01; margin: 12px 0 14px; font-weight: 500; letter-spacing: -.05em; }
 .intro { width: min(40%, 440px); line-height: 1.55; color: #3c5160; font-size: 1.03rem; }
-#help { min-height: 42px; margin-top: 10px; font-size: .9rem; color: var(--teal); font-weight: 700; }
+#help { text-align: left; text-wrap: balance; max-width: 45%; min-height: 42px; margin-top: 10px; font-size: .9rem; color: var(--teal); font-weight: 700; }
 #help:hover, .expand:hover, .title:hover { text-decoration: underline; text-underline-offset: 3px; }
 dialog { box-sizing: border-box; width: min(calc(100% - 28px), 570px); max-height: 90dvh; overflow: auto; border: none; color: var(--ink); background: #fffdf8; padding: 30px; border-radius: 18px; }
 dialog::backdrop { background: #10293888; }
@@ -191,7 +191,7 @@ footer { font-size: .85rem; line-height: 1.7; color: var(--muted); padding: 24px
   .library-hero { background: linear-gradient(#fffaef, #ffe8c6); }
   h1 { font-size: clamp(2.4rem, 8.7vw, 3rem); margin: 8px 0 12px; }
   .intro { width: 100%; }
-  #help { margin-top: 3px; }
+  #help { max-width: 100%; margin-top: 3px; }
   .eyebrow { font-size: .69rem; }
   #subjects { grid-template-columns: 1fr; }
   .collection-head { gap: 8px; flex-wrap: wrap; }
