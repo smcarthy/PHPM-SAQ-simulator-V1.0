@@ -18,16 +18,21 @@ changes retain their existing review process.
    threats. Include relevant peer-reviewed research, systematic reviews,
    meta-analyses and guidelines. Include WHO, US CDC, US EPA and ECDC only for
    significant Canadian implications. Seek breadth over time across the nine
-   subjects. Omit weak, duplicate, undated or unverifiable items.
+   subjects. Omit weak, duplicate, undated or unverifiable items. Check each
+   of the three publisher tiers in `news-editions.js` for other relevant releases.
+   The seven-pick limit only applies to the briefing. Include the remaining
+   verified releases in `related` to keep the wider collection up to date.
 3. In a temporary file outside the repository, prepare one JSON object matching
    an edition in `content/news.json`. Set `date` to the release Monday in
    YYYY-MM-DD form, with an array of `picks` and an array of `related` items.
    Each entry needs the publisher's original title, HTTPS URL, `source`,
    `category` and a `published` or `updated` calendar date. Use the keys and
    publisher URL rules in `news-editions.js`. Preserve the actual revision date.
-   Never assign the day of retrieval as a publication date.
-4. For each pick, also include a `subject` from `phpm-topics.js`, a publication
-   `type`, a one-sentence `summary`, one specific `saq` starting with "List"
+   Never assign the day of retrieval as a publication date. For every pick
+   and related entry, supply a `subject` key from `phpm-topics.js` and a
+   `type` exactly as listed in `products` in `news-editions.js`. The legacy
+   six-value `category` is still used by the candidate export.
+4. For each pick, add a one-sentence `summary`, one specific `saq` starting with "List"
    and a number, and one applied `oral` scenario. Base each prompt on the
    source. Check factual and numerical claims against it. Exclude answers,
    hints, rubrics, personal information and confidential exam content.
@@ -49,6 +54,11 @@ valid edition that is due and keeps the original date if a week is missed.
 Both picks and related records enter search at the same time. Latest updates
 counts unique items dated today or the previous 13 Ottawa calendar days. The
 archive retains older releases, with the newest revision winning duplicates.
+Search and All updates show the last 90 Ottawa calendar days including today.
+A zero beside a publisher means no matching item in this curated collection.
+The directory does not imply a complete index of a publisher's website.
+Only the current Monday issue receives a gold highlight. When a release is
+missed, the previous issue retains its original date and loses the highlight.
 
 ## Finding additional candidates
 

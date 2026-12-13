@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Canadian Public Health News | PHPM Exam Hub</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="news.css?v=6" />
+    <link rel="stylesheet" href="news.css?v=7" />
     <link rel="stylesheet" href="banner-motion.css?v=5" />
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
     <script src="phpm-topics.js?v=5" defer></script>
-    <script src="news-editions.js?v=6" defer></script>
-    <script src="news.js?v=6" defer></script>
+    <script src="news-editions.js?v=7" defer></script>
+    <script src="news.js?v=7" defer></script>
     <script src="banner-motion.js?v=5" defer></script>
   </head>
   <body>
@@ -55,22 +55,23 @@
             <div class="modes" role="group" aria-label="Pick a collection">
               <button type="button" id="weekly" aria-pressed="true">Monday Morning Briefing</button>
               <button type="button" id="recent" aria-pressed="false">Latest updates <span id="count"></span></button>
+              <button type="button" id="archive" aria-pressed="false">All updates</button>
             </div>
             <div class="search-tools">
               <label class="search">
                 <svg aria-hidden="true"><use href="assets/news/icons.svg#search"/></svg>
                 <input type="search" id="query" placeholder="Search all updates…" aria-label="Search all updates" />
               </label>
-              <button type="button" id="refine" aria-expanded="false" aria-controls="options">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h8m4 0h6M3 18h3m4 0h11"/><circle cx="13" cy="6" r="2"/><circle cx="8" cy="18" r="2"/></svg>
-                Filters
-              </button>
             </div>
           </div>
-          <div id="options" hidden>
+          <div id="options">
             <label>
               <svg aria-hidden="true"><use href="assets/news/icons.svg#layers"/></svg>
-              <select id="category" aria-label="Category"><option value="">All categories</option></select>
+              <select id="subject" aria-label="Subject"><option value="">All subjects</option></select>
+            </label>
+            <label>
+              <svg aria-hidden="true"><use href="assets/news/icons.svg#book"/></svg>
+              <select id="product" aria-label="Knowledge product"><option value="">All knowledge products</option></select>
             </label>
             <label>
               <svg aria-hidden="true"><use href="assets/news/icons.svg#building"/></svg>
@@ -79,19 +80,18 @@
             <label>
               <svg aria-hidden="true"><use href="assets/news/icons.svg#calendar"/></svg>
               <select id="period" aria-label="Date range">
-                <option value="">All dates</option>
                 <option value="7">Last 7 days</option>
                 <option value="14">Last 14 days</option>
                 <option value="30">Last 30 days</option>
-                <option value="90">Last 90 days</option>
+                <option value="90" selected>Last 90 days</option>
               </select>
             </label>
             <div class="views" role="group" aria-label="Display updates">
-              <button type="button" aria-label="Grid view" title="Grid view" aria-pressed="false">
-                <svg aria-hidden="true"><use href="assets/news/icons.svg#grid"/></svg>
-              </button>
-              <button type="button" aria-label="List view" title="List view" aria-pressed="true">
+              <button type="button" data-view="list" aria-label="List view" title="List view" aria-pressed="true">
                 <svg aria-hidden="true"><use href="assets/news/icons.svg#list"/></svg>
+              </button>
+              <button type="button" data-view="grid" aria-label="Grid view" title="Grid view" aria-pressed="false">
+                <svg aria-hidden="true"><use href="assets/news/icons.svg#grid"/></svg>
               </button>
             </div>
           </div>
@@ -106,7 +106,6 @@
         <button type="button" class="action" id="retry" hidden>Try again</button>
         <div id="cards" class="list"></div>
         <button type="button" class="action" id="more" hidden>Show more updates</button>
-        <button type="button" class="action" id="archive" hidden>Browse all updates</button>
       </section>
     </main>
     <footer class="wrap">
@@ -126,12 +125,13 @@
       </div>
       <div class="guide-text">
         <h3>Monday Morning Briefing</h3>
-        <p>Every <strong>Monday at 9 a.m. Eastern</strong>, look for up to seven picks from the previous Monday through Sunday. Start with one that relates to your current rotation.</p>
+        <p>Every <strong>Monday at 9 a.m. Eastern</strong>, look for up to seven picks from the previous Monday through Sunday. This week’s picks appear in gold. Start with one that relates to your current rotation.</p>
         <h3>How we choose the readings</h3>
         <p>Each week, AI reviews original publications for findings that could change public health practice in Canada. It looks for new guidelines, policy changes, emerging threats and evidence from surveillance or peer-reviewed research, including systematic reviews and meta-analyses.</p>
-        <p>Canadian sources come first. We include updates from WHO, the US CDC, the US EPA and ECDC when they have significant implications for Canada.</p>
+        <p>We start with Canadian public health agencies, then check specialist organizations and journals. We include updates from WHO, the US CDC, the US EPA and ECDC when they have significant implications for Canada.</p>
         <h3>Find more articles</h3>
-        <p><strong>Latest updates</strong> counts items in our collection published or updated in the last 14 days. Search the full collection, including older items, by keyword or organization. Select a title to read the original publication.</p>
+        <p><strong>Latest updates</strong> counts items in our collection published or updated in the last 14 days. <strong>All updates</strong> covers the last 90 days, including readings beyond the weekly picks.</p>
+        <p>Search by keyword or acronym, or combine subject, knowledge product, source and date. The number beside each source shows how many readings match the other filters. A zero means we have no matching reading in this collection. Select a title to open the original publication.</p>
         <button id="example" type="button"><svg aria-hidden="true"><use href="assets/news/icons.svg#search"/></svg>Try searching for “oral health”</button>
         <h3>Discuss with your study group</h3>
         <p>Hover over a featured title or tap <strong>Discuss</strong> for a list-style SAQ and a mock oral stem based on that reading. Try answering before or after you read, then compare your reasoning with your group.</p>

@@ -3,12 +3,16 @@
 // The news page and the offline publication checks share these rules.
 const NewsEditions = (() => {
   const sources = {
-    phac: ['Public Health Agency of Canada', /^https:\/\/www\.canada\.ca\/en\/public-health\/news\//],
-    hc: ['Health Canada', /^https:\/\/www\.canada\.ca\/en\/health-canada\/news\//],
+    phac: ['Public Health Agency of Canada', /^https:\/\/(?:www\.canada\.ca\/en\/public-health\/(?:news|services\/public-health-notices)\/|travel\.gc\.ca\/travelling\/health-safety\/travel-health-notices\/)/],
+    hc: ['Health Canada', /^https:\/\/(?:www\.canada\.ca\/en\/health-canada\/news|recalls-rappels\.canada\.ca\/en\/alert-recall)\//],
     statcan: ['Statistics Canada', /^https:\/\/www(?:150)?\.statcan\.gc\.ca\/(?:n1\/)?daily-quotidien\//],
-    naci: ['National Advisory Committee on Immunization', /^https:\/\/www\.canada\.ca\/en\/public-health\/services\/immunization\//],
-    cig: ['Canadian Immunization Guide', /^https:\/\/www\.canada\.ca\/en\/public-health\/services\/publications\/healthy-living\/canadian-immunization-guide/],
+    naci: ['National Advisory Committee on Immunization', /^https:\/\/www\.canada\.ca\/en\/public-health\/services\/(?:immunization\/|publications\/vaccines-immunization\/national-advisory-committee-immunization-)/],
+    cig: ['Canadian Immunization Guide', /^https:\/\/www\.canada\.ca\/en\/public-health\/services\/(?:publications\/healthy-living\/canadian-immunization-guide|canadian-immunization-guide\/)/],
     ccdr: ['Canada Communicable Disease Report', /^https:\/\/www\.canada\.ca\/en\/public-health\/services\/reports-publications\/canada-communicable-disease-report-ccdr\//],
+    cpho: ['Chief Public Health Officer of Canada', /^https:\/\/www\.canada\.ca\/en\/public-health\/corporate\/publications\/chief-public-health-officer-reports-state-public-health-canada\//],
+    cfia: ['Canadian Food Inspection Agency', /^https:\/\/recalls-rappels\.canada\.ca\/en\/alert-recall\//],
+    eccc: ['Environment and Climate Change Canada', /^https:\/\/www\.canada\.ca\/en\/environment-climate-change\//],
+    hpcdp: ['Health Promotion and Chronic Disease Prevention in Canada', /^https:\/\/www\.canada\.ca\/en\/public-health\/services\/reports-publications\/health-promotion-chronic-disease-prevention-canada-research-policy-practice\//],
     canada: ['Government of Canada', /^https:\/\/www\.canada\.ca\/(?:en|fr)\//],
     pho: ['Public Health Ontario', /^https:\/\/(?:www\.)?publichealthontario\.ca\//],
     bccdc: ['BC Centre for Disease Control', /^https:\/\/(?:www\.)?bccdc\.ca\//],
@@ -17,7 +21,7 @@ const NewsEditions = (() => {
     ccsa: ['Canadian Centre on Substance Use and Addiction', /^https:\/\/(?:www\.)?ccsa\.ca\//],
     camh: ['Centre for Addiction and Mental Health', /^https:\/\/(?:www\.)?camh\.ca\//],
     ccohs: ['Canadian Centre for Occupational Health and Safety', /^https:\/\/(?:www\.)?ccohs\.ca\//],
-    publicsafety: ['Public Safety Canada', /^https:\/\/(?:www\.)?publicsafety\.gc\.ca\//],
+    publicsafety: ['Public Safety Canada', /^https:\/\/(?:www\.publicsafety\.gc\.ca\/|www\.canada\.ca\/en\/public-safety-canada\/)/],
     hec: ['Healthcare Excellence Canada', /^https:\/\/(?:www\.)?healthcareexcellence\.ca\//],
     cchl: ['Canadian College of Health Leaders', /^https:\/\/(?:www\.)?cchl-ccls\.ca\//],
     cpha: ['Canadian Public Health Association', /^https:\/\/(?:www\.)?cpha\.ca\//],
@@ -27,7 +31,13 @@ const NewsEditions = (() => {
     mhcc: ['Mental Health Commission of Canada', /^https:\/\/(?:www\.)?mentalhealthcommission\.ca\//],
     healthreports: ['Statistics Canada · Health Reports', /^https:\/\/(?:www150\.)?statcan\.gc\.ca\/n1\/pub\/82-003-x\//],
     cps: ['Canadian Paediatric Society', /^https:\/\/(?:www\.)?cps\.ca\//],
-    nccph: ['National Collaborating Centres for Public Health', /^https:\/\/(?:www\.)?(?:nccph|nccid|nccmt|nccdh|nccih|ccnpps-ncchpp|ncceh)\.ca\//],
+    nccph: ['National Collaborating Centres for Public Health', /^https:\/\/(?:www\.)?nccph\.ca\//],
+    nccid: ['National Collaborating Centre for Infectious Diseases', /^https:\/\/(?:www\.)?nccid\.ca\//],
+    nccmt: ['National Collaborating Centre for Methods and Tools', /^https:\/\/(?:www\.)?nccmt\.ca\//],
+    nccdh: ['National Collaborating Centre for Determinants of Health', /^https:\/\/(?:www\.)?nccdh\.ca\//],
+    nccih: ['National Collaborating Centre for Indigenous Health', /^https:\/\/(?:www\.)?nccih\.ca\//],
+    ncchpp: ['National Collaborating Centre for Healthy Public Policy', /^https:\/\/(?:www\.)?ccnpps-ncchpp\.ca\//],
+    ncceh: ['National Collaborating Centre for Environmental Health', /^https:\/\/(?:www\.)?ncceh\.ca\//],
     cmaj: ['CMAJ', /^https:\/\/(?:www\.)?cmaj\.ca\/content\//],
     cjph: ['Canadian Journal of Public Health', /^https:\/\/link\.springer\.com\/article\/10\.17269\/s41997-/],
     cochrane: ['Cochrane', /^https:\/\/(?:www\.)?(?:cochrane\.org|cochranelibrary\.com)\//],
@@ -38,6 +48,34 @@ const NewsEditions = (() => {
     epa: ['US EPA', /^https:\/\/(?:www\.)?epa\.gov\//],
     ecdc: ['ECDC', /^https:\/\/(?:www\.)?ecdc\.europa\.eu\//]
   };
+
+  // All publishers are discoverable even in a quiet week. The tiers guide selection,
+  // not how many articles are required from each organization.
+  const tiers = {
+    'Tier 1 · Canadian public health': [
+      'phac', 'hc', 'statcan', 'naci', 'cig', 'cpho', 'pho', 'bccdc', 'inspq', 'cihi',
+      'cfia', 'eccc', 'publicsafety', 'canada'
+    ],
+    'Tier 2 · Specialist organizations and journals': [
+      'ccsa', 'camh', 'ccohs', 'hec', 'cchl', 'cpha', 'fnha', 'fnigc', 'sogc', 'mhcc', 'cps',
+      'nccph', 'nccdh', 'ncceh', 'ncchpp', 'nccih', 'nccid', 'nccmt',
+      'ccdr', 'healthreports', 'hpcdp', 'cmaj', 'cjph', 'cochrane', 'bmj', 'lancet'
+    ],
+    'Tier 3 · International agencies': ['who', 'cdc', 'epa', 'ecdc']
+  };
+  const aliases = {
+    phac: 'PHAC', hc: 'HC', statcan: 'StatCan', naci: 'NACI', cig: 'CIG', ccdr: 'CCDR',
+    cpho: 'CPHO', cfia: 'CFIA', eccc: 'ECCC', hpcdp: 'HPCDP', pho: 'PHO', bccdc: 'BCCDC',
+    inspq: 'INSPQ', cihi: 'CIHI', ccsa: 'CCSA', camh: 'CAMH', ccohs: 'CCOHS', hec: 'HEC',
+    cchl: 'CCHL', cpha: 'CPHA', fnha: 'FNHA', fnigc: 'FNIGC', sogc: 'SOGC', mhcc: 'MHCC',
+    cps: 'CPS', nccph: 'NCCPH', nccid: 'NCCID', nccmt: 'NCCMT', nccdh: 'NCCDH', nccih: 'NCCIH',
+    ncchpp: 'NCCHPP', ncceh: 'NCCEH', cjph: 'CJPH', who: 'WHO'
+  };
+  const products = [
+    'News / Announcement', 'Policy / Legislation', 'Practice Guideline',
+    'Surveillance Report', 'Original Research', 'Systematic Review / Meta-analysis',
+    'Report / Grey Literature', 'Outbreak / Health Alert', 'Website / Toolkit'
+  ];
 
   const icons = {
     'Surveillance': 'chart', 'Emerging issues': 'alert', 'Guidance': 'book',
@@ -75,6 +113,10 @@ const NewsEditions = (() => {
       typeof item.category === 'string' && Object.hasOwn(icons, item.category);
   }
 
+  function classified(item, topics) {
+    return validItem(item) && Object.hasOwn(topics, item.subject) && products.includes(item.type);
+  }
+
   function validIssue(issue, topics) {
     if (!dateOnly(issue?.date) || new Date(issue.date).getUTCDay() !== 1 ||
         !Array.isArray(issue.picks) || !issue.picks.length || issue.picks.length > 7 ||
@@ -83,7 +125,7 @@ const NewsEditions = (() => {
     const links = new Set();
     const titles = new Set();
     for (const item of [...issue.picks, ...issue.related]) {
-      if (!validItem(item)) return false;
+      if (!classified(item, topics)) return false;
       const date = dateOnly(item.updated) || dateOnly(item.published);
       const key = item.url.split(/[?#]/)[0].replace(/\/$/, '');
       const title = item.title.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
@@ -91,12 +133,12 @@ const NewsEditions = (() => {
       titles.add(title);
       links.add(key);
     }
-    return issue.picks.every(item => Object.hasOwn(topics, item.subject) &&
-      ['type', 'summary', 'saq', 'oral'].every(k => typeof item[k] === 'string' && item[k].trim()) &&
+    return issue.picks.every(item =>
+      ['summary', 'saq', 'oral'].every(k => typeof item[k] === 'string' && item[k].trim()) &&
       /^list\b/i.test(item.saq));
   }
 
-  return { sources, icons, validItem, validIssue, calendar, shift, dateOnly };
+  return { sources, tiers, aliases, products, icons, validItem, classified, validIssue, calendar, shift, dateOnly };
 })();
 
 if (typeof module !== 'undefined') module.exports = NewsEditions;

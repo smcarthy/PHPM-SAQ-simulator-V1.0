@@ -7,7 +7,13 @@ const cards = byId('cards');
 const more = byId('more');
 const DAY = 86400000;
 const PAGE_SIZE = 9;
-const { sources, icons, validItem, validIssue, dateOnly, shift, calendar } = NewsEditions;
+const ARCHIVE_DAYS = 90;
+const subjectKeywords = {
+  'health-promotion': 'health promotion chronic disease prevention',
+  methods: 'population health epidemiology biostatistics research',
+  communicable: 'infectious diseases'
+};
+const { sources, tiers, aliases, products, icons, validItem, validIssue, dateOnly, shift, calendar } = NewsEditions;
 let items = [];
 let weekly = [];
 let recent = [];
@@ -24,6 +30,10 @@ function formatDate(value, time = false) {
   });
 }
 
+function normalize(value) {
+  return value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+}
+
 function cleanRecords(records) {
   const valid = [];
   for (const item of records) {
@@ -31,9 +41,15 @@ function cleanRecords(records) {
     const published = dateOnly(item.published);
     const updated = dateOnly(item.updated);
     const date = updated || published;
+    if (!date || date > clock.today) continue;
+    const organization = sources[item.source][0];
+    const topic = Object.hasOwn(TOPIC_META, item.subject) ? TOPIC_META[item.subject] : null;
+    const searchText = normalize([item.title, item.excerpt, item.summary, item.type, topic?.label,
+      subjectKeywords[topic?.id], organization, aliases[item.source],
+      item.url.includes('/mmwr/') && 'MMWR'].filter(Boolean).join(' '));
     valid.push({
       ...item, date, published,
-      organization: sources[item.source][0],
+      organization, topic, searchText,
       jurisdiction: typeof item.jurisdiction === 'string' ? item.jurisdiction : '',
       excerpt: typeof item.excerpt === 'string' ? item.excerpt : ''
     });
@@ -132,14 +148,14 @@ function addDiscussion(card, item) {
 function makeCard(item) {
   const card = byId('card').content.firstElementChild.cloneNode(true);
   const tag = card.querySelector('.tag');
-  if (item.featured) {
-    const topic = TOPIC_META[item.subject];
+  if (item.topic) {
+    const topic = item.topic;
     const icon = document.createElement('img');
     icon.src = 'assets/reading/' + topic.id + '.webp';
     icon.alt = '';
     tag.replaceChildren(icon, topic.label);
     tag.classList.add('topic');
-    addDiscussion(card, item);
+    if (item.featured) addDiscussion(card, item);
   } else {
     const icon = icons[item.category];
     tag.classList.add(icon);
@@ -147,16 +163,19 @@ function makeCard(item) {
     tag.querySelector('span').textContent = item.category;
   }
   const date = card.querySelector('.date');
-  date.append(item.organization + ' · ');
-  if (item.featured) date.append(item.type + ' · ');
-  if (item.date) {
-    const time = document.createElement('time');
-    time.dateTime = item.date;
-    time.textContent = formatDate(item.date);
-    date.append(item.date === item.published ? 'Published ' : 'Updated ', time);
-  } else {
-    date.append('Date unavailable');
+  if (item.current) {
+    card.classList.add('current-pick');
+    const flag = document.createElement('span');
+    flag.className = 'pick-label';
+    flag.textContent = 'This week';
+    date.append(flag, ' ');
   }
+  date.append(item.organization + ' · ');
+  if (item.type) date.append(item.type + ' · ');
+  const time = document.createElement('time');
+  time.dateTime = item.date;
+  time.textContent = formatDate(item.date);
+  date.append(item.date === item.published ? 'Published ' : 'Updated ', time);
   const link = card.querySelector('a');
   link.textContent = item.title;
   link.href = item.url;
@@ -176,23 +195,52 @@ function within(days, item) {
   return item.date >= shift(clock.today, 1 - days) && item.date <= clock.today;
 }
 
+function setupSources() {
+  const field = byId('source');
+  for (const [name, ids] of Object.entries(tiers)) {
+    const group = document.createElement('optgroup');
+    group.label = name;
+    for (const id of ids) {
+      const label = sources[id][0] + (aliases[id] ? ' (' + aliases[id] + ')' : '');
+      const option = new Option(label, id);
+      option.dataset.name = label;
+      group.append(option);
+    }
+    field.append(group);
+  }
+}
+
+function updateCounts(results) {
+  const counts = new Map();
+  for (const item of results) counts.set(item.source, (counts.get(item.source) || 0) + 1);
+  for (const option of byId('source').options) {
+    if (option.value) option.textContent = option.dataset.name + ' · ' + (counts.get(option.value) || 0);
+  }
+}
+
 function filterItems() {
-  const query = byId('query').value.trim().toLowerCase();
-  const category = byId('category').value;
+  const query = normalize(byId('query').value);
+  const words = query.split(' ').filter(Boolean);
+  // A source acronym on its own is a lookup. For example, WHO is also a common word.
+  const publisher = Object.keys(sources).find(id =>
+    normalize(aliases[id] || sources[id][0]) === query ||
+    (['cdc', 'epa'].includes(id) && id === query));
+  const subject = byId('subject').value;
+  const product = byId('product').value;
   const source = byId('source').value;
   const days = Number(byId('period').value);
-  const searching = !!(query || category || source || days);
-  const active = searching ? 'search' : mode;
-
-  if (searching) {
-    matches = items.filter(item =>
-      (!category || item.category === category) && (!source || item.source === source) &&
-      (!days || within(days, item)) &&
-      [item.title, item.excerpt, item.organization, item.category, item.type, item.summary,
-        item.featured && TOPIC_META[item.subject].label].filter(Boolean).join(' ').toLowerCase().includes(query)
-    );
+  const searching = !!(words.length || subject || product || source || days !== ARCHIVE_DAYS);
+  const active = searching ? 'archive' : mode;
+  const results = items.filter(item =>
+    (!subject || item.subject === subject) && (!product || item.type === product) &&
+    within(days, item) && (publisher ? item.source === publisher :
+      words.every(word => (' ' + item.searchText).includes(' ' + word)))
+  );
+  updateCounts(results);
+  if (active === 'archive') {
+    matches = source ? results.filter(item => item.source === source) : results;
   } else {
-    matches = active === 'weekly' ? weekly : active === 'recent' ? recent : items;
+    matches = active === 'weekly' ? weekly : recent;
   }
 
   const n = matches.length;
@@ -205,17 +253,16 @@ function filterItems() {
   } else if (active === 'recent') {
     heading.textContent = 'Last 14 days · ' + formatDate(shift(clock.today, -13)) + ' – ' + formatDate(clock.today);
   } else {
-    heading.textContent = searching ? n + (n === 1 ? ' result' : ' results') + ' in the full collection' :
-      'All updates · ' + n;
+    heading.textContent = n + (n === 1 ? ' result' : ' results') + ' · Last ' + days + ' days';
   }
 
-  for (const id of ['weekly', 'recent']) {
+  for (const id of ['weekly', 'recent', 'archive']) {
     byId(id).setAttribute('aria-pressed', String(id === active));
   }
   byId('reset').hidden = !searching;
-  byId('archive').hidden = active === 'archive' || searching;
   byId('notice').textContent = n ? '' : active === 'recent' ?
-    'No updates in the last 14 days. Search the full collection for earlier articles.' :
+    'No updates in the last 14 days. Select All updates to browse the last 90 days.' :
+    !items.length ? 'No updates in the last 90 days. Check the original sources for more recent publications.' :
     'No updates match these filters. Try a different search or clear the filters.';
   dismissDiscussion?.();
   cards.replaceChildren();
@@ -224,10 +271,7 @@ function filterItems() {
 
 function populateFilter(id, options) {
   const field = byId(id);
-  const previous = field.value;
-  field.length = 1;
   for (const [value, label] of options) field.add(new Option(label, value));
-  if (options.some(([value]) => value === previous)) field.value = previous;
 }
 
 function prepare(data, now) {
@@ -236,14 +280,14 @@ function prepare(data, now) {
     .sort((a, b) => b.date.localeCompare(a.date));
 
   // Keep past questions with the exact source version they were written for.
-  const picks = issue => issue.picks.map(item => ({ ...item, featured: true }));
+  clock = now;
+  const picks = issue => issue.picks.map(item => ({ ...item, featured: true, current: issue.date === now.monday }));
   const features = editions.flatMap(picks);
   const other = [...editions.flatMap(issue => issue.related), ...data.items];
-  const collection = cleanRecords([...features, ...other.map(item => ({ ...item, featured: false }))]);
+  const collection = cleanRecords([...features, ...other.map(item => ({ ...item, featured: false, current: false }))]);
   if (!collection.length) return false;
 
-  clock = now;
-  items = collection;
+  items = collection.filter(item => within(ARCHIVE_DAYS, item));
   edition = editions[0]?.date || '';
   weekly = edition ? cleanRecords(picks(editions[0])) : [];
   if (!edition && mode === 'weekly') mode = 'archive';
@@ -251,11 +295,7 @@ function prepare(data, now) {
   byId('count').textContent = recent.length;
   byId('recent').setAttribute('aria-label', 'Latest updates, ' + recent.length + ' in the last 14 days');
   byId('weekly').hidden = !edition;
-  byId('archive').textContent = 'Browse all ' + items.length + ' updates';
-  byId('query').placeholder = 'Search all ' + items.length + ' updates…';
-  populateFilter('category', [...new Set(items.map(item => item.category))].sort().map(c => [c, c]));
-  populateFilter('source', Object.keys(sources).filter(id => items.some(i => i.source === id))
-    .map(id => [id, sources[id][0]]));
+  byId('query').placeholder = 'Search ' + items.length + ' updates…';
   describeRefresh(data);
   filters.hidden = false;
   filterItems();
@@ -306,13 +346,19 @@ for (const id of ['weekly', 'recent', 'archive']) {
     if (id === 'archive') byId('query').focus();
   });
 }
-byId('refine').addEventListener('click', () => {
-  const options = byId('options');
-  options.hidden = !options.hidden;
-  byId('refine').setAttribute('aria-expanded', String(!options.hidden));
+populateFilter('subject', Object.values(TOPIC_META).map(({ id, label }, index) => [id, (index + 1) + '. ' + label]));
+populateFilter('product', products.map(type => [type, type]));
+setupSources();
+filters.addEventListener('submit', event => {
+  event.preventDefault();
+  mode = 'archive';
+  filterItems();
 });
-filters.addEventListener('submit', event => event.preventDefault());
-filters.addEventListener('input', filterItems);
+filters.addEventListener('input', event => {
+  // Explicitly widening a shorter date range should keep the archive open.
+  if (event.target.id === 'period' && Number(event.target.value) === ARCHIVE_DAYS) mode = 'archive';
+  filterItems();
+});
 byId('reset').addEventListener('click', () => {
   filters.reset();
   filterItems();
@@ -322,7 +368,7 @@ views.addEventListener('click', event => {
   const selected = event.target.closest('button');
   if (!selected) return;
   for (const button of views.children) button.setAttribute('aria-pressed', button === selected);
-  cards.classList.toggle('list', selected === views.lastElementChild);
+  cards.classList.toggle('list', selected.dataset.view === 'list');
 });
 
 const guide = byId('guide');
