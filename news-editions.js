@@ -117,6 +117,12 @@ const NewsEditions = (() => {
     return validItem(item) && Object.hasOwn(topics, item.subject) && products.includes(item.type);
   }
 
+  function hasDiscussion(item) {
+    return typeof item?.saq === 'string' &&
+      /^list (?:the )?(?:[1-9]\d*|one|two|three|four|five|six|seven|eight|nine|ten)\b\s+\S/i.test(item.saq) &&
+      typeof item.oral === 'string' && !!item.oral.trim() && item.oral.trim() !== item.saq.trim();
+  }
+
   function validIssue(issue, topics) {
     if (!dateOnly(issue?.date) || new Date(issue.date).getUTCDay() !== 1 ||
         !Array.isArray(issue.picks) || !issue.picks.length || issue.picks.length > 7 ||
@@ -125,7 +131,7 @@ const NewsEditions = (() => {
     const links = new Set();
     const titles = new Set();
     for (const item of [...issue.picks, ...issue.related]) {
-      if (!classified(item, topics)) return false;
+      if (!classified(item, topics) || !hasDiscussion(item)) return false;
       const date = dateOnly(item.updated) || dateOnly(item.published);
       const key = item.url.split(/[?#]/)[0].replace(/\/$/, '');
       const title = item.title.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
@@ -133,12 +139,10 @@ const NewsEditions = (() => {
       titles.add(title);
       links.add(key);
     }
-    return issue.picks.every(item =>
-      ['summary', 'saq', 'oral'].every(k => typeof item[k] === 'string' && item[k].trim()) &&
-      /^list\b/i.test(item.saq));
+    return issue.picks.every(item => typeof item.summary === 'string' && item.summary.trim());
   }
 
-  return { sources, tiers, aliases, products, icons, validItem, classified, validIssue, calendar, shift, dateOnly };
+  return { sources, tiers, aliases, products, icons, validItem, classified, hasDiscussion, validIssue, calendar, shift, dateOnly };
 })();
 
 if (typeof module !== 'undefined') module.exports = NewsEditions;

@@ -72,7 +72,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "New data from the 2024-2025 Canadian Sexual and Reproductive Health Survey are now available.",
       "subject": "maternal",
-      "type": "Surveillance Report"
+      "type": "Surveillance Report",
+      "saq": "List FOUR areas of sexual or reproductive health covered by the 2024–2025 Canadian Sexual and Reproductive Health Survey.",
+      "oral": "A territorial planner wants to use these estimates to allocate reproductive health services. How would you explain the survey’s coverage and address gaps in local evidence?"
     },
     {
       "id": "ce0c018e3188c86f0147",
@@ -87,7 +89,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "In this analysis, data from the 2025 Canadian Community Health Survey and the 2025 Canadian Health Survey on Children and Youth provides useful insights into mental health…",
       "subject": "health-promotion",
-      "type": "Original Research"
+      "type": "Original Research",
+      "saq": "List THREE indicators Statistics Canada used to describe mental health or social connection among men in 2025.",
+      "oral": "Your health unit is designing outreach for young men outside employment, education and training. How would you use these findings to decide whom to reach and how to measure progress?"
     },
     {
       "id": "f6b61bd13a6d0d094566",
@@ -117,7 +121,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Today, the Honourable Buckley Belanger, Secretary of State for Rural Development, on behalf of the Honourable Marjorie Michel, Minister of Health, announced more than $1.4 million in…",
       "subject": "systems",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List THREE oral health services Saskatchewan Polytechnic students will provide through the funded project.",
+      "oral": "Northern communities report long trips for dental care. How would you assess whether the two Saskatchewan projects improve access for residents with the longest journeys?"
     },
     {
       "id": "fe0b2c9266fcecb26c5d",
@@ -132,7 +138,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Disability prevalence among Indigenous people increased from 2017 to 2022 among First Nations people living off reserve (+8 percentage points to 40%), Métis (+10 percentage points to…",
       "subject": "methods",
-      "type": "Original Research"
+      "type": "Original Research",
+      "saq": "List the THREE Indigenous populations for which the release compares disability prevalence in 2017 and 2022. State the direction of change for each.",
+      "oral": "A reporter wants to apply one disability estimate to all First Nations communities. How would you explain survey coverage and work with communities to assess accessibility needs?"
     },
     {
       "id": "ab715b86bfce1e481a62",
@@ -162,7 +170,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Today, Statistics Canada is releasing new data from the Canadian Coroner and Medical Examiner Database (CCMED).",
       "subject": "methods",
-      "type": "Website / Toolkit"
+      "type": "Website / Toolkit",
+      "saq": "List TWO reasons the September 2026 coroner database release cannot provide a final count of investigated deaths for all of Canada.",
+      "oral": "An analyst reports a fall in substance toxicity deaths in the latest quarter. How would you check the data before advising your medical officer of health that the decline is real?"
     },
     {
       "id": "514a43f841822859b627",
@@ -177,7 +187,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "As we mark World AIDS Day and the beginning of Indigenous Peoples and HIV/AIDS Awareness Week, we remember those who have lost their lives to AIDS-related illnesses and recognize the…",
       "subject": "communicable",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List THREE HIV prevention approaches highlighted in the joint World AIDS Day message.",
+      "oral": "An Indigenous-led organization invites you to help develop an HIV awareness campaign. How would you incorporate U=U and local priorities while addressing stigma?"
     },
     {
       "id": "16a0ff94add55acc342e",
@@ -207,7 +219,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, announced more than $21 million over five years to support 16 projects that will prevent and address child maltreatment…",
       "subject": "maternal",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List THREE populations the federal child maltreatment prevention projects aim to reach.",
+      "oral": "A local agency wants to adapt one of these interventions for newcomer families. How would you involve families in the design and assess benefit without increasing stigma?"
     },
     {
       "id": "7af68fb13d4ed2af6229",
@@ -222,7 +236,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "New results from the Canadian Health Measures Survey (CHMS) provide an updated overview of prescription medication use among Canadians aged 1 to 79 years for the 2022-to-2024 period…",
       "subject": "methods",
-      "type": "Surveillance Report"
+      "type": "Surveillance Report",
+      "saq": "List THREE age groups compared in the Canadian Health Measures Survey release and give the approximate prevalence of past-month prescription use in each.",
+      "oral": "A colleague attributes a change in paediatric medication use to prescribing practices. How would you assess the effect of including children aged one to two for the first time?"
     },
     {
       "id": "301fa2366fae9e9da526",
@@ -237,7 +253,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "A person-centred approach is an essential component of quality health care. Furthermore, asking patients how they rate their care is a key element of health care evaluation.",
       "subject": "methods",
-      "type": "Report / Grey Literature"
+      "type": "Report / Grey Literature",
+      "saq": "List THREE aspects of the care experience examined in the November Health Reports article on non-urgent visits.",
+      "oral": "A clinic wants to use one patient satisfaction score as its sole measure of quality. How would the November findings inform your advice on what else to measure?"
     },
     {
       "id": "db570542fc9d389d2f01",
@@ -252,7 +270,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "During Lung Cancer Awareness Month, we acknowledge those living with lung cancer, remember those we have lost, and remain committed to preventing the disease and supporting people…",
       "subject": "health-promotion",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List THREE lung cancer risk factors other than active smoking named in the minister’s statement.",
+      "oral": "A rural council wants to prevent lung cancer among residents who have never smoked. How would you identify locally important exposures and choose a feasible intervention?"
     },
     {
       "id": "d555abe53b3323c296ab",
@@ -267,7 +287,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Addiction awareness starts with understanding and compassion.",
       "subject": "health-promotion",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List FOUR social or personal factors the National Addictions Awareness Week statement links to substance use and recovery.",
+      "oral": "Your region reports falling opioid deaths but persistent harms among men. How would you investigate the difference and involve people with lived experience in the response?"
     },
     {
       "id": "77416a9071ed4892a23a",
@@ -282,7 +304,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, Natilien Joseph, Member of Parliament for Longueuil—Saint-Hubert, Bienvenu-Olivier Ntumba, Member of Parliament for…",
       "subject": "systems",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List FOUR kinds of capital work proposed for community recreation facilities in the Sainte-Catherine budget announcement.",
+      "oral": "A Quebec municipality is weighing a recreation centre retrofit against new construction. How would you compare the likely effects on physical activity and equitable access?"
     },
     {
       "id": "3895f40159a9b53d4571",
@@ -297,7 +321,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Today, Maggie Chi, Parliamentary Secretary to the Minister of Health, and the Honourable Helena Jaczek, Member of Parliament for Markham—Stouffville, met with partners and stakeholders…",
       "subject": "systems",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List the TWO categories of recreational infrastructure in the Whitchurch-Stouffville announcement and the proposed funding for each.",
+      "oral": "A town plans to apply for rink funding. How would you assess who could afford to use the facility and recommend conditions that would broaden participation?"
     },
     {
       "id": "b5279bbf6630d9c58cab",
@@ -312,7 +338,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Today, Statistics Canada is releasing estimates of life expectancy at birth and at age 65 years from 2006 to 2024 by sex, province, territory, health region and peer group (2023…",
       "subject": "methods",
-      "type": "Surveillance Report"
+      "type": "Surveillance Report",
+      "saq": "List TWO starting ages used for the life expectancy estimates and TWO geographic levels at which the estimates are reported.",
+      "oral": "A small health region wants to compare successive three-year life expectancy estimates with a peer region. How would you explain the limits of interpreting that change?"
     },
     {
       "id": "f5896e4e963ed3498361",
@@ -327,7 +355,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "This release of The Daily discusses details of suicide which may be triggering to some. If you or someone you know is thinking about suicide, help is available. You are not alone.",
       "subject": "methods",
-      "type": "Website / Toolkit"
+      "type": "Website / Toolkit",
+      "saq": "List TWO demographic characteristics the October coroner release uses to compare the proportion of investigations classified as suicide.",
+      "oral": "A journalist interprets the share of death investigations involving suicide among young people as a population suicide rate. How would you explain the distinction and identify the denominator needed?"
     },
     {
       "id": "7b75a67e47211bbf317f",
@@ -342,7 +372,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Yesterday, as the Chief Public Health Officer of Canada, I released The State of Public Health in Canada 2026 annual report.",
       "subject": "all",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List FOUR social or structural factors the Chief Public Health Officer identifies as contributing to unequal health outcomes.",
+      "oral": "A board member argues that past improvements justify cutting prevention funding. How would you use the CPHO’s observations on reversals and inequalities to advise the board?"
     },
     {
       "id": "ba6c191f6c22f0d95ed9",
@@ -357,7 +389,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Public health recommendations, such as the one for adults to accumulate at least 150 minutes of moderate-to-vigorous physical activity per week, are useful for tracking…",
       "subject": "methods",
-      "type": "Report / Grey Literature"
+      "type": "Report / Grey Literature",
+      "saq": "List TWO ways the October Health Reports release describes adult physical activity beyond the percentage meeting the weekly recommendation.",
+      "oral": "Your municipality sees little movement in the overall activity target. How would you use age, sex and activity distributions to decide whether particular groups need more support?"
     },
     {
       "id": "2d990d4cdd21c069d483",
@@ -372,7 +406,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, announced more than $6 million in funding under the Substance Use and Addictions Program and the Supporting Community Mental…",
       "subject": "systems",
-      "type": "Policy / Legislation"
+      "type": "Policy / Legislation",
+      "saq": "List TWO organizations funded under the Substance Use and Addictions Program in the Black health backgrounder and one activity proposed by each.",
+      "oral": "A local health authority wants to support a Black-led substance use initiative. How would you use the funded projects to propose a partnership and agree on measures of success?"
     },
     {
       "id": "f8f8c81526b0bc11fdce",
@@ -387,7 +423,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "",
       "subject": "communicable",
-      "type": "Outbreak / Health Alert"
+      "type": "Outbreak / Health Alert",
+      "saq": "List FOUR measures led by provinces and territories during the multi-jurisdictional measles outbreak.",
+      "oral": "After the outbreak ends, a school board asks whether it can stop reviewing immunization records. How would you explain the remaining risk and advise on preparedness?"
     },
     {
       "id": "0bc52876dcde68b1972b",
@@ -402,7 +440,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "This release marks the first time the Canadian Health Measures Survey (CHMS) has reported findings from dual-energy X-ray absorptiometry (DXA) scans.",
       "subject": "methods",
-      "type": "Surveillance Report"
+      "type": "Surveillance Report",
+      "saq": "List THREE measures of bone health or body composition obtained using DXA in the Canadian Health Measures Survey.",
+      "oral": "A provincial team wants to use the survey’s first national childhood bone density estimates as a screening threshold. How would you assess whether that use is justified?"
     },
     {
       "id": "7f7e492de1bf7990e110",
@@ -417,7 +457,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Today, Canada’s Federal, Provincial and Territorial (FPT) Ministers of Health and Ministers of Mental Health, Addictions, and Recovery met in Winnipeg to discuss key health priorities…",
       "subject": "systems",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List THREE areas of health system collaboration discussed at the federal, provincial and territorial ministers’ meeting.",
+      "oral": "You are briefing a deputy minister on renewing health agreements. How would you translate the discussion of home and community care into a measurable shared commitment?"
     },
     {
       "id": "e8a3ed31885058995b25",
@@ -432,7 +474,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Canadians expect timely access to safe and effective drugs and medical devices.",
       "subject": "systems",
-      "type": "Report / Grey Literature"
+      "type": "Report / Grey Literature",
+      "saq": "List THREE changes to clinical trial oversight or access described in Health Canada’s quarterly announcement.",
+      "oral": "A patient group wants earlier access to promising treatments. How would you explain what the new clinical trials portal offers and what participation cannot guarantee?"
     },
     {
       "id": "1fd23c2c2a6d7ce128c7",
@@ -447,7 +491,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "From July 1 to September 30, 2026, Health Canada approved 16 new drug submissions (14 pharmaceuticals, 2 biologics) and 540 new medical devices, including 27 Class IV medical devices…",
       "subject": "systems",
-      "type": "Report / Grey Literature"
+      "type": "Report / Grey Literature",
+      "saq": "List FOUR categories of drugs or devices for which the July–September authorization report gives separate approval counts.",
+      "oral": "A board member equates the number of new device authorizations with improved patient outcomes. How would you present the quarterly figures and explain what follow-up evidence is needed?"
     },
     {
       "id": "47d64883e22c4af128e0",
@@ -462,7 +508,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "",
       "subject": "systems",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List TWO clinical services the Manitoba Practice Ready Assessment investment is intended to strengthen.",
+      "oral": "A northern community recruits internationally trained physicians but struggles to retain them. How would you assess whether expanding the assessment pathway improves continuity of care?"
     },
     {
       "id": "a4e2239cf7e33de8f33f",
@@ -477,7 +525,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, announced the appointment of George Mutwiri to the Canadian Institutes of Health Research (CIHR) Governing Council.",
       "subject": "management",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List THREE intended benefits of translating research into practice described in the CIHR Governing Council appointment notice.",
+      "oral": "A new council member asks how to judge whether a publicly funded vaccine research program benefits Canadians. What evidence of knowledge translation would you seek?"
     },
     {
       "id": "17bc8e2ec7bd177304c4",
@@ -492,7 +542,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "As we mark World Mental Health Day and bring Mental Illness Awareness Week to a close this weekend, we reflect on the importance of having open conversations about mental health.",
       "subject": "health-promotion",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List THREE mental health supports identified in the World Mental Health Day statement and the intended audience for each.",
+      "oral": "Young people say your service directory is difficult to navigate. How would you involve them in redesigning referral pathways around the supports in the statement?"
     },
     {
       "id": "1b2dcda6a2be62640b4c",
@@ -507,7 +559,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "Today, the Honourable Brendan Hanley, Member of Parliament for Yukon, on behalf of the Honourable Marjorie Michel, Minister of Health, and the Honourable Brad Cathers, Yukon’s Minister…",
       "subject": "systems",
-      "type": "Policy / Legislation"
+      "type": "Policy / Legislation",
+      "saq": "List THREE health service priorities in Yukon’s proposed four-year action plan.",
+      "oral": "A rural Yukon community reports frequent interruptions in primary care. How would you use the agreement’s priorities to negotiate an action plan and measure continuity?"
     },
     {
       "id": "73613b17d4aa0893a07c",
@@ -522,7 +576,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "On World Alzheimer’s Day, the Minister raises awareness of dementia and highlights Canada’s latest national dementia strategy report and the authorization of two new treatments for…",
       "subject": "health-promotion",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List FOUR groups the federal government identifies as partners in advancing Canada’s dementia strategy.",
+      "oral": "A municipality wants to become more dementia inclusive. How would you involve people living with dementia and caregivers in choosing and evaluating a local initiative?"
     },
     {
       "id": "8116704b39f3d2b89dc2",
@@ -537,7 +593,9 @@
       "retrievedAt": "2026-12-12T18:16:26Z",
       "excerpt": "The Government of Canada is committed to supporting people in Canada who have experienced a serious and permanent vaccine-related injury through the Vaccine Impact Assistance Program…",
       "subject": "communicable",
-      "type": "News / Announcement"
+      "type": "News / Announcement",
+      "saq": "List THREE administrative steps PHAC took after assuming responsibility for the Vaccine Impact Assistance Program.",
+      "oral": "A claimant is uncertain whether their file transferred to PHAC and cannot use the portal. How would you plan accessible communication and assess whether the transition is working?"
     },
     {
       "id": "7505d814df4bf44b236b",
@@ -608,7 +666,9 @@
       "subject": "all",
       "type": "Report / Grey Literature",
       "updated": "2026-10-28",
-      "excerpt": "The Chief Public Health Officer examines seven trends in population health across Canada."
+      "excerpt": "The Chief Public Health Officer examines seven trends in population health across Canada.",
+      "saq": "List FOUR population health trends examined in the 2026 Chief Public Health Officer’s report.",
+      "oral": "Life expectancy has nearly recovered, yet years in good health have fallen. How would you explain this to a provincial cabinet committee and propose a measure of progress?"
     },
     {
       "id": "80484b1c61e2b15c40ab",
@@ -619,7 +679,9 @@
       "subject": "communicable",
       "type": "Practice Guideline",
       "updated": "2026-11-02",
-      "excerpt": "Compare the options for when to begin routine infant hepatitis B immunization across Canadian jurisdictions."
+      "excerpt": "Compare the options for when to begin routine infant hepatitis B immunization across Canadian jurisdictions.",
+      "saq": "List the TWO routine starting times for infant hepatitis B vaccination discussed by NACI and TWO considerations that inform the choice.",
+      "oral": "Your province is reviewing its infant hepatitis B schedule. How would you compare the timing options and advise a committee serving communities with different risks and access to care?"
     },
     {
       "id": "58668829fb2087b1c2eb",
@@ -630,7 +692,9 @@
       "subject": "communicable",
       "type": "Website / Toolkit",
       "updated": "2026-12-04",
-      "excerpt": "Find the December changes to vaccination guidance for people with chronic diseases and management of acute reactions."
+      "excerpt": "Find the December changes to vaccination guidance for people with chronic diseases and management of acute reactions.",
+      "saq": "List the TWO Canadian Immunization Guide chapters revised in December 2026 and one change in each.",
+      "oral": "You lead a regional vaccination program. How would you turn the December updates on chronic diseases and acute reactions into changes at community clinics and check implementation?"
     },
     {
       "id": "94e8179b765243f6d901",
@@ -641,7 +705,9 @@
       "subject": "communicable",
       "type": "Surveillance Report",
       "updated": "2026-12-10",
-      "excerpt": "Explore the BC respiratory virus dashboard and weekly summary for influenza, COVID-19 and RSV."
+      "excerpt": "Explore the BC respiratory virus dashboard and weekly summary for influenza, COVID-19 and RSV.",
+      "saq": "List THREE indicators BCCDC uses to describe respiratory virus activity in its weekly summary.",
+      "oral": "BC reports increasing RSV test positivity while wastewater levels remain low. How would you interpret the signals and brief a paediatric service planning winter capacity?"
     },
     {
       "id": "6a216a071f59da68c66e",
@@ -652,7 +718,9 @@
       "subject": "communicable",
       "type": "Surveillance Report",
       "updated": "2026-12-03",
-      "excerpt": "Follow provincial measles case counts and exposure locations in British Columbia."
+      "excerpt": "Follow provincial measles case counts and exposure locations in British Columbia.",
+      "saq": "List THREE criteria BCCDC uses to establish measles immunity when assessing exposed contacts.",
+      "oral": "A family recognizes a location in BC’s measles exposure list but has not received a call. How would you assess their situation and explain what to do next?"
     },
     {
       "id": "28b9da04a026a0414583",
@@ -663,7 +731,9 @@
       "subject": "communicable",
       "type": "News / Announcement",
       "published": "2026-12-09",
-      "excerpt": "A new Ontario initiative focuses on improving syphilis surveillance."
+      "excerpt": "A new Ontario initiative focuses on improving syphilis surveillance.",
+      "saq": "List THREE objectives of the CIHR-funded PHO syphilis surveillance project.",
+      "oral": "A health unit wants to use the proposed syphilis dashboard to direct outreach. What decisions could the data support, and how would you protect small communities from identification?"
     },
     {
       "id": "7022483ebc8bb480c630",
@@ -674,7 +744,9 @@
       "subject": "communicable",
       "type": "Report / Grey Literature",
       "published": "2026-11-26",
-      "excerpt": "Examine ten years of Ontario data on animal exposures and rabies post-exposure prophylaxis."
+      "excerpt": "Examine ten years of Ontario data on animal exposures and rabies post-exposure prophylaxis.",
+      "saq": "List the THREE animal species most frequently involved in Ontario exposures leading to a rabies post-exposure prophylaxis recommendation.",
+      "oral": "A councillor says the rising number of prophylaxis recommendations proves rabies is spreading among pets. How would you interpret the study and investigate that claim?"
     },
     {
       "id": "edccf7ffe6175a561ff6",
@@ -685,7 +757,9 @@
       "subject": "health-promotion",
       "type": "News / Announcement",
       "published": "2026-11-20",
-      "excerpt": "Revisit how the Ottawa Charter shaped the practice of health promotion."
+      "excerpt": "Revisit how the Ottawa Charter shaped the practice of health promotion.",
+      "saq": "List the FIVE action areas of the Ottawa Charter and give one alcohol harm prevention example for each.",
+      "oral": "Teenagers report growing use of nicotine pouches in your region. What three activities would you propose, each drawing on a different Ottawa Charter action area?"
     },
     {
       "id": "568840fd4b95fed58025",
@@ -696,7 +770,9 @@
       "subject": "methods",
       "type": "Website / Toolkit",
       "published": "2026-09-29",
-      "excerpt": "An introduction to the purpose of public health surveillance and the importance of public trust."
+      "excerpt": "An introduction to the purpose of public health surveillance and the importance of public trust.",
+      "saq": "List FOUR data sources that Public Health Ontario identifies for public health surveillance.",
+      "oral": "A community group worries that a new surveillance project will undermine trust. How would you explain its purpose and involve residents in deciding how information is used?"
     },
     {
       "id": "51cc9c997c1f0441b83e",
@@ -707,7 +783,9 @@
       "subject": "systems",
       "type": "News / Announcement",
       "published": "2026-11-10",
-      "excerpt": "Compare health expenditure growth with changes in population size, age and inflation."
+      "excerpt": "Compare health expenditure growth with changes in population size, age and inflation.",
+      "saq": "List THREE pressures CIHI accounts for when assessing whether spending growth represents additional health system investment.",
+      "oral": "A minister says spending above inflation and demographic pressures proves access improved. How would you test that claim using measures of capacity and service use?"
     },
     {
       "id": "a01fb3d5dff02379c5ff",
@@ -718,7 +796,9 @@
       "subject": "management",
       "type": "Report / Grey Literature",
       "published": "2026-10-27",
-      "excerpt": "See how stakeholder feedback informs priorities at the Canadian Institute for Health Information."
+      "excerpt": "See how stakeholder feedback informs priorities at the Canadian Institute for Health Information.",
+      "saq": "List THREE priorities for improving health information that CIHI identifies in response to stakeholder feedback.",
+      "oral": "Regional partners disagree on whether faster reports or better access should come first. How would you use CIHI’s engagement approach to set priorities and report back?"
     },
     {
       "id": "8b96d4a23f6ecea6871c",
@@ -729,7 +809,9 @@
       "subject": "systems",
       "type": "News / Announcement",
       "published": "2026-10-05",
-      "excerpt": "A partnership with Health Data Research Network Canada aims to improve how health data are used."
+      "excerpt": "A partnership with Health Data Research Network Canada aims to improve how health data are used.",
+      "saq": "List the FOUR initial areas of collaboration in the HDRN Canada and CIHI memorandum of understanding.",
+      "oral": "A researcher faces conflicting instructions for a multi-province data request. How would you apply the partnership’s priorities to simplify access while protecting privacy?"
     },
     {
       "id": "15aa7201701b0c5dac19",
@@ -740,7 +822,9 @@
       "subject": "methods",
       "type": "Report / Grey Literature",
       "published": "2026-09-29",
-      "excerpt": "Consider how reporting delays affect the use of hospital data in decision-making."
+      "excerpt": "Consider how reporting delays affect the use of hospital data in decision-making.",
+      "saq": "List THREE kinds of hospital information CIHI says decision-makers needed urgently during the pandemic.",
+      "oral": "Your region wants to replace retrospective hospital reports with near-real-time indicators. How would you evaluate timeliness and accuracy before using them to redirect resources?"
     },
     {
       "id": "14564a1af2c31fba1b00",
@@ -751,7 +835,9 @@
       "subject": "health-promotion",
       "type": "News / Announcement",
       "published": "2026-11-12",
-      "excerpt": "The agreement centres on community approaches to youth substance use prevention."
+      "excerpt": "The agreement centres on community approaches to youth substance use prevention.",
+      "saq": "List THREE planned areas of cooperation between CCSA and Planet Youth.",
+      "oral": "A municipality wants to adopt Planet Youth. How would you use local youth data and the partners’ resources to design and evaluate a prevention initiative?"
     },
     {
       "id": "d22e1b5593187f895076",
@@ -762,7 +848,9 @@
       "subject": "systems",
       "type": "Policy / Legislation",
       "published": "2026-10-26",
-      "excerpt": "A coalition makes the case for a national approach to sports betting advertising."
+      "excerpt": "A coalition makes the case for a national approach to sports betting advertising.",
+      "saq": "List THREE sectors represented in the joint submission supporting a national framework on sports betting advertising.",
+      "oral": "A parliamentary committee asks how it could tell whether advertising restrictions reduce gambling harm among young people. What evaluation would you propose?"
     },
     {
       "id": "3761f36037126f8d85c6",
@@ -773,7 +861,9 @@
       "subject": "health-promotion",
       "type": "News / Announcement",
       "published": "2026-09-16",
-      "excerpt": "This release introduces guidance for providers working with youth on substance use."
+      "excerpt": "This release introduces guidance for providers working with youth on substance use.",
+      "saq": "List THREE care settings where the new national youth substance use guidance is intended to be used.",
+      "oral": "A paediatric emergency department rarely connects adolescents who vape with follow-up services. How would you introduce the guidance and measure whether the gap closes?"
     },
     {
       "id": "2e7c2764e75ff7b8d94a",
@@ -784,7 +874,9 @@
       "subject": "management",
       "type": "Report / Grey Literature",
       "published": "2026-12-08",
-      "excerpt": "Explore practical lessons from community efforts to make palliative care more accessible."
+      "excerpt": "Explore practical lessons from community efforts to make palliative care more accessible.",
+      "saq": "List THREE lessons from the 23 communities working to improve equitable access to palliative care.",
+      "oral": "People without stable housing are missing palliative care referrals. How would you use the collaborative’s lessons to redesign access with community partners?"
     },
     {
       "id": "435f7e3e80a98e5ecb70",
@@ -795,7 +887,9 @@
       "subject": "management",
       "type": "Report / Grey Literature",
       "published": "2026-11-25",
-      "excerpt": "Reflections on how patients, families and health teams shape safer care."
+      "excerpt": "Reflections on how patients, families and health teams shape safer care.",
+      "saq": "List THREE themes that participants identified as important to safer care during Canadian Patient Safety Week.",
+      "oral": "Your hospital reports high participation in safety week but families still feel unheard. How would you translate the feedback into changes in everyday care and evaluate them?"
     },
     {
       "id": "3b922c5c395f330acff1",
@@ -806,7 +900,9 @@
       "subject": "management",
       "type": "Report / Grey Literature",
       "published": "2026-11-10",
-      "excerpt": "Consider how health system leaders can assess and improve patient safety."
+      "excerpt": "Consider how health system leaders can assess and improve patient safety.",
+      "saq": "List THREE groups Ross Baker identifies as partners in reducing patient harm.",
+      "oral": "Staff say a new reporting requirement is burdensome. How would you assess whether it reduces patient harm and decide whether to continue, revise or retire it?"
     },
     {
       "id": "35e9982771990ccb2ab9",
@@ -817,7 +913,9 @@
       "subject": "management",
       "type": "Report / Grey Literature",
       "published": "2026-10-22",
-      "excerpt": "Examine the role of organizational culture in patient safety."
+      "excerpt": "Examine the role of organizational culture in patient safety.",
+      "saq": "List THREE features of safer care described in the account of culture, connection and community.",
+      "oral": "A clinic’s fixed appointment schedule conflicts with seasonal harvesting and ceremony. How would you work with community members to make access more flexible?"
     },
     {
       "id": "050a55a3b3d3538cf79c",
@@ -828,7 +926,9 @@
       "subject": "systems",
       "type": "Report / Grey Literature",
       "published": "2026-10-21",
-      "excerpt": "Consider how to embed cultural safety in health services."
+      "excerpt": "Consider how to embed cultural safety in health services.",
+      "saq": "List TWO organizational resources described by Isaac-Mann for addressing Indigenous-specific racism and supporting culturally safe care.",
+      "oral": "A director considers staff training completion proof of cultural safety. How would you incorporate patient perspectives and the national standard into a more meaningful assessment?"
     },
     {
       "id": "b041d5d74e638ca13b74",
@@ -839,7 +939,9 @@
       "subject": "management",
       "type": "News / Announcement",
       "published": "2026-09-15",
-      "excerpt": "An update on the revision of the LEADS health leadership framework."
+      "excerpt": "An update on the revision of the LEADS health leadership framework.",
+      "saq": "List THREE resources released to help organizations adopt the refreshed LEADS framework.",
+      "oral": "You oversee leadership development in a health unit. How would you identify which parts of your existing program need updating and assess whether the changes affect practice?"
     },
     {
       "id": "41b72794a64fe2f187d1",
@@ -850,7 +952,9 @@
       "subject": "systems",
       "type": "Policy / Legislation",
       "published": "2026-10-05",
-      "excerpt": "Explore policy options for reducing harms linked to digital platforms."
+      "excerpt": "Explore policy options for reducing harms linked to digital platforms.",
+      "saq": "List THREE changes CPHA recommends to strengthen protections against online harms.",
+      "oral": "A school board proposes a blanket ban on social media to address youth distress. How would you explain the evidence and compare the proposal with CPHA’s platform safety recommendations?"
     },
     {
       "id": "6e06c2a475bbd46df411",
@@ -861,7 +965,9 @@
       "subject": "emergency",
       "type": "Practice Guideline",
       "published": "2026-12-09",
-      "excerpt": "Quebec guidance on infection prevention and control in health care settings for viral hemorrhagic fevers. In French."
+      "excerpt": "Quebec guidance on infection prevention and control in health care settings for viral hemorrhagic fevers. In French.",
+      "saq": "List FOUR viral hemorrhagic fevers included in the scope of INSPQ’s health care guidance.",
+      "oral": "A Quebec regional director questions the need to plan for a rare imported illness. How would you use INSPQ’s risk assessment to justify proportionate investment in preparedness?"
     },
     {
       "id": "cdaa3056f1351897d1e0",
@@ -872,7 +978,9 @@
       "subject": "environment",
       "type": "Systematic Review / Meta-analysis",
       "published": "2026-12-07",
-      "excerpt": "A systematic review of how vulnerability and population risk indices are developed and mapped for extreme heat. In French."
+      "excerpt": "A systematic review of how vulnerability and population risk indices are developed and mapped for extreme heat. In French.",
+      "saq": "List the THREE components that interact to produce heat risk in the framework described by INSPQ.",
+      "oral": "A city proposes allocating cooling spaces using a vulnerability index alone. How would you assess what the index misses and validate the map with residents?"
     },
     {
       "id": "51829b1ea9ab13d7c58b",
@@ -883,7 +991,9 @@
       "subject": "environment",
       "type": "Systematic Review / Meta-analysis",
       "published": "2026-12-07",
-      "excerpt": "Compare methods for mapping outdoor heat exposure in a changing climate. In French."
+      "excerpt": "Compare methods for mapping outdoor heat exposure in a changing climate. In French.",
+      "saq": "List the FOUR families of methods INSPQ identified for mapping outdoor heat exposure.",
+      "oral": "Satellite maps and street-level readings rank neighbourhoods differently. How would you choose an exposure measure for a municipal heat action plan?"
     },
     {
       "id": "ff307d8a0206c9003dba",
@@ -894,7 +1004,9 @@
       "subject": "environment",
       "type": "Practice Guideline",
       "published": "2026-12-07",
-      "excerpt": "A practice guide to assessing occupational noise exposure in the workplace. In French."
+      "excerpt": "A practice guide to assessing occupational noise exposure in the workplace. In French.",
+      "saq": "List THREE objectives of an occupational noise exposure assessment in the Quebec practice guide.",
+      "oral": "Workers report hearing difficulties after a change in production schedules. How would you use the guide to scope an assessment and communicate priorities to management and workers?"
     },
     {
       "id": "79b5d875b7cfb65c8c30",
@@ -905,7 +1017,9 @@
       "subject": "health-promotion",
       "type": "Report / Grey Literature",
       "published": "2026-12-07",
-      "excerpt": "Health promotion and well-being forty years after the Ottawa Charter. In French."
+      "excerpt": "Health promotion and well-being forty years after the Ottawa Charter. In French.",
+      "saq": "List the FOUR pillars of population well-being identified in INSPQ’s reflection on the Ottawa Charter.",
+      "oral": "A municipality wants to address social isolation through a public information campaign. How would you use INSPQ’s discussion of the social economy to propose a complementary community initiative?"
     },
     {
       "id": "a08de41836e5146386ed",
@@ -916,7 +1030,9 @@
       "subject": "health-promotion",
       "type": "Report / Grey Literature",
       "published": "2026-12-02",
-      "excerpt": "A review of health promotion, prevention and harm reduction approaches to chemsex. In French."
+      "excerpt": "A review of health promotion, prevention and harm reduction approaches to chemsex. In French.",
+      "saq": "List THREE health or social concerns associated with chemsex in INSPQ’s evidence synthesis.",
+      "oral": "Community partners report that people avoid discussing sexualized substance use in clinics. How would you co-design a culturally appropriate service that addresses their priorities?"
     },
     {
       "id": "e786523acec707923a01",
@@ -927,7 +1043,9 @@
       "subject": "communicable",
       "type": "Surveillance Report",
       "published": "2026-12-01",
-      "excerpt": "The 2025 provincial overview of sexually transmitted and blood-borne infections in Quebec. In French."
+      "excerpt": "The 2025 provincial overview of sexually transmitted and blood-borne infections in Quebec. In French.",
+      "saq": "List THREE infections for which Quebec’s 2025 report describes changes in notification rates and state the direction of each trend.",
+      "oral": "Reported infectious syphilis is spreading beyond Montréal. How would you assess the trend and decide where to expand prevention services?"
     },
     {
       "id": "717c27dd51f3ab744c84",
@@ -938,7 +1056,9 @@
       "subject": "communicable",
       "type": "Surveillance Report",
       "published": "2026-11-30",
-      "excerpt": "Quebec’s annual surveillance findings for tick-borne diseases in 2025. In French."
+      "excerpt": "Quebec’s annual surveillance findings for tick-borne diseases in 2025. In French.",
+      "saq": "List TWO tick-borne diseases highlighted in Quebec’s 2025 human surveillance findings and one geographic pattern for each.",
+      "oral": "A region outside the traditional Lyme disease focus reports more cases. How would you use human and tick surveillance to assess whether local risk is changing?"
     },
     {
       "id": "2887bb7e1d8f0b91e7b2",
@@ -949,7 +1069,9 @@
       "subject": "communicable",
       "type": "Surveillance Report",
       "published": "2026-11-30",
-      "excerpt": "Quebec’s annual surveillance findings for mosquito-borne diseases in 2025. In French."
+      "excerpt": "Quebec’s annual surveillance findings for mosquito-borne diseases in 2025. In French.",
+      "saq": "List the THREE mosquito-borne virus groups discussed in Quebec’s 2025 surveillance highlights.",
+      "oral": "Quebec reports substantial West Nile virus activity in humans and animals. How would you brief municipalities on what the different indicators mean for next summer?"
     },
     {
       "id": "85fd1b3cf4a572723035",
@@ -960,7 +1082,9 @@
       "subject": "environment",
       "type": "Report / Grey Literature",
       "published": "2026-12-01",
-      "excerpt": "Public health roles and interventions in violence prevention. In French."
+      "excerpt": "Public health roles and interventions in violence prevention. In French.",
+      "saq": "List the THREE levels at which INSPQ organizes action to prevent interpersonal violence and give one example at each level.",
+      "oral": "A municipal coalition proposes individual workshops as its violence prevention strategy. How would you broaden the plan using INSPQ’s framework and select indicators of success?"
     },
     {
       "id": "a940918b44c44a412b24",
@@ -971,7 +1095,9 @@
       "subject": "communicable",
       "type": "Report / Grey Literature",
       "published": "2026-12-02",
-      "excerpt": "A peer-led approach to HIV education and support in Indigenous communities."
+      "excerpt": "A peer-led approach to HIV education and support in Indigenous communities.",
+      "saq": "List THREE kinds of HIV support Peer2Peer Indigenous Society brings into the community.",
+      "oral": "A mobile HIV service has low uptake among people experiencing housing insecurity. How would you work with Indigenous peer leaders to redesign first contact and assess trust?"
     },
     {
       "id": "c12dd17d58e4296ce91b",
@@ -982,7 +1108,9 @@
       "subject": "environment",
       "type": "Website / Toolkit",
       "published": "2026-12-02",
-      "excerpt": "Road safety and injury prevention in First Nations communities."
+      "excerpt": "Road safety and injury prevention in First Nations communities.",
+      "saq": "List FOUR winter driving precautions recommended in FNHA’s road safety message.",
+      "oral": "Severe weather is disrupting travel to health appointments. How would you work with community leaders to reduce road injuries while maintaining access to care?"
     },
     {
       "id": "d14c8d02fecdd46e2008",
@@ -993,7 +1121,9 @@
       "subject": "health-promotion",
       "type": "News / Announcement",
       "published": "2026-11-25",
-      "excerpt": "Community wellness and prevention of gender-based violence during the 16 Days of Activism campaign."
+      "excerpt": "Community wellness and prevention of gender-based violence during the 16 Days of Activism campaign.",
+      "saq": "List THREE conditions FNHA identifies as important to preventing gender-based violence before harm occurs.",
+      "oral": "Community leaders invite your team to support a First Nations-led prevention initiative after the 16 Days of Activism. How would you agree on priorities and measures of safety?"
     },
     {
       "id": "c6496a2f8bab1fd9fd2e",
@@ -1004,7 +1134,9 @@
       "subject": "health-promotion",
       "type": "Website / Toolkit",
       "published": "2026-11-19",
-      "excerpt": "An introduction to harm reduction and opioid agonist therapy in a First Nations context."
+      "excerpt": "An introduction to harm reduction and opioid agonist therapy in a First Nations context.",
+      "saq": "List TWO symptoms or experiences opioid agonist therapy can help reduce, according to FNHA’s account.",
+      "oral": "A community is considering nurse prescribing to improve access to opioid agonist therapy. How would you address stigma and evaluate whether the service meets people’s own wellness goals?"
     },
     {
       "id": "b1e535cb6d4080d2ad1b",
@@ -1015,7 +1147,9 @@
       "subject": "systems",
       "type": "Report / Grey Literature",
       "published": "2026-11-13",
-      "excerpt": "Explore barriers to accessible, culturally safe health care for First Nations people with disabilities."
+      "excerpt": "Explore barriers to accessible, culturally safe health care for First Nations people with disabilities.",
+      "saq": "List THREE health benefits or supports FNHA describes for First Nations people living with disabilities.",
+      "oral": "People with disabilities are reporting barriers through FNHA’s feedback tool. How would you involve them in choosing service improvements and assessing cultural safety?"
     },
     {
       "id": "688f632e6bd066387456",
@@ -1026,7 +1160,9 @@
       "subject": "maternal",
       "type": "Practice Guideline",
       "published": "2026-12-07",
-      "excerpt": "A position statement examining evidence and uncertainty around probiotics in preterm newborn care."
+      "excerpt": "A position statement examining evidence and uncertainty around probiotics in preterm newborn care.",
+      "saq": "List TWO clinical outcomes the Canadian Paediatric Society examines when assessing probiotics for preterm infants.",
+      "oral": "A neonatal network is considering a common policy on probiotics. How would you appraise variation across products and studies before advising the network?"
     },
     {
       "id": "d7b6e6de442f197e8506",
@@ -1037,7 +1173,9 @@
       "subject": "maternal",
       "type": "Practice Guideline",
       "published": "2026-11-05",
-      "excerpt": "A paediatric perspective on recognizing and responding to violence in adolescent relationships."
+      "excerpt": "A paediatric perspective on recognizing and responding to violence in adolescent relationships.",
+      "saq": "List FOUR characteristics of healthy adolescent relationships in the Canadian Paediatric Society’s practice point.",
+      "oral": "A school clinic wants to improve its response to dating violence. How would you introduce confidential conversations about relationships and assess whether youth feel safe seeking support?"
     },
     {
       "id": "546906bd32187f71e85c",
@@ -1048,7 +1186,9 @@
       "subject": "maternal",
       "type": "Practice Guideline",
       "published": "2026-10-23",
-      "excerpt": "Guidance on coordinating screening and follow-up for infants born prematurely."
+      "excerpt": "Guidance on coordinating screening and follow-up for infants born prematurely.",
+      "saq": "List THREE infant characteristics the Canadian Paediatric Society discusses in assessing eligibility for retinopathy of prematurity screening.",
+      "oral": "A regional audit finds missed eye examinations after neonatal transfers. How would you redesign tracking and accountability to support timely screening?"
     },
     {
       "id": "b11edd726c6a64e1ff09",
@@ -1059,7 +1199,9 @@
       "subject": "maternal",
       "type": "Practice Guideline",
       "published": "2026-09-23",
-      "excerpt": "Early identification and assessment of cerebral palsy in community practice."
+      "excerpt": "Early identification and assessment of cerebral palsy in community practice.",
+      "saq": "List THREE early clinical signs of cerebral palsy identified in the community practice point.",
+      "oral": "Families report delays between raising concerns about motor development and receiving support. How would you evaluate the local referral pathway and improve early access?"
     },
     {
       "id": "874056cb4589824742d0",
@@ -1070,7 +1212,9 @@
       "subject": "communicable",
       "type": "Practice Guideline",
       "published": "2026-09-23",
-      "excerpt": "Guidance on Clostridioides difficile infection in paediatric settings."
+      "excerpt": "Guidance on Clostridioides difficile infection in paediatric settings.",
+      "saq": "List THREE risk factors for Clostridioides difficile infection in children described by the Canadian Paediatric Society.",
+      "oral": "A paediatric unit reports more positive tests among children under two. How would you account for colonization before interpreting this as a rise in disease?"
     },
     {
       "id": "072114bf4ac32c3b1c46",
@@ -1081,7 +1225,9 @@
       "subject": "environment",
       "type": "Website / Toolkit",
       "published": "2026-11-19",
-      "excerpt": "A subject guide to indoor radon exposure, lung cancer risk, testing and mitigation."
+      "excerpt": "A subject guide to indoor radon exposure, lung cancer risk, testing and mitigation.",
+      "saq": "List THREE types of public buildings the NCCEH guide identifies as covered by the Canadian radon guideline. State the guideline level.",
+      "oral": "Tenants in your region cannot arrange radon mitigation themselves. How would you design a testing and remediation initiative that also reaches renters?"
     },
     {
       "id": "76f33405940bca5743aa",
@@ -1092,7 +1238,9 @@
       "subject": "environment",
       "type": "Report / Grey Literature",
       "published": "2026-11-18",
-      "excerpt": "Consider how food safety practices can support access to traditional foods."
+      "excerpt": "Consider how food safety practices can support access to traditional foods.",
+      "saq": "List THREE examples of traditional Indigenous foods described in the NCCEH discussion of community food safety.",
+      "oral": "A care facility wants to serve locally harvested traditional foods. How would you work with Knowledge Keepers and environmental health staff to support access and food safety?"
     },
     {
       "id": "9b7df5b83eac3fbc90d9",
@@ -1103,7 +1251,9 @@
       "subject": "environment",
       "type": "Report / Grey Literature",
       "published": "2026-10-21",
-      "excerpt": "Consider potential environmental exposures in indoor sports facilities."
+      "excerpt": "Consider potential environmental exposures in indoor sports facilities.",
+      "saq": "List THREE routes through which users of indoor artificial turf may be exposed to chemicals from the playing surface.",
+      "oral": "Parents are concerned about an indoor turf facility used year-round by children. What would you assess on site, and how would you communicate uncertainty about health effects?"
     },
     {
       "id": "ecb177dd9dc7c00997f5",
@@ -1114,7 +1264,9 @@
       "subject": "environment",
       "type": "Outbreak / Health Alert",
       "published": "2026-12-09",
-      "excerpt": "Health Canada’s recall notice identifies the affected toys and what families can do."
+      "excerpt": "Health Canada’s recall notice identifies the affected toys and what families can do.",
+      "saq": "List the TWO actions Health Canada asks consumers to take in the ORB Factory toy recall.",
+      "oral": "A childcare network may have distributed recalled toys across several sites. How would you coordinate identification, family communication and confirmation that affected products are no longer in use?"
     },
     {
       "id": "d5ef6c5111fa83d4f501",
@@ -1125,7 +1277,9 @@
       "subject": "emergency",
       "type": "Outbreak / Health Alert",
       "published": "2026-12-12",
-      "excerpt": "A Canadian food recall warning identifies the affected cheese and the reason for the alert."
+      "excerpt": "A Canadian food recall warning identifies the affected cheese and the reason for the alert.",
+      "saq": "List FOUR product identifiers that distinguish the recalled La Leyenda sheep cheese in the CFIA warning.",
+      "oral": "A retailer has sold the recalled cheese in portions without the original packaging. How would you work with the retailer and CFIA to reach customers and assess recall effectiveness?"
     },
     {
       "id": "8b18b665470cc1acf7a1",
@@ -1136,7 +1290,9 @@
       "subject": "communicable",
       "type": "Outbreak / Health Alert",
       "updated": "2026-12-01",
-      "excerpt": "PHAC’s travel health notice on polio and immunization for Canadian travellers."
+      "excerpt": "PHAC’s travel health notice on polio and immunization for Canadian travellers.",
+      "saq": "List TWO pre-travel actions PHAC recommends for people visiting destinations with circulating poliovirus.",
+      "oral": "A family plans an extended visit to a country in the polio notice. How would you explain the difference between personal protection and documentation required for international travel?"
     },
     {
       "id": "66b82ed9edcb79dd4831",
@@ -1147,7 +1303,9 @@
       "subject": "communicable",
       "type": "Outbreak / Health Alert",
       "updated": "2026-11-02",
-      "excerpt": "Yellow fever risk and prevention for travellers visiting affected areas."
+      "excerpt": "Yellow fever risk and prevention for travellers visiting affected areas.",
+      "saq": "List TWO ways PHAC advises travellers to protect themselves against yellow fever.",
+      "oral": "A traveller assumes that the absence of a certificate requirement means there is no yellow fever risk. How would you explain the difference and arrange an appropriate travel health assessment?"
     },
     {
       "id": "e4aa63cce8fe40b3f081",
@@ -1158,7 +1316,9 @@
       "subject": "emergency",
       "type": "Outbreak / Health Alert",
       "updated": "2026-11-02",
-      "excerpt": "Read the dated travel notice and its implications for travellers entering Canada."
+      "excerpt": "Read the dated travel notice and its implications for travellers entering Canada.",
+      "saq": "List the THREE countries named in the November 2 travel notice for Canada’s Ebola border measures and the travel history interval specified.",
+      "oral": "A hospital still displays a copy of the November travel notice. How would you check whether it remains current and coordinate a clear, non-stigmatizing update for travellers?"
     },
     {
       "id": "5091f9d48738d9aeaf37",
@@ -1169,7 +1329,9 @@
       "subject": "communicable",
       "type": "Outbreak / Health Alert",
       "updated": "2026-10-13",
-      "excerpt": "Travel health advice on chikungunya risk and mosquito bite prevention."
+      "excerpt": "Travel health advice on chikungunya risk and mosquito bite prevention.",
+      "saq": "List THREE features of chikungunya illness or its course highlighted in PHAC’s travel notice.",
+      "oral": "A pregnant traveller is considering a trip to an affected area. How would you explain the concerns raised by the notice and support an informed decision about travel?"
     },
     {
       "id": "2d7822b69ed7ccd378d9",
@@ -1180,7 +1342,9 @@
       "subject": "communicable",
       "type": "Outbreak / Health Alert",
       "updated": "2026-10-13",
-      "excerpt": "PHAC’s notice for travellers on mpox risk and prevention."
+      "excerpt": "PHAC’s notice for travellers on mpox risk and prevention.",
+      "saq": "List THREE steps the mpox travel notice recommends before departure.",
+      "oral": "A community organization wants travel advice for an international festival. How would you explain when to seek pre-travel advice and when to delay travel without stigmatizing attendees?"
     },
     {
       "id": "9b5aca7d8ef1992c30a8",
@@ -1190,7 +1354,9 @@
       "category": "Reports",
       "subject": "systems",
       "type": "Original Research",
-      "published": "2026-11-18"
+      "published": "2026-11-18",
+      "saq": "List FOUR factors associated with an excellent or very good rating of the most recent non-urgent visit in the 2024 survey.",
+      "oral": "A clinic plans to shorten waits by assigning patients to the first available provider. How would you weigh this change against continuity of care using the survey findings?"
     },
     {
       "id": "d218bf0f289f96f4f8d3",
@@ -1200,7 +1366,9 @@
       "category": "Reports",
       "subject": "environment",
       "type": "Original Research",
-      "published": "2026-11-18"
+      "published": "2026-11-18",
+      "saq": "List TWO neighbourhood characteristics associated with higher nitrogen dioxide exposure and the geographic unit used in the analysis.",
+      "oral": "A city proposes using the national exposure estimates to identify high-risk individuals. How would you explain the limits of area-level data and recommend a fair way to prioritize neighbourhoods?"
     },
     {
       "id": "51ce51b71493573195da",
@@ -1210,7 +1378,9 @@
       "category": "Reports",
       "subject": "methods",
       "type": "Original Research",
-      "published": "2026-10-21"
+      "published": "2026-10-21",
+      "saq": "List the TWO causes highlighted as contributing to the decline in Canadian life expectancy and the estimated years lost to each.",
+      "oral": "A mayor attributes the entire pandemic-era decline in life expectancy to COVID-19. How would you explain the cause-specific analysis and its implications for local prevention?"
     },
     {
       "id": "af947443ca0190be66fc",
@@ -1220,7 +1390,9 @@
       "category": "Reports",
       "subject": "health-promotion",
       "type": "Original Research",
-      "published": "2026-10-21"
+      "published": "2026-10-21",
+      "saq": "List TWO measures of physical activity tracked across the seven survey cycles and TWO characteristics used to compare trends.",
+      "oral": "A province wants to adopt a single daily step target for all adults. How would you interpret the age and sex patterns and advise on a monitoring strategy?"
     },
     {
       "id": "8a3d6e5969d088bdc0be",
@@ -1230,7 +1402,9 @@
       "category": "Reports",
       "subject": "health-promotion",
       "type": "Original Research",
-      "published": "2026-09-16"
+      "published": "2026-09-16",
+      "saq": "List THREE health outcomes associated with time spent in the middle range of light-intensity physical activity after adjustment.",
+      "oral": "A program for older adults proposes replacing sedentary time with light activity. How would you explain what the accelerometer study can establish and how to evaluate the program?"
     },
     {
       "id": "fa1dcfe1de3efbe258aa",
@@ -1240,7 +1414,9 @@
       "category": "Reports",
       "subject": "methods",
       "type": "Original Research",
-      "published": "2026-09-16"
+      "published": "2026-09-16",
+      "saq": "List the THREE Statistics Canada data sources linked to study the nursing and residential care workforce.",
+      "oral": "A ministry wants to study staff retention in long-term care. How would you use this linked resource, assess linkage bias and protect workers’ privacy?"
     },
     {
       "id": "99e854d0b82f0b634a41",
@@ -1250,7 +1426,9 @@
       "category": "Reports",
       "subject": "communicable",
       "type": "Original Research",
-      "published": "2026-12-10"
+      "published": "2026-12-10",
+      "saq": "List TWO sources of information the Canadian survey used to classify previous SARS-CoV-2 infection.",
+      "oral": "A patient group asks what proportion of persistent symptoms is attributable to prior infection. How would you explain the value of the comparison group and the limits of the survey design?"
     },
     {
       "id": "73e85680d6fe5caf8d95",
@@ -1260,7 +1438,9 @@
       "category": "Reports",
       "subject": "communicable",
       "type": "Original Research",
-      "published": "2026-12-10"
+      "published": "2026-12-10",
+      "saq": "List TWO features of the hepatitis C incidence trend in Northern Saskatchewan First Nations communities, including one difference by sex.",
+      "oral": "A partner asks whether the fall in recorded hepatitis C incidence in 2020 proves prevention programs worked. How would you investigate alternative explanations with the participating communities?"
     },
     {
       "id": "2b221cdc87d3d3ba96da",
@@ -1270,7 +1450,9 @@
       "category": "Reports",
       "subject": "maternal",
       "type": "Original Research",
-      "published": "2026-12-10"
+      "published": "2026-12-10",
+      "saq": "List the THREE respiratory infections examined in Alberta emergency departments and the age range included in the cluster analysis.",
+      "oral": "A children’s hospital expects all three infections to peak together. How would you assess that assumption using the space-time findings and plan for demand across sites?"
     },
     {
       "id": "3a1f49df7abd997599fb",
@@ -1280,7 +1462,9 @@
       "category": "Reports",
       "subject": "methods",
       "type": "Original Research",
-      "published": "2026-12-10"
+      "published": "2026-12-10",
+      "saq": "List THREE measures the Alberta study used to compare the information gained from clinical and wastewater surveillance.",
+      "oral": "Community assessment centres have closed. How would you explain why the relative contribution of the two surveillance systems changed and advise on funding a combined program?"
     },
     {
       "id": "75a3236c95c0addb4bcf",
@@ -1290,7 +1474,9 @@
       "category": "Surveillance",
       "subject": "methods",
       "type": "Surveillance Report",
-      "published": "2026-12-10"
+      "published": "2026-12-10",
+      "saq": "List the TWO components of RSV test positivity and describe how the influenza wave affected the denominator in Quebec.",
+      "oral": "RSV positivity remains below the usual seasonal threshold while paediatric demand rises. How would you assess whether testing patterns are obscuring the start of the season?"
     },
     {
       "id": "4a1e259d7a3364bebd87",
@@ -1300,7 +1486,9 @@
       "category": "Guidance",
       "subject": "communicable",
       "type": "Practice Guideline",
-      "published": "2026-11-12"
+      "published": "2026-11-12",
+      "saq": "List the THREE risk categories in NACI’s updated framework for rabies pre-exposure prophylaxis.",
+      "oral": "An occupational health service wants one vaccination policy for short-term placements and ongoing animal work. How would you use the updated guidance to assess whether different policies are needed?"
     },
     {
       "id": "32a6fb580ff487a3b35d",
@@ -1310,7 +1498,9 @@
       "category": "Reports",
       "subject": "communicable",
       "type": "Original Research",
-      "published": "2026-11-12"
+      "published": "2026-11-12",
+      "saq": "List TWO factors associated with a significantly higher hazard of tuberculosis disease in the BC post-landing surveillance cohort.",
+      "oral": "A provincial program wants to prioritize follow-up among new arrivals. How would you use the cohort findings while avoiding stigma and inappropriate extrapolation beyond those referred?"
     },
     {
       "id": "0f4888a8ca6ce91542d3",
@@ -1320,7 +1510,9 @@
       "category": "Reports",
       "subject": "communicable",
       "type": "Original Research",
-      "published": "2026-11-12"
+      "published": "2026-11-12",
+      "saq": "List TWO severity outcomes compared during and outside the Newfoundland and Labrador invasive group A streptococcal outbreak. Which difference was statistically significant?",
+      "oral": "A hospital executive says the outbreak clearly increased mortality. How would you explain the findings on critical care and death, including uncertainty in the estimates?"
     },
     {
       "id": "b93452695ee58d15227d",
@@ -1330,7 +1522,9 @@
       "category": "Surveillance",
       "subject": "communicable",
       "type": "Surveillance Report",
-      "published": "2026-11-12"
+      "published": "2026-11-12",
+      "saq": "List TWO patterns of animal exposure in the Ontario study, one related to season and one related to international travel.",
+      "oral": "A health unit is planning its annual rabies education campaign. How would you use the exposure patterns to choose audiences and timing without treating recommendations as confirmed animal infections?"
     },
     {
       "id": "21c79bf88973e161d25f",
@@ -1340,7 +1534,9 @@
       "category": "Reports",
       "subject": "management",
       "type": "Report / Grey Literature",
-      "published": "2026-11-12"
+      "published": "2026-11-12",
+      "saq": "List THREE priorities for cross-border coordination identified at the Canada–US wastewater surveillance workshop.",
+      "oral": "Neighbouring jurisdictions interpret a regional surveillance signal differently. How would you establish shared decision rules and communication responsibilities before the next alert?"
     },
     {
       "id": "bae937f05790ae97321f",
@@ -1350,7 +1546,9 @@
       "category": "Guidance",
       "subject": "maternal",
       "type": "Practice Guideline",
-      "published": "2026-10-16"
+      "published": "2026-10-16",
+      "saq": "List TWO points in pregnancy addressed by the screening recommendation and BOTH infections covered by the statement.",
+      "oral": "A prenatal network has low uptake of repeat screening. How would you assess the gap and explain the role of modelling in the recommendation to clinicians?"
     },
     {
       "id": "51da09b678252d5dffc0",
@@ -1360,7 +1558,9 @@
       "category": "Surveillance",
       "subject": "communicable",
       "type": "Surveillance Report",
-      "published": "2026-10-16"
+      "published": "2026-10-16",
+      "saq": "List THREE risk behaviours or barriers to harm reduction measured in the Canadian federal prison survey.",
+      "oral": "A correctional health team wants to improve access to sexual health supplies. How would you use the survey findings and obtain confidential feedback from incarcerated people?"
     },
     {
       "id": "58c3d9428183e9b39095",
@@ -1370,7 +1570,9 @@
       "category": "Surveillance",
       "subject": "communicable",
       "type": "Surveillance Report",
-      "published": "2026-10-16"
+      "published": "2026-10-16",
+      "saq": "List FOUR domains assessed in the 2024 Tracks questionnaire for Two-Spirit, gay, bisexual, trans and queer men and non-binary people.",
+      "oral": "A community advisory group asks how to report the findings on discrimination and prevention services. How would you describe representativeness and avoid deficit-based interpretations?"
     },
     {
       "id": "4f828f5460be93166ca3",
@@ -1380,7 +1582,9 @@
       "category": "Reports",
       "subject": "health-promotion",
       "type": "Original Research",
-      "published": "2026-12-03"
+      "published": "2026-12-03",
+      "saq": "List FOUR lung cancer outcomes compared between Inuit and non-Indigenous adults in the census-linked cohort.",
+      "oral": "An Inuit health organization asks what the observed differences imply for cancer services. How would you discuss the cohort’s geographic coverage and plan a community-led assessment of access?"
     },
     {
       "id": "0b02036240fc4be770cf",
@@ -1390,7 +1594,9 @@
       "category": "Reports",
       "subject": "health-promotion",
       "type": "Original Research",
-      "published": "2026-12-03"
+      "published": "2026-12-03",
+      "saq": "List the TWO sources of social support examined in the Quebec adolescent study and the exposure–outcome relationship they were tested against.",
+      "oral": "A school board interprets the findings as proof that raising family support will prevent anxiety. How would you explain effect modification and the limits of cross-sectional evidence?"
     },
     {
       "id": "b4d0e4b2e87f5733915d",
@@ -1400,7 +1606,9 @@
       "category": "Reports",
       "subject": "health-promotion",
       "type": "Original Research",
-      "published": "2026-12-04"
+      "published": "2026-12-04",
+      "saq": "List THREE ways Black community members contributed to the design of the Greater Toronto Area smoking cessation intervention.",
+      "oral": "A health unit wants to replicate this intervention in another city. How would you share decision-making with local Black communities and assess cultural relevance before launch?"
     },
     {
       "id": "6891338b01b0b26239da",
@@ -1410,7 +1618,9 @@
       "category": "Reports",
       "subject": "health-promotion",
       "type": "Original Research",
-      "published": "2026-11-30"
+      "published": "2026-11-30",
+      "saq": "List the THREE mental health exposure groups studied in relation to COVID-19 vaccine hesitancy. For which groups did the association vary over time?",
+      "oral": "A campaign team wants to predict an individual’s vaccine decision from their mental health history. How would you interpret the repeated surveys and recommend a respectful communication strategy?"
     },
     {
       "id": "54e92fefae4e63172448",
@@ -1420,7 +1630,9 @@
       "category": "Reports",
       "subject": "methods",
       "type": "Original Research",
-      "published": "2026-11-19"
+      "published": "2026-11-19",
+      "saq": "List the TWO data sources linked in Learning From Our Ancestors and the reference population used for age standardization.",
+      "oral": "A reporter equates the proportion of deaths that were premature with the chance of dying prematurely. How would you explain that distinction and involve participating First Nations in reporting the results?"
     },
     {
       "id": "2b2477a1f0a2ee6aa36f",
@@ -1430,7 +1642,9 @@
       "category": "Reports",
       "subject": "health-promotion",
       "type": "Original Research",
-      "published": "2026-10-29"
+      "published": "2026-10-29",
+      "saq": "List the FOUR product or policy attributes varied in the Canadian discrete choice experiment on tobacco and vaping preferences.",
+      "oral": "A regulator wants to forecast actual purchasing after a change in nicotine policy. How would you interpret the stated choices and assess whether substitution occurs in practice?"
     },
     {
       "id": "839e55a62be157b2e5b2",
@@ -1440,7 +1654,9 @@
       "category": "Reports",
       "subject": "health-promotion",
       "type": "Original Research",
-      "published": "2026-10-27"
+      "published": "2026-10-27",
+      "saq": "List the FOUR substances for which the student survey examined past-month use. Which was most common and which was used most frequently?",
+      "oral": "A school board wants to prioritize prevention based on past-month prevalence alone. How would adding frequency and age of initiation affect your advice?"
     },
     {
       "id": "9a177a33322bcc1762b2",
@@ -1450,7 +1666,9 @@
       "category": "Reports",
       "subject": "systems",
       "type": "Original Research",
-      "published": "2026-10-27"
+      "published": "2026-10-27",
+      "saq": "List FOUR dimensions of post-treatment mammography compared between First Nations and non-First Nations women in Ontario.",
+      "oral": "A cancer agency interprets statistically non-significant differences as proof of equitable follow-up. What would you review before accepting that conclusion?"
     },
     {
       "id": "d8c03d43601594072ec4",
@@ -1460,7 +1678,9 @@
       "category": "Reports",
       "subject": "maternal",
       "type": "Original Research",
-      "published": "2026-10-21"
+      "published": "2026-10-21",
+      "saq": "List the THREE immigration groups compared in the cohort study of perinatal outcomes among economic class immigrants.",
+      "oral": "A provincial report pools all economic class immigrants into a single perinatal indicator. How would you use this study to assess which differences that approach could conceal?"
     },
     {
       "id": "8ac4fc6cc489af46e0e8",
@@ -1470,7 +1690,9 @@
       "category": "Reports",
       "subject": "communicable",
       "type": "Original Research",
-      "published": "2026-10-13"
+      "published": "2026-10-13",
+      "saq": "List THREE structural or system-level factors influencing access to syphilis and other STBBI testing in the Kingston interviews.",
+      "oral": "An outreach clinic offers free testing but attendance remains low. How would you work with clients of housing and harm reduction services to address the barriers described in Kingston?"
     },
     {
       "id": "bbc9ad83a8d90492981d",
@@ -1480,7 +1702,9 @@
       "category": "Reports",
       "subject": "emergency",
       "type": "Original Research",
-      "published": "2026-09-28"
+      "published": "2026-09-28",
+      "saq": "List FOUR steps in the multi-criteria decision analysis used to prioritize zoonoses for Canadian health professional education.",
+      "oral": "A provincial team has funding for only a few continuing education modules. How would you adapt the national ranking to local needs and assess how the choice of weights affects priorities?"
     },
     {
       "id": "7a1ae975440d977cfee3",
@@ -1490,7 +1714,9 @@
       "category": "Reports",
       "subject": "maternal",
       "type": "Original Research",
-      "published": "2026-09-24"
+      "published": "2026-09-24",
+      "saq": "List THREE enablers of school-based HPV immunization identified in the Alberta interviews.",
+      "oral": "A school district has lower HPV vaccine uptake despite offering clinics at every school. How would you use the interview findings to investigate the gap and design a response with parents?"
     },
     {
       "id": "20b62035d1d8918f5556",
@@ -1500,7 +1726,9 @@
       "category": "Reports",
       "subject": "methods",
       "type": "Original Research",
-      "published": "2026-09-18"
+      "published": "2026-09-18",
+      "saq": "List the TWO phases used to develop the Canadian public health surveillance vision and one output of each phase.",
+      "oral": "A provincial director wants to adopt the consensus statements as performance standards. How would you assess whose perspectives were represented and which statements can be measured?"
     },
     {
       "id": "5206785afdad3f1fc1a9",
@@ -1511,7 +1739,9 @@
       "subject": "methods",
       "type": "News / Announcement",
       "published": "2026-11-30",
-      "excerpt": "An introduction to the Cochrane-Campbell handbook on methods for qualitative evidence synthesis."
+      "excerpt": "An introduction to the Cochrane-Campbell handbook on methods for qualitative evidence synthesis.",
+      "saq": "List the THREE main sections of the Cochrane-Campbell Handbook for Qualitative Evidence Synthesis.",
+      "oral": "A review team wants to understand why families decline a preventive service. How would you use the handbook to plan the synthesis and arrange a credible peer review?"
     },
     {
       "id": "4a8d8df5650cd676a07a",
@@ -1522,7 +1752,9 @@
       "subject": "maternal",
       "type": "Systematic Review / Meta-analysis",
       "published": "2026-11-17",
-      "excerpt": "Cochrane’s summary of its systematic review of kangaroo care for small newborns."
+      "excerpt": "Cochrane’s summary of its systematic review of kangaroo care for small newborns.",
+      "saq": "List FOUR newborn outcomes that Cochrane’s review of kangaroo care found may improve compared with standard care.",
+      "oral": "A neonatal unit wants to expand kangaroo care. How would you explain the certainty of the benefits to families and address barriers for caregivers who cannot remain in hospital all day?"
     },
     {
       "id": "c56801999f129f14c63a",
@@ -1533,7 +1765,9 @@
       "subject": "maternal",
       "type": "Systematic Review / Meta-analysis",
       "published": "2026-11-17",
-      "excerpt": "Cochrane’s summary of its review of daily iron supplementation and anaemia in children and adolescents."
+      "excerpt": "Cochrane’s summary of its review of daily iron supplementation and anaemia in children and adolescents.",
+      "saq": "List THREE gastrointestinal effects considered in Cochrane’s review of daily iron supplementation and describe the certainty of the findings for iron alone.",
+      "oral": "A school district proposes universal daily iron supplements. How would you weigh the evidence on anaemia and adverse effects against local need before recommending a policy?"
     },
     {
       "id": "19e2890acddffb7f0daf",
@@ -1544,7 +1778,9 @@
       "subject": "communicable",
       "type": "Surveillance Report",
       "published": "2026-12-10",
-      "excerpt": "US data on severe pertussis provide a comparison for Canadian infant protection and immunization planning."
+      "excerpt": "US data on severe pertussis provide a comparison for Canadian infant protection and immunization planning.",
+      "saq": "List FOUR strategies the CDC report identifies for preventing severe pertussis.",
+      "oral": "A Canadian region is seeing pertussis admissions among young infants. How would you assess whether the US hospitalization findings apply locally and identify gaps in protection?"
     },
     {
       "id": "07952ab1ca972c0db3be",
@@ -1555,7 +1791,9 @@
       "subject": "systems",
       "type": "Practice Guideline",
       "published": "2026-12-11",
-      "excerpt": "Compare WHO guidance on sepsis care with Canadian approaches to patient safety and health system planning."
+      "excerpt": "Compare WHO guidance on sepsis care with Canadian approaches to patient safety and health system planning.",
+      "saq": "List FOUR areas of early inpatient sepsis management covered by the WHO guidelines.",
+      "oral": "Hospitals in your region use different sepsis care pathways. How would you use the WHO guidance to design a quality review of the first 48 hours of care across sites?"
     },
     {
       "id": "acee29ba23e6b8a5820d",
@@ -1566,7 +1804,9 @@
       "subject": "all",
       "type": "Report / Grey Literature",
       "published": "2026-12-09",
-      "excerpt": "Use the global malaria trends to inform risk assessment for Canadian travellers and imported cases."
+      "excerpt": "Use the global malaria trends to inform risk assessment for Canadian travellers and imported cases.",
+      "saq": "List FOUR dimensions of the global malaria response assessed in the 2026 WHO report.",
+      "oral": "A Canadian travel clinic reports more imported malaria cases. How would you use the global report alongside local data to assess the increase and update outreach priorities?"
     },
     {
       "id": "eeffe2f68ffcbeba5f32",
@@ -1577,7 +1817,9 @@
       "subject": "health-promotion",
       "type": "Report / Grey Literature",
       "published": "2026-12-09",
-      "excerpt": "This summary report examines chronic disease among Indigenous women and gender-diverse people in Canada."
+      "excerpt": "This summary report examines chronic disease among Indigenous women and gender-diverse people in Canada.",
+      "saq": "List FOUR groups of chronic conditions covered in the NCCIH report on Indigenous women and gender-diverse people.",
+      "oral": "A regional team proposes a single chronic disease prevention program for all Indigenous women. How would you apply the report’s intersectional approach and support community-led priority setting?"
     },
     {
       "id": "3ff89928fbc00e785697",
@@ -1588,7 +1830,9 @@
       "subject": "health-promotion",
       "type": "Report / Grey Literature",
       "published": "2026-11-18",
-      "excerpt": "Consider the role of Indigenous self-determination in culturally safe digital mental health services."
+      "excerpt": "Consider the role of Indigenous self-determination in culturally safe digital mental health services.",
+      "saq": "List THREE foundations NCCIH identifies for digital innovations that support Indigenous mental wellness.",
+      "oral": "A remote community is considering a digital mental wellness service. How would you support community control over design and determine whether the service improves culturally safe access?"
     },
     {
       "id": "0e74327748e5ffb56e18",
@@ -1599,7 +1843,9 @@
       "subject": "all",
       "type": "Report / Grey Literature",
       "published": "2026-11-02",
-      "excerpt": "A collection of stories from Carrier and Sekani Elders about culture, language, identity and community."
+      "excerpt": "A collection of stories from Carrier and Sekani Elders about culture, language, identity and community.",
+      "saq": "List FOUR themes that ground the teachings of Carrier and Sekani Elders in the NCCIH description of Strength For All.",
+      "oral": "A training program wants to incorporate Elders’ stories from this collection. How would you approach permission, relationships and community direction before using them?"
     },
     {
       "id": "e34676fc0500ce0a99f0",
@@ -1610,7 +1856,9 @@
       "subject": "systems",
       "type": "Website / Toolkit",
       "published": "2026-10-14",
-      "excerpt": "A resource for learning about Indigenous cultural safety in primary care."
+      "excerpt": "A resource for learning about Indigenous cultural safety in primary care.",
+      "saq": "List THREE features of the Alhgoh course that make cultural safety training accessible to primary and community care providers.",
+      "oral": "A BC primary care network plans to offer Alhgoh to all staff. How would you assess whether learning translates into changes that Indigenous patients experience as safer care?"
     },
     {
       "id": "e33d7773ff73aa65751c",
@@ -1621,7 +1869,9 @@
       "subject": "environment",
       "type": "Website / Toolkit",
       "updated": "2026-12-07",
-      "excerpt": "A public health overview of Wolbachia and its relevance to mosquito-borne disease prevention."
+      "excerpt": "A public health overview of Wolbachia and its relevance to mosquito-borne disease prevention.",
+      "saq": "List THREE factors NCCID identifies when describing the distribution of Wolbachia in insect populations.",
+      "oral": "Residents are concerned that finding Wolbachia in mosquitoes means a new human disease is circulating. How would you use the NCCID debrief to respond and address uncertainty?"
     },
     {
       "id": "a901beda1e79fa1bb234",
@@ -1632,7 +1882,9 @@
       "subject": "management",
       "type": "Report / Grey Literature",
       "published": "2026-10-22",
-      "excerpt": "Explore how a national public health centre sets priorities and plans its work on infectious diseases."
+      "excerpt": "Explore how a national public health centre sets priorities and plans its work on infectious diseases.",
+      "saq": "List the THREE strategic priorities in the NCCID 2025–2030 plan.",
+      "oral": "A regional health unit wants to improve communication about climate-sensitive infections in remote communities. How would you draw on all three NCCID priorities and evaluate the partnership?"
     }
   ]
 }

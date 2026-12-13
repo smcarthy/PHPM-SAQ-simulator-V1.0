@@ -3,6 +3,7 @@
   --ink: #102f4d;
   --muted: #49627a;
   --teal: #096876;
+  --pine: #176071; /* Middle pine trees in assets/news/shore.svg */
   --line: #d7e2ec;
 }
 [hidden] { display: none !important; }
@@ -66,6 +67,8 @@ dialog p { line-height: 1.52; margin: 6px 0 0; font-size: .94rem; }
 .modes button[aria-pressed=true] { background: var(--teal); color: white; }
 #weekly[aria-pressed=true] { background: #ffda73; color: #483203; box-shadow: inset 0 0 0 1px #e8b12e; }
 #weekly[aria-pressed=false] { color: #754900; background: #fff6d9; }
+#recent[aria-pressed=true] { background: var(--pine); }
+#recent[aria-pressed=false] { color: var(--pine); }
 .modes button[aria-pressed=false]:hover { background: #e2f4f7; }
 .search-tools { flex: 1; max-width: 530px; gap: 8px; }
 .search { flex: 1; min-width: 0; }
@@ -102,6 +105,9 @@ article {
 }
 article:hover, article:focus-within { border-color: #81b8c5; box-shadow: var(--shadow-raised); }
 article.current-pick {
+  --study-bg: linear-gradient(120deg, #fff9e5, #fffef9 84%);
+  --study-line: #e6c46d;
+  --study-ink: #805209;
   background: linear-gradient(105deg, #fff1bd, #fff9e7 72%);
   border-color: #eac35c;
   border-left: 5px solid #db9f13;
@@ -112,6 +118,16 @@ article.current-pick:is(:hover, :focus-within) { border-color: #c98909; }
   display: inline-block; margin-right: 5px; padding: 3px 9px; background: #ffdf85;
   color: #5f3c00; font-weight: 700; border-radius: 12px; white-space: nowrap;
 }
+article.recent-update {
+  --study-bg: linear-gradient(120deg, #effaf4, #fcfffd 84%);
+  --study-line: #9bcbb9;
+  --study-ink: var(--pine);
+  background: linear-gradient(105deg, #d8f0e6, #f1faf6 72%);
+  border-color: #99cbbb;
+  border-left: 5px solid var(--pine);
+}
+article.recent-update:is(:hover, :focus-within) { border-color: var(--pine); }
+.recent-update .pick-label { color: #103e52; background: #bce3d6; }
 .meta, .tag { display: flex; align-items: center; }
 .meta { justify-content: space-between; gap: 7px; flex-wrap: wrap; }
 .date { font-weight: 600; font-size: .76rem; color: var(--muted); }
@@ -132,15 +148,20 @@ article:hover a, h3 a:focus-visible { color: var(--teal); text-decoration: under
 
 .tag.topic { padding: 0; color: var(--ink); font-size: .85rem; gap: 9px; }
 .tag img { width: 29px; height: 29px; border-radius: 6px; }
-.talk { font-size: .86rem; align-self: flex-start; min-height: 36px; }
+.talk { color: var(--study-ink, var(--teal)); font-size: .86rem; align-self: flex-start; min-height: 36px; }
 .talk svg { width: 16px; height: 16px; }
-.study { padding: 14px 18px; border-radius: 9px; font-size: .92rem; line-height: 1.5; background: #eff8fa; border-left: 3px solid #187989; }
+.study {
+  box-sizing: border-box; padding: 16px 19px; margin-top: 4px; border-radius: 12px;
+  font-size: .92rem; line-height: 1.5; background: var(--study-bg, #fcfdfe);
+  border: 1px solid var(--study-line, #c4d6e1);
+}
+.study h4 { font-size: .98rem; letter-spacing: -.015em; padding-bottom: 9px; border-bottom: 1px solid var(--study-line, #d7e2ec); }
 .study h4, .study p { margin: 0; }
-.study h5 { color: var(--teal); margin: 10px 0 2px; font-size: .92rem; }
+.study h5 { color: var(--study-ink, var(--teal)); margin: 11px 0 2px; font-size: .87rem; }
 @media (min-width: 1081px) and (min-height: 680px) {
   #cards.list .study {
     position: absolute; right: 14px; top: calc(100% - 9px); width: min(460px, 60%); z-index: 3;
-    border: 1px solid #aeced7; box-shadow: 0 10px 36px #122c4626; background: white;
+    margin-top: 0; box-shadow: 0 10px 36px #122c4626;
   }
  #cards.list .study.above { bottom: calc(100% - 9px); top: auto; }
 }
