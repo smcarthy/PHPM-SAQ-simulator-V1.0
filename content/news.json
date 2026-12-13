@@ -25,7 +25,7 @@
           "updated": "2026-12-04",
           "category": "Policy & programs",
           "subject": "communicable",
-          "type": "News release",
+          "type": "News / Announcement",
           "summary": "Canada’s three-year Antimicrobial Innovation Pilot will test incentives to bring up to two priority antimicrobial drugs to Canadian hospitals.",
           "saq": "List THREE goals of the Antimicrobial Innovation Pilot described in the PHAC announcement.",
           "oral": "You advise a provincial health ministry. How would you assess whether the pilot improves hospital access to priority drugs while supporting appropriate antimicrobial use?"
@@ -37,7 +37,7 @@
           "updated": "2026-12-02",
           "category": "Surveillance",
           "subject": "health-promotion",
-          "type": "Research",
+          "type": "Original Research",
           "summary": "The Canadian Health Measures Survey found differences in dental coverage, access to care and tooth decay by household income.",
           "saq": "List FOUR indicators of oral health or access to dental care that differed between the lowest and highest income quartiles. State the direction of each difference.",
           "oral": "Your board of health is considering a school dental program. The survey found dental caries in 72% of children aged 6 to 11 in the lowest income quartile and 43% in the highest. How would you assess local need and evaluate whether the program narrows that gap?"
@@ -49,7 +49,7 @@
           "updated": "2026-12-01",
           "category": "Surveillance",
           "subject": "maternal",
-          "type": "Surveillance",
+          "type": "Surveillance Report",
           "summary": "New estimates for children and youth aged 1 to 17 cover mental health, access to primary care and other health needs.",
           "saq": "List FOUR health topics measured in the 2025 Canadian Health Survey on Children and Youth.",
           "oral": "A school board wants to apply the survey estimates to all local children. How would you explain who the estimates represent and identify whose experiences might be missing?"
@@ -70,7 +70,9 @@
       "published": null,
       "updated": "2026-12-11",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "New data from the 2024-2025 Canadian Sexual and Reproductive Health Survey are now available."
+      "excerpt": "New data from the 2024-2025 Canadian Sexual and Reproductive Health Survey are now available.",
+      "subject": "maternal",
+      "type": "Surveillance Report"
     },
     {
       "id": "ce0c018e3188c86f0147",
@@ -83,7 +85,9 @@
       "published": null,
       "updated": "2026-12-10",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "In this analysis, data from the 2025 Canadian Community Health Survey and the 2025 Canadian Health Survey on Children and Youth provides useful insights into mental health…"
+      "excerpt": "In this analysis, data from the 2025 Canadian Community Health Survey and the 2025 Canadian Health Survey on Children and Youth provides useful insights into mental health…",
+      "subject": "health-promotion",
+      "type": "Original Research"
     },
     {
       "id": "f6b61bd13a6d0d094566",
@@ -96,7 +100,9 @@
       "published": null,
       "updated": "2026-12-04",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "The Honourable Marjorie Michel, Minister of Health, announced the launch of the Antimicrobial Innovation Pilot, a first-of-its-kind initiative in Canada to help improve access to…"
+      "excerpt": "The Honourable Marjorie Michel, Minister of Health, announced the launch of the Antimicrobial Innovation Pilot, a first-of-its-kind initiative in Canada to help improve access to…",
+      "subject": "communicable",
+      "type": "News / Announcement"
     },
     {
       "id": "e1e85bd7fa846f3aaacf",
@@ -109,7 +115,9 @@
       "published": null,
       "updated": "2026-12-04",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, the Honourable Buckley Belanger, Secretary of State for Rural Development, on behalf of the Honourable Marjorie Michel, Minister of Health, announced more than $1.4 million in…"
+      "excerpt": "Today, the Honourable Buckley Belanger, Secretary of State for Rural Development, on behalf of the Honourable Marjorie Michel, Minister of Health, announced more than $1.4 million in…",
+      "subject": "systems",
+      "type": "News / Announcement"
     },
     {
       "id": "fe0b2c9266fcecb26c5d",
@@ -122,7 +130,9 @@
       "published": null,
       "updated": "2026-12-03",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Disability prevalence among Indigenous people increased from 2017 to 2022 among First Nations people living off reserve (+8 percentage points to 40%), Métis (+10 percentage points to…"
+      "excerpt": "Disability prevalence among Indigenous people increased from 2017 to 2022 among First Nations people living off reserve (+8 percentage points to 40%), Métis (+10 percentage points to…",
+      "subject": "methods",
+      "type": "Original Research"
     },
     {
       "id": "ab715b86bfce1e481a62",
@@ -135,7 +145,9 @@
       "published": null,
       "updated": "2026-12-02",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "New analysis of the 2022 to 2024 Canadian Health Measures Survey provides a more detailed picture of oral health in Canada."
+      "excerpt": "New analysis of the 2022 to 2024 Canadian Health Measures Survey provides a more detailed picture of oral health in Canada.",
+      "subject": "health-promotion",
+      "type": "Original Research"
     },
     {
       "id": "546cc60e901c04fe2a6e",
@@ -148,7 +160,9 @@
       "published": null,
       "updated": "2026-12-02",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, Statistics Canada is releasing new data from the Canadian Coroner and Medical Examiner Database (CCMED)."
+      "excerpt": "Today, Statistics Canada is releasing new data from the Canadian Coroner and Medical Examiner Database (CCMED).",
+      "subject": "methods",
+      "type": "Website / Toolkit"
     },
     {
       "id": "514a43f841822859b627",
@@ -161,7 +175,9 @@
       "published": null,
       "updated": "2026-12-01",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "As we mark World AIDS Day and the beginning of Indigenous Peoples and HIV/AIDS Awareness Week, we remember those who have lost their lives to AIDS-related illnesses and recognize the…"
+      "excerpt": "As we mark World AIDS Day and the beginning of Indigenous Peoples and HIV/AIDS Awareness Week, we remember those who have lost their lives to AIDS-related illnesses and recognize the…",
+      "subject": "communicable",
+      "type": "News / Announcement"
     },
     {
       "id": "16a0ff94add55acc342e",
@@ -174,7 +190,9 @@
       "published": null,
       "updated": "2026-12-01",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, Statistics Canada is releasing new data from the 2025 Canadian Health Survey on Children and Youth (CHSCY)."
+      "excerpt": "Today, Statistics Canada is releasing new data from the 2025 Canadian Health Survey on Children and Youth (CHSCY).",
+      "subject": "maternal",
+      "type": "Surveillance Report"
     },
     {
       "id": "d92d028659a5d327b922",
@@ -187,7 +205,9 @@
       "published": null,
       "updated": "2026-11-25",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, announced more than $21 million over five years to support 16 projects that will prevent and address child maltreatment…"
+      "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, announced more than $21 million over five years to support 16 projects that will prevent and address child maltreatment…",
+      "subject": "maternal",
+      "type": "News / Announcement"
     },
     {
       "id": "7af68fb13d4ed2af6229",
@@ -200,7 +220,9 @@
       "published": null,
       "updated": "2026-11-24",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "New results from the Canadian Health Measures Survey (CHMS) provide an updated overview of prescription medication use among Canadians aged 1 to 79 years for the 2022-to-2024 period…"
+      "excerpt": "New results from the Canadian Health Measures Survey (CHMS) provide an updated overview of prescription medication use among Canadians aged 1 to 79 years for the 2022-to-2024 period…",
+      "subject": "methods",
+      "type": "Surveillance Report"
     },
     {
       "id": "301fa2366fae9e9da526",
@@ -213,7 +235,9 @@
       "published": null,
       "updated": "2026-11-18",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "A person-centred approach is an essential component of quality health care. Furthermore, asking patients how they rate their care is a key element of health care evaluation."
+      "excerpt": "A person-centred approach is an essential component of quality health care. Furthermore, asking patients how they rate their care is a key element of health care evaluation.",
+      "subject": "methods",
+      "type": "Report / Grey Literature"
     },
     {
       "id": "db570542fc9d389d2f01",
@@ -226,7 +250,9 @@
       "published": null,
       "updated": "2026-11-17",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "During Lung Cancer Awareness Month, we acknowledge those living with lung cancer, remember those we have lost, and remain committed to preventing the disease and supporting people…"
+      "excerpt": "During Lung Cancer Awareness Month, we acknowledge those living with lung cancer, remember those we have lost, and remain committed to preventing the disease and supporting people…",
+      "subject": "health-promotion",
+      "type": "News / Announcement"
     },
     {
       "id": "d555abe53b3323c296ab",
@@ -239,7 +265,9 @@
       "published": null,
       "updated": "2026-11-16",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Addiction awareness starts with understanding and compassion."
+      "excerpt": "Addiction awareness starts with understanding and compassion.",
+      "subject": "health-promotion",
+      "type": "News / Announcement"
     },
     {
       "id": "77416a9071ed4892a23a",
@@ -252,7 +280,9 @@
       "published": null,
       "updated": "2026-11-15",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, Natilien Joseph, Member of Parliament for Longueuil—Saint-Hubert, Bienvenu-Olivier Ntumba, Member of Parliament for…"
+      "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, Natilien Joseph, Member of Parliament for Longueuil—Saint-Hubert, Bienvenu-Olivier Ntumba, Member of Parliament for…",
+      "subject": "systems",
+      "type": "News / Announcement"
     },
     {
       "id": "3895f40159a9b53d4571",
@@ -265,7 +295,9 @@
       "published": null,
       "updated": "2026-11-15",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, Maggie Chi, Parliamentary Secretary to the Minister of Health, and the Honourable Helena Jaczek, Member of Parliament for Markham—Stouffville, met with partners and stakeholders…"
+      "excerpt": "Today, Maggie Chi, Parliamentary Secretary to the Minister of Health, and the Honourable Helena Jaczek, Member of Parliament for Markham—Stouffville, met with partners and stakeholders…",
+      "subject": "systems",
+      "type": "News / Announcement"
     },
     {
       "id": "b5279bbf6630d9c58cab",
@@ -278,7 +310,9 @@
       "published": null,
       "updated": "2026-10-30",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, Statistics Canada is releasing estimates of life expectancy at birth and at age 65 years from 2006 to 2024 by sex, province, territory, health region and peer group (2023…"
+      "excerpt": "Today, Statistics Canada is releasing estimates of life expectancy at birth and at age 65 years from 2006 to 2024 by sex, province, territory, health region and peer group (2023…",
+      "subject": "methods",
+      "type": "Surveillance Report"
     },
     {
       "id": "f5896e4e963ed3498361",
@@ -291,7 +325,9 @@
       "published": null,
       "updated": "2026-10-29",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "This release of The Daily discusses details of suicide which may be triggering to some. If you or someone you know is thinking about suicide, help is available. You are not alone."
+      "excerpt": "This release of The Daily discusses details of suicide which may be triggering to some. If you or someone you know is thinking about suicide, help is available. You are not alone.",
+      "subject": "methods",
+      "type": "Website / Toolkit"
     },
     {
       "id": "7b75a67e47211bbf317f",
@@ -304,7 +340,9 @@
       "published": null,
       "updated": "2026-10-28",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Yesterday, as the Chief Public Health Officer of Canada, I released The State of Public Health in Canada 2026 annual report."
+      "excerpt": "Yesterday, as the Chief Public Health Officer of Canada, I released The State of Public Health in Canada 2026 annual report.",
+      "subject": "all",
+      "type": "News / Announcement"
     },
     {
       "id": "ba6c191f6c22f0d95ed9",
@@ -317,7 +355,9 @@
       "published": null,
       "updated": "2026-10-21",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Public health recommendations, such as the one for adults to accumulate at least 150 minutes of moderate-to-vigorous physical activity per week, are useful for tracking…"
+      "excerpt": "Public health recommendations, such as the one for adults to accumulate at least 150 minutes of moderate-to-vigorous physical activity per week, are useful for tracking…",
+      "subject": "methods",
+      "type": "Report / Grey Literature"
     },
     {
       "id": "2d990d4cdd21c069d483",
@@ -330,7 +370,9 @@
       "published": null,
       "updated": "2026-10-20",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, announced more than $6 million in funding under the Substance Use and Addictions Program and the Supporting Community Mental…"
+      "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, announced more than $6 million in funding under the Substance Use and Addictions Program and the Supporting Community Mental…",
+      "subject": "systems",
+      "type": "Policy / Legislation"
     },
     {
       "id": "f8f8c81526b0bc11fdce",
@@ -343,7 +385,9 @@
       "published": null,
       "updated": "2026-10-19",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": ""
+      "excerpt": "",
+      "subject": "communicable",
+      "type": "Outbreak / Health Alert"
     },
     {
       "id": "0bc52876dcde68b1972b",
@@ -356,7 +400,9 @@
       "published": null,
       "updated": "2026-10-19",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "This release marks the first time the Canadian Health Measures Survey (CHMS) has reported findings from dual-energy X-ray absorptiometry (DXA) scans."
+      "excerpt": "This release marks the first time the Canadian Health Measures Survey (CHMS) has reported findings from dual-energy X-ray absorptiometry (DXA) scans.",
+      "subject": "methods",
+      "type": "Surveillance Report"
     },
     {
       "id": "7f7e492de1bf7990e110",
@@ -369,7 +415,9 @@
       "published": null,
       "updated": "2026-10-16",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, Canada’s Federal, Provincial and Territorial (FPT) Ministers of Health and Ministers of Mental Health, Addictions, and Recovery met in Winnipeg to discuss key health priorities…"
+      "excerpt": "Today, Canada’s Federal, Provincial and Territorial (FPT) Ministers of Health and Ministers of Mental Health, Addictions, and Recovery met in Winnipeg to discuss key health priorities…",
+      "subject": "systems",
+      "type": "News / Announcement"
     },
     {
       "id": "e8a3ed31885058995b25",
@@ -382,7 +430,9 @@
       "published": null,
       "updated": "2026-10-15",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Canadians expect timely access to safe and effective drugs and medical devices."
+      "excerpt": "Canadians expect timely access to safe and effective drugs and medical devices.",
+      "subject": "systems",
+      "type": "Report / Grey Literature"
     },
     {
       "id": "1fd23c2c2a6d7ce128c7",
@@ -395,7 +445,9 @@
       "published": null,
       "updated": "2026-10-15",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "From July 1 to September 30, 2026, Health Canada approved 16 new drug submissions (14 pharmaceuticals, 2 biologics) and 540 new medical devices, including 27 Class IV medical devices…"
+      "excerpt": "From July 1 to September 30, 2026, Health Canada approved 16 new drug submissions (14 pharmaceuticals, 2 biologics) and 540 new medical devices, including 27 Class IV medical devices…",
+      "subject": "systems",
+      "type": "Report / Grey Literature"
     },
     {
       "id": "47d64883e22c4af128e0",
@@ -408,7 +460,9 @@
       "published": null,
       "updated": "2026-10-14",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": ""
+      "excerpt": "",
+      "subject": "systems",
+      "type": "News / Announcement"
     },
     {
       "id": "a4e2239cf7e33de8f33f",
@@ -421,7 +475,9 @@
       "published": null,
       "updated": "2026-10-13",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, announced the appointment of George Mutwiri to the Canadian Institutes of Health Research (CIHR) Governing Council."
+      "excerpt": "Today, the Honourable Marjorie Michel, Minister of Health, announced the appointment of George Mutwiri to the Canadian Institutes of Health Research (CIHR) Governing Council.",
+      "subject": "management",
+      "type": "News / Announcement"
     },
     {
       "id": "17bc8e2ec7bd177304c4",
@@ -434,7 +490,9 @@
       "published": null,
       "updated": "2026-10-09",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "As we mark World Mental Health Day and bring Mental Illness Awareness Week to a close this weekend, we reflect on the importance of having open conversations about mental health."
+      "excerpt": "As we mark World Mental Health Day and bring Mental Illness Awareness Week to a close this weekend, we reflect on the importance of having open conversations about mental health.",
+      "subject": "health-promotion",
+      "type": "News / Announcement"
     },
     {
       "id": "1b2dcda6a2be62640b4c",
@@ -447,7 +505,9 @@
       "published": null,
       "updated": "2026-10-09",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, the Honourable Brendan Hanley, Member of Parliament for Yukon, on behalf of the Honourable Marjorie Michel, Minister of Health, and the Honourable Brad Cathers, Yukon’s Minister…"
+      "excerpt": "Today, the Honourable Brendan Hanley, Member of Parliament for Yukon, on behalf of the Honourable Marjorie Michel, Minister of Health, and the Honourable Brad Cathers, Yukon’s Minister…",
+      "subject": "systems",
+      "type": "Policy / Legislation"
     },
     {
       "id": "73613b17d4aa0893a07c",
@@ -460,7 +520,9 @@
       "published": null,
       "updated": "2026-09-21",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "On World Alzheimer’s Day, the Minister raises awareness of dementia and highlights Canada’s latest national dementia strategy report and the authorization of two new treatments for…"
+      "excerpt": "On World Alzheimer’s Day, the Minister raises awareness of dementia and highlights Canada’s latest national dementia strategy report and the authorization of two new treatments for…",
+      "subject": "health-promotion",
+      "type": "News / Announcement"
     },
     {
       "id": "8116704b39f3d2b89dc2",
@@ -473,7 +535,9 @@
       "published": null,
       "updated": "2026-09-18",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "The Government of Canada is committed to supporting people in Canada who have experienced a serious and permanent vaccine-related injury through the Vaccine Impact Assistance Program…"
+      "excerpt": "The Government of Canada is committed to supporting people in Canada who have experienced a serious and permanent vaccine-related injury through the Vaccine Impact Assistance Program…",
+      "subject": "communicable",
+      "type": "News / Announcement"
     },
     {
       "id": "7505d814df4bf44b236b",
@@ -486,7 +550,9 @@
       "published": null,
       "updated": "2026-09-10",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Today, on behalf of the Honourable Marjorie Michel, Minister of Health, Doug Eyolfson, Member of Parliament for Winnipeg West, alongside the Chief Public Health Officer of Canada, Dr."
+      "excerpt": "Today, on behalf of the Honourable Marjorie Michel, Minister of Health, Doug Eyolfson, Member of Parliament for Winnipeg West, alongside the Chief Public Health Officer of Canada, Dr.",
+      "subject": "communicable",
+      "type": "News / Announcement"
     },
     {
       "id": "18203ddef8bb00ff7a7e",
@@ -499,7 +565,9 @@
       "published": null,
       "updated": "2026-09-10",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "On World Suicide Prevention Day, we renew our commitment to preventing suicide, to supporting people who may be struggling, and to creating spaces for open, compassionate conversations…"
+      "excerpt": "On World Suicide Prevention Day, we renew our commitment to preventing suicide, to supporting people who may be struggling, and to creating spaces for open, compassionate conversations…",
+      "subject": "health-promotion",
+      "type": "News / Announcement"
     },
     {
       "id": "1e6bb9d9f72f24f7b97b",
@@ -512,7 +580,9 @@
       "published": null,
       "updated": "2026-08-31",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "Cancer remains the leading cause of death in Canada. An estimated 42 percent of people in Canada will face a cancer diagnosis in their lifetime, and 22% will die from the disease."
+      "excerpt": "Cancer remains the leading cause of death in Canada. An estimated 42 percent of people in Canada will face a cancer diagnosis in their lifetime, and 22% will die from the disease.",
+      "subject": "health-promotion",
+      "type": "News / Announcement"
     },
     {
       "id": "8c5cdeb699b322aac76f",
@@ -525,7 +595,1044 @@
       "published": null,
       "updated": "2026-08-28",
       "retrievedAt": "2026-12-12T18:16:26Z",
-      "excerpt": "The Government of Canada is extending the existing temporary border measures for another 30 days in response to the Ebola disease outbreak in the Democratic Republic of the Congo…"
+      "excerpt": "The Government of Canada is extending the existing temporary border measures for another 30 days in response to the Ebola disease outbreak in the Democratic Republic of the Congo…",
+      "subject": "emergency",
+      "type": "Outbreak / Health Alert"
+    },
+    {
+      "id": "f557ab1ef09246811e4c",
+      "source": "cpho",
+      "title": "The State of Public Health in Canada 2026",
+      "url": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada/public-health-2026.html",
+      "category": "Reports",
+      "subject": "all",
+      "type": "Report / Grey Literature",
+      "updated": "2026-10-28",
+      "excerpt": "The Chief Public Health Officer examines seven trends in population health across Canada."
+    },
+    {
+      "id": "80484b1c61e2b15c40ab",
+      "source": "naci",
+      "title": "Summary of NACI statement of October 2026: Recommendations for routine pediatric hepatitis B vaccination",
+      "url": "https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/national-advisory-committee-immunization-summary-recommendations-routine-pediatric-hepatitis-b-vaccination.html",
+      "category": "Guidance",
+      "subject": "communicable",
+      "type": "Practice Guideline",
+      "updated": "2026-11-02",
+      "excerpt": "Compare the options for when to begin routine infant hepatitis B immunization across Canadian jurisdictions."
+    },
+    {
+      "id": "58668829fb2087b1c2eb",
+      "source": "cig",
+      "title": "Canadian Immunization Guide: Table of updates",
+      "url": "https://www.canada.ca/en/public-health/services/canadian-immunization-guide/updates.html",
+      "category": "Guidance",
+      "subject": "communicable",
+      "type": "Website / Toolkit",
+      "updated": "2026-12-04",
+      "excerpt": "Find the December changes to vaccination guidance for people with chronic diseases and management of acute reactions."
+    },
+    {
+      "id": "94e8179b765243f6d901",
+      "source": "bccdc",
+      "title": "Respiratory virus data",
+      "url": "https://www.bccdc.ca/health-professionals/data-reports/respiratory-virus-data",
+      "category": "Surveillance",
+      "subject": "communicable",
+      "type": "Surveillance Report",
+      "updated": "2026-12-10",
+      "excerpt": "Explore the BC respiratory virus dashboard and weekly summary for influenza, COVID-19 and RSV."
+    },
+    {
+      "id": "6a216a071f59da68c66e",
+      "source": "bccdc",
+      "title": "Measles",
+      "url": "https://www.bccdc.ca/health-info/diseases-conditions/measles",
+      "category": "Surveillance",
+      "subject": "communicable",
+      "type": "Surveillance Report",
+      "updated": "2026-12-03",
+      "excerpt": "Follow provincial measles case counts and exposure locations in British Columbia."
+    },
+    {
+      "id": "28b9da04a026a0414583",
+      "source": "pho",
+      "title": "PHO Researchers Receive CIHR Funding to Strengthen Syphilis Surveillance",
+      "url": "https://www.publichealthontario.ca/en/About/News/2026/12/CIHR-Funding-Syphilis-Surveillance",
+      "category": "Announcements",
+      "subject": "communicable",
+      "type": "News / Announcement",
+      "published": "2026-12-09",
+      "excerpt": "A new Ontario initiative focuses on improving syphilis surveillance."
+    },
+    {
+      "id": "7022483ebc8bb480c630",
+      "source": "pho",
+      "title": "Research in Action: Rabies Exposure Cases on the Rise: What a Decade of Data Reveals",
+      "url": "https://www.publichealthontario.ca/en/About/News/2026/11/Rabies-Exposure-Cases-Data",
+      "category": "Reports",
+      "subject": "communicable",
+      "type": "Report / Grey Literature",
+      "published": "2026-11-26",
+      "excerpt": "Examine ten years of Ontario data on animal exposures and rabies post-exposure prophylaxis."
+    },
+    {
+      "id": "edccf7ffe6175a561ff6",
+      "source": "pho",
+      "title": "Celebrating 40 years of the Ottawa Charter for Health Promotion",
+      "url": "https://www.publichealthontario.ca/en/About/News/2026/11/Ottawa-Charter-Health-Promotion-Celebrating-40-years",
+      "category": "Announcements",
+      "subject": "health-promotion",
+      "type": "News / Announcement",
+      "published": "2026-11-20",
+      "excerpt": "Revisit how the Ottawa Charter shaped the practice of health promotion."
+    },
+    {
+      "id": "568840fd4b95fed58025",
+      "source": "pho",
+      "title": "Tell Me More Series: Public Health Surveillance",
+      "url": "https://www.publichealthontario.ca/en/About/News/2026/09/Public-Health-Surveillance",
+      "category": "Guidance",
+      "subject": "methods",
+      "type": "Website / Toolkit",
+      "published": "2026-09-29",
+      "excerpt": "An introduction to the purpose of public health surveillance and the importance of public trust."
+    },
+    {
+      "id": "51cc9c997c1f0441b83e",
+      "source": "cihi",
+      "title": "Canada’s health care spending grows by over $5B above inflation and demographic pressures in 2026, signalling greater investment in system capacity",
+      "url": "https://www.cihi.ca/en/news/canadas-health-care-spending-grows-by-over-5b-above-inflation-and-demographic-pressures-in-2026",
+      "category": "Announcements",
+      "subject": "systems",
+      "type": "News / Announcement",
+      "published": "2026-11-10",
+      "excerpt": "Compare health expenditure growth with changes in population size, age and inflation."
+    },
+    {
+      "id": "a01fb3d5dff02379c5ff",
+      "source": "cihi",
+      "title": "Stakeholders shared, CIHI listened: How stakeholder input is shaping CIHI’s work",
+      "url": "https://www.cihi.ca/en/news/stakeholders-shared-cihi-listened-how-stakeholder-input-is-shaping-cihis-work",
+      "category": "Reports",
+      "subject": "management",
+      "type": "Report / Grey Literature",
+      "published": "2026-10-27",
+      "excerpt": "See how stakeholder feedback informs priorities at the Canadian Institute for Health Information."
+    },
+    {
+      "id": "8b96d4a23f6ecea6871c",
+      "source": "cihi",
+      "title": "HDRN Canada and CIHI formalize partnership to strengthen Canada’s health data ecosystem",
+      "url": "https://www.cihi.ca/en/news/hdrn-canada-and-cihi-formalize-partnership-to-strengthen-canadas-health-data-ecosystem",
+      "category": "Announcements",
+      "subject": "systems",
+      "type": "News / Announcement",
+      "published": "2026-10-05",
+      "excerpt": "A partnership with Health Data Research Network Canada aims to improve how health data are used."
+    },
+    {
+      "id": "15aa7201701b0c5dac19",
+      "source": "cihi",
+      "title": "From rear-view mirror to timelier insight: CIHI’s plan to transform Canada’s hospital data",
+      "url": "https://www.cihi.ca/en/news/from-rear-view-mirror-to-timelier-insight-cihis-plan-to-transform-canadas-hospital-data",
+      "category": "Reports",
+      "subject": "methods",
+      "type": "Report / Grey Literature",
+      "published": "2026-09-29",
+      "excerpt": "Consider how reporting delays affect the use of hospital data in decision-making."
+    },
+    {
+      "id": "14564a1af2c31fba1b00",
+      "source": "ccsa",
+      "title": "CCSA Signs MOU with Planet Youth",
+      "url": "https://www.ccsa.ca/en/ccsa-signs-mou-planet-youth",
+      "category": "Announcements",
+      "subject": "health-promotion",
+      "type": "News / Announcement",
+      "published": "2026-11-12",
+      "excerpt": "The agreement centres on community approaches to youth substance use prevention."
+    },
+    {
+      "id": "d22e1b5593187f895076",
+      "source": "ccsa",
+      "title": "Coalition Backs Bill S-211 to Advance a National Framework on Sports Betting Advertising",
+      "url": "https://www.ccsa.ca/en/coalition-backs-bill-s-211-advance-national-framework-sports-betting-advertising",
+      "category": "Policy & programs",
+      "subject": "systems",
+      "type": "Policy / Legislation",
+      "published": "2026-10-26",
+      "excerpt": "A coalition makes the case for a national approach to sports betting advertising."
+    },
+    {
+      "id": "3761f36037126f8d85c6",
+      "source": "ccsa",
+      "title": "New guidance to support youth in their substance use health now available to providers across Canada",
+      "url": "https://www.ccsa.ca/en/new-guidance-support-youth-their-substance-use-health-now-available-providers-across-canada",
+      "category": "Announcements",
+      "subject": "health-promotion",
+      "type": "News / Announcement",
+      "published": "2026-09-16",
+      "excerpt": "This release introduces guidance for providers working with youth on substance use."
+    },
+    {
+      "id": "2e7c2764e75ff7b8d94a",
+      "source": "hec",
+      "title": "What We Learned from 23 Communities Improving Equity in Access to Palliative Care",
+      "url": "https://www.healthcareexcellence.ca/updates/what-we-learned-from-23-communities/",
+      "category": "Reports",
+      "subject": "management",
+      "type": "Report / Grey Literature",
+      "published": "2026-12-08",
+      "excerpt": "Explore practical lessons from community efforts to make palliative care more accessible."
+    },
+    {
+      "id": "435f7e3e80a98e5ecb70",
+      "source": "hec",
+      "title": "What Shapes Safer Care: Reflecting on Canadian Patient Safety Week 2026",
+      "url": "https://www.healthcareexcellence.ca/updates/reflecting-on-canadian-patient-safety-week-2026/",
+      "category": "Reports",
+      "subject": "management",
+      "type": "Report / Grey Literature",
+      "published": "2026-11-25",
+      "excerpt": "Reflections on how patients, families and health teams shape safer care."
+    },
+    {
+      "id": "3b922c5c395f330acff1",
+      "source": "hec",
+      "title": "The evolving patient safety landscape in Canada: refine or rethink?",
+      "url": "https://www.healthcareexcellence.ca/updates/the-evolving-patient-safety-landscape-in-canada/",
+      "category": "Reports",
+      "subject": "management",
+      "type": "Report / Grey Literature",
+      "published": "2026-11-10",
+      "excerpt": "Consider how health system leaders can assess and improve patient safety."
+    },
+    {
+      "id": "35e9982771990ccb2ab9",
+      "source": "hec",
+      "title": "Safer Care Through Culture, Connection and Community",
+      "url": "https://www.healthcareexcellence.ca/updates/safer-care-through-culture/",
+      "category": "Reports",
+      "subject": "management",
+      "type": "Report / Grey Literature",
+      "published": "2026-10-22",
+      "excerpt": "Examine the role of organizational culture in patient safety."
+    },
+    {
+      "id": "050a55a3b3d3538cf79c",
+      "source": "hec",
+      "title": "Making Cultural Safety the Expectation, not the Exception",
+      "url": "https://www.healthcareexcellence.ca/updates/making-cultural-safety-the-expectation-not-the-exception/",
+      "category": "Reports",
+      "subject": "systems",
+      "type": "Report / Grey Literature",
+      "published": "2026-10-21",
+      "excerpt": "Consider how to embed cultural safety in health services."
+    },
+    {
+      "id": "b041d5d74e638ca13b74",
+      "source": "cchl",
+      "title": "LEADS Framework Refresh: The Momentum Continues",
+      "url": "https://cchl-ccls.ca/news_article/leads-framework-refresh-the-momentum-continues/",
+      "category": "Announcements",
+      "subject": "management",
+      "type": "News / Announcement",
+      "published": "2026-09-15",
+      "excerpt": "An update on the revision of the LEADS health leadership framework."
+    },
+    {
+      "id": "41b72794a64fe2f187d1",
+      "source": "cpha",
+      "title": "A Public Health Approach to Digital Platforms and Online Harm",
+      "url": "https://www.cpha.ca/online-harm",
+      "category": "Policy & programs",
+      "subject": "systems",
+      "type": "Policy / Legislation",
+      "published": "2026-10-05",
+      "excerpt": "Explore policy options for reducing harms linked to digital platforms."
+    },
+    {
+      "id": "6e06c2a475bbd46df411",
+      "source": "inspq",
+      "title": "Fièvres hémorragiques virales : mesures de prévention et de contrôle des infections pour les milieux de soins",
+      "url": "https://www.inspq.qc.ca/publications/3842",
+      "category": "Guidance",
+      "subject": "emergency",
+      "type": "Practice Guideline",
+      "published": "2026-12-09",
+      "excerpt": "Quebec guidance on infection prevention and control in health care settings for viral hemorrhagic fevers. In French."
+    },
+    {
+      "id": "cdaa3056f1351897d1e0",
+      "source": "inspq",
+      "title": "Développement d’indices de vulnérabilité et de risque populationnels à la chaleur et leur cartographie",
+      "url": "https://www.inspq.qc.ca/publications/3916",
+      "category": "Reports",
+      "subject": "environment",
+      "type": "Systematic Review / Meta-analysis",
+      "published": "2026-12-07",
+      "excerpt": "A systematic review of how vulnerability and population risk indices are developed and mapped for extreme heat. In French."
+    },
+    {
+      "id": "51829b1ea9ab13d7c58b",
+      "source": "inspq",
+      "title": "Méthodologies de cartographie de l’exposition à la chaleur extérieure dans un contexte de changements climatiques",
+      "url": "https://www.inspq.qc.ca/publications/3915",
+      "category": "Reports",
+      "subject": "environment",
+      "type": "Systematic Review / Meta-analysis",
+      "published": "2026-12-07",
+      "excerpt": "Compare methods for mapping outdoor heat exposure in a changing climate. In French."
+    },
+    {
+      "id": "ff307d8a0206c9003dba",
+      "source": "inspq",
+      "title": "Guide de pratique pour l’identification et la mesure de l’exposition des travailleuses et travailleurs au bruit",
+      "url": "https://www.inspq.qc.ca/publications/3914",
+      "category": "Guidance",
+      "subject": "environment",
+      "type": "Practice Guideline",
+      "published": "2026-12-07",
+      "excerpt": "A practice guide to assessing occupational noise exposure in the workplace. In French."
+    },
+    {
+      "id": "79b5d875b7cfb65c8c30",
+      "source": "inspq",
+      "title": "Renforcer la promotion de la santé et du bien-être, 40 ans après la Charte d’Ottawa",
+      "url": "https://www.inspq.qc.ca/publications/3917",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Report / Grey Literature",
+      "published": "2026-12-07",
+      "excerpt": "Health promotion and well-being forty years after the Ottawa Charter. In French."
+    },
+    {
+      "id": "a08de41836e5146386ed",
+      "source": "inspq",
+      "title": "Chemsex : Un état des connaissances des stratégies d’intervention en promotion de la santé, prévention et réduction des méfaits",
+      "url": "https://www.inspq.qc.ca/publications/3913",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Report / Grey Literature",
+      "published": "2026-12-02",
+      "excerpt": "A review of health promotion, prevention and harm reduction approaches to chemsex. In French."
+    },
+    {
+      "id": "e786523acec707923a01",
+      "source": "inspq",
+      "title": "Portrait des infections transmissibles sexuellement et par le sang au Québec : année 2025",
+      "url": "https://www.inspq.qc.ca/publications/3911",
+      "category": "Surveillance",
+      "subject": "communicable",
+      "type": "Surveillance Report",
+      "published": "2026-12-01",
+      "excerpt": "The 2025 provincial overview of sexually transmitted and blood-borne infections in Quebec. In French."
+    },
+    {
+      "id": "717c27dd51f3ab744c84",
+      "source": "inspq",
+      "title": "Surveillance des maladies transmises par les tiques au Québec : Résultats annuels 2025",
+      "url": "https://www.inspq.qc.ca/publications/3909",
+      "category": "Surveillance",
+      "subject": "communicable",
+      "type": "Surveillance Report",
+      "published": "2026-11-30",
+      "excerpt": "Quebec’s annual surveillance findings for tick-borne diseases in 2025. In French."
+    },
+    {
+      "id": "2887bb7e1d8f0b91e7b2",
+      "source": "inspq",
+      "title": "Surveillance des maladies transmises par les moustiques au Québec : Résultats annuels 2025",
+      "url": "https://www.inspq.qc.ca/publications/3908",
+      "category": "Surveillance",
+      "subject": "communicable",
+      "type": "Surveillance Report",
+      "published": "2026-11-30",
+      "excerpt": "Quebec’s annual surveillance findings for mosquito-borne diseases in 2025. In French."
+    },
+    {
+      "id": "85fd1b3cf4a572723035",
+      "source": "inspq",
+      "title": "Prévenir la violence : actions et rôles de santé publique",
+      "url": "https://www.inspq.qc.ca/publications/3912",
+      "category": "Reports",
+      "subject": "environment",
+      "type": "Report / Grey Literature",
+      "published": "2026-12-01",
+      "excerpt": "Public health roles and interventions in violence prevention. In French."
+    },
+    {
+      "id": "a940918b44c44a412b24",
+      "source": "fnha",
+      "title": "How Peer2Peer Indigenous Society is making HIV education and support more accessible",
+      "url": "https://fnha.ca/how-peer2peer-indigenous-society-is-making-hiv-education-and-support-more-accessible/",
+      "category": "Reports",
+      "subject": "communicable",
+      "type": "Report / Grey Literature",
+      "published": "2026-12-02",
+      "excerpt": "A peer-led approach to HIV education and support in Indigenous communities."
+    },
+    {
+      "id": "c12dd17d58e4296ce91b",
+      "source": "fnha",
+      "title": "Keeping communities safe on the roads",
+      "url": "https://fnha.ca/keeping-communities-safe-on-the-roads/",
+      "category": "Guidance",
+      "subject": "environment",
+      "type": "Website / Toolkit",
+      "published": "2026-12-02",
+      "excerpt": "Road safety and injury prevention in First Nations communities."
+    },
+    {
+      "id": "d14c8d02fecdd46e2008",
+      "source": "fnha",
+      "title": "16 Days of Activism: Strengthening First Nations wellness to prevent gender-based violence",
+      "url": "https://fnha.ca/16-days-of-activism-strengthening-first-nations-wellness-to-prevent-gender-based-violence/",
+      "category": "Announcements",
+      "subject": "health-promotion",
+      "type": "News / Announcement",
+      "published": "2026-11-25",
+      "excerpt": "Community wellness and prevention of gender-based violence during the 16 Days of Activism campaign."
+    },
+    {
+      "id": "c6496a2f8bab1fd9fd2e",
+      "source": "fnha",
+      "title": "National Addictions Awareness Week: Harm Reduction and Opioid Agonist Therapy",
+      "url": "https://fnha.ca/national-addictions-awareness-week-harm-reduction-and-opioid-agonist-therapy/",
+      "category": "Guidance",
+      "subject": "health-promotion",
+      "type": "Website / Toolkit",
+      "published": "2026-11-19",
+      "excerpt": "An introduction to harm reduction and opioid agonist therapy in a First Nations context."
+    },
+    {
+      "id": "b1e535cb6d4080d2ad1b",
+      "source": "fnha",
+      "title": "Indigenous Disability Awareness Month: Working to create culturally safe, accessible care for First Nations people in BC with disabilities",
+      "url": "https://fnha.ca/indigenous-disability-awareness-month-working-to-create-culturally-safe-accessible-care-for-first-nations-people-in-bc-with-disabilities/",
+      "category": "Reports",
+      "subject": "systems",
+      "type": "Report / Grey Literature",
+      "published": "2026-11-13",
+      "excerpt": "Explore barriers to accessible, culturally safe health care for First Nations people with disabilities."
+    },
+    {
+      "id": "688f632e6bd066387456",
+      "source": "cps",
+      "title": "Probiotics for preterm infants",
+      "url": "https://cps.ca/en/documents/position/probiotics-for-preterm-infants",
+      "category": "Guidance",
+      "subject": "maternal",
+      "type": "Practice Guideline",
+      "published": "2026-12-07",
+      "excerpt": "A position statement examining evidence and uncertainty around probiotics in preterm newborn care."
+    },
+    {
+      "id": "d7b6e6de442f197e8506",
+      "source": "cps",
+      "title": "Teen dating violence among adolescents",
+      "url": "https://cps.ca/en/documents/position/teen-dating-violence-among-adolescents",
+      "category": "Guidance",
+      "subject": "maternal",
+      "type": "Practice Guideline",
+      "published": "2026-11-05",
+      "excerpt": "A paediatric perspective on recognizing and responding to violence in adolescent relationships."
+    },
+    {
+      "id": "546906bd32187f71e85c",
+      "source": "cps",
+      "title": "Retinopathy of prematurity: Strategies to optimize screening and management",
+      "url": "https://cps.ca/en/documents/position/retinopathy-of-prematurity-screening",
+      "category": "Guidance",
+      "subject": "maternal",
+      "type": "Practice Guideline",
+      "published": "2026-10-23",
+      "excerpt": "Guidance on coordinating screening and follow-up for infants born prematurely."
+    },
+    {
+      "id": "b11edd726c6a64e1ff09",
+      "source": "cps",
+      "title": "Evidence-informed diagnosis of cerebral palsy in community settings",
+      "url": "https://cps.ca/en/documents/position/evidence-informed-diagnosis-of-cerebral-palsy-in-community-settings",
+      "category": "Guidance",
+      "subject": "maternal",
+      "type": "Practice Guideline",
+      "published": "2026-09-23",
+      "excerpt": "Early identification and assessment of cerebral palsy in community practice."
+    },
+    {
+      "id": "874056cb4589824742d0",
+      "source": "cps",
+      "title": "Clostridioides difficile in children",
+      "url": "https://cps.ca/en/documents/position/clostridium-difficile-in-paediatric-populations",
+      "category": "Guidance",
+      "subject": "communicable",
+      "type": "Practice Guideline",
+      "published": "2026-09-23",
+      "excerpt": "Guidance on Clostridioides difficile infection in paediatric settings."
+    },
+    {
+      "id": "072114bf4ac32c3b1c46",
+      "source": "ncceh",
+      "title": "Radon",
+      "url": "https://ncceh.ca/resources/subject-guides/radon",
+      "category": "Guidance",
+      "subject": "environment",
+      "type": "Website / Toolkit",
+      "published": "2026-11-19",
+      "excerpt": "A subject guide to indoor radon exposure, lung cancer risk, testing and mitigation."
+    },
+    {
+      "id": "76f33405940bca5743aa",
+      "source": "ncceh",
+      "title": "Advancing Indigenous food safety and access to traditional foods in community settings",
+      "url": "https://ncceh.ca/resources/blog/advancing-indigenous-food-safety-and-access-traditional-foods-community-settings",
+      "category": "Reports",
+      "subject": "environment",
+      "type": "Report / Grey Literature",
+      "published": "2026-11-18",
+      "excerpt": "Consider how food safety practices can support access to traditional foods."
+    },
+    {
+      "id": "9b7df5b83eac3fbc90d9",
+      "source": "ncceh",
+      "title": "Beyond the turf: Environmental health considerations for indoor artificial turf sports facilities",
+      "url": "https://ncceh.ca/resources/blog/beyond-turf-environmental-health-considerations-indoor-artificial-turf-sports",
+      "category": "Reports",
+      "subject": "environment",
+      "type": "Report / Grey Literature",
+      "published": "2026-10-21",
+      "excerpt": "Consider potential environmental exposures in indoor sports facilities."
+    },
+    {
+      "id": "ecb177dd9dc7c00997f5",
+      "source": "hc",
+      "title": "ORB Factory toys recalled due to asbestos contamination",
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/orb-factory-toys-recalled-due-asbestos-contamination",
+      "category": "Emerging issues",
+      "subject": "environment",
+      "type": "Outbreak / Health Alert",
+      "published": "2026-12-09",
+      "excerpt": "Health Canada’s recall notice identifies the affected toys and what families can do."
+    },
+    {
+      "id": "d5ef6c5111fa83d4f501",
+      "source": "cfia",
+      "title": "La Leyenda brand Sheep Cheese with Espelette Pepper recalled due to Listeria monocytogenes",
+      "url": "https://recalls-rappels.canada.ca/en/alert-recall/leyenda-brand-sheep-cheese-espelette-pepper-recalled-due-listeria-monocytogenes",
+      "category": "Emerging issues",
+      "subject": "emergency",
+      "type": "Outbreak / Health Alert",
+      "published": "2026-12-12",
+      "excerpt": "A Canadian food recall warning identifies the affected cheese and the reason for the alert."
+    },
+    {
+      "id": "8b18b665470cc1acf7a1",
+      "source": "phac",
+      "title": "Polio: Advice for travellers",
+      "url": "https://travel.gc.ca/travelling/health-safety/travel-health-notices/508",
+      "category": "Emerging issues",
+      "subject": "communicable",
+      "type": "Outbreak / Health Alert",
+      "updated": "2026-12-01",
+      "excerpt": "PHAC’s travel health notice on polio and immunization for Canadian travellers."
+    },
+    {
+      "id": "66b82ed9edcb79dd4831",
+      "source": "phac",
+      "title": "Yellow fever: Advice for travellers",
+      "url": "https://travel.gc.ca/travelling/health-safety/travel-health-notices/547",
+      "category": "Emerging issues",
+      "subject": "communicable",
+      "type": "Outbreak / Health Alert",
+      "updated": "2026-11-02",
+      "excerpt": "Yellow fever risk and prevention for travellers visiting affected areas."
+    },
+    {
+      "id": "e4aa63cce8fe40b3f081",
+      "source": "phac",
+      "title": "Ebola disease in Democratic Republic of the Congo",
+      "url": "https://travel.gc.ca/travelling/health-safety/travel-health-notices/549",
+      "category": "Emerging issues",
+      "subject": "emergency",
+      "type": "Outbreak / Health Alert",
+      "updated": "2026-11-02",
+      "excerpt": "Read the dated travel notice and its implications for travellers entering Canada."
+    },
+    {
+      "id": "5091f9d48738d9aeaf37",
+      "source": "phac",
+      "title": "Chikungunya: Advice for travellers",
+      "url": "https://travel.gc.ca/travelling/health-safety/travel-health-notices/540",
+      "category": "Emerging issues",
+      "subject": "communicable",
+      "type": "Outbreak / Health Alert",
+      "updated": "2026-10-13",
+      "excerpt": "Travel health advice on chikungunya risk and mosquito bite prevention."
+    },
+    {
+      "id": "2d7822b69ed7ccd378d9",
+      "source": "phac",
+      "title": "Mpox: Advice for travellers",
+      "url": "https://travel.gc.ca/travelling/health-safety/travel-health-notices/515",
+      "category": "Emerging issues",
+      "subject": "communicable",
+      "type": "Outbreak / Health Alert",
+      "updated": "2026-10-13",
+      "excerpt": "PHAC’s notice for travellers on mpox risk and prevention."
+    },
+    {
+      "id": "9b5aca7d8ef1992c30a8",
+      "source": "healthreports",
+      "title": "Patients’ perceptions of non-urgent medical visits",
+      "url": "https://www150.statcan.gc.ca/n1/pub/82-003-x/2026011/article/00001-eng.htm",
+      "category": "Reports",
+      "subject": "systems",
+      "type": "Original Research",
+      "published": "2026-11-18"
+    },
+    {
+      "id": "d218bf0f289f96f4f8d3",
+      "source": "healthreports",
+      "title": "Evaluating national nitrogen dioxide exposure inequalities in Canada",
+      "url": "https://www150.statcan.gc.ca/n1/pub/82-003-x/2026011/article/00002-eng.htm",
+      "category": "Reports",
+      "subject": "environment",
+      "type": "Original Research",
+      "published": "2026-11-18"
+    },
+    {
+      "id": "51ce51b71493573195da",
+      "source": "healthreports",
+      "title": "Decomposing the decline in life expectancy at birth by cause of death during the COVID-19 pandemic in Canada",
+      "url": "https://www150.statcan.gc.ca/n1/pub/82-003-x/2026010/article/00001-eng.htm",
+      "category": "Reports",
+      "subject": "methods",
+      "type": "Original Research",
+      "published": "2026-10-21"
+    },
+    {
+      "id": "af947443ca0190be66fc",
+      "source": "healthreports",
+      "title": "Trends in physical activity among Canadian adults from 2007 to 2024",
+      "url": "https://www150.statcan.gc.ca/n1/pub/82-003-x/2026010/article/00002-eng.htm",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Original Research",
+      "published": "2026-10-21"
+    },
+    {
+      "id": "8a3d6e5969d088bdc0be",
+      "source": "healthreports",
+      "title": "The missing middle: Exploring light-intensity physical activity and how it relates to health among adults in Canada",
+      "url": "https://www150.statcan.gc.ca/n1/pub/82-003-x/2026009/article/00001-eng.htm",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Original Research",
+      "published": "2026-09-16"
+    },
+    {
+      "id": "fa1dcfe1de3efbe258aa",
+      "source": "healthreports",
+      "title": "Linking the Nursing and Residential Care Facility Survey to tax and census data: A new data resource for health workforce research",
+      "url": "https://www150.statcan.gc.ca/n1/pub/82-003-x/2026009/article/00002-eng.htm",
+      "category": "Reports",
+      "subject": "methods",
+      "type": "Original Research",
+      "published": "2026-09-16"
+    },
+    {
+      "id": "99e854d0b82f0b634a41",
+      "source": "ccdr",
+      "title": "Comparing the risk of common COVID-19 longer-term symptoms in adults infected with SARS-CoV-2 and adults not infected: A population-based cross-sectional study",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-12-december-2026/comparing-risk-common-covid-19-longer-term-symptoms.html",
+      "category": "Reports",
+      "subject": "communicable",
+      "type": "Original Research",
+      "published": "2026-12-10"
+    },
+    {
+      "id": "73e85680d6fe5caf8d95",
+      "source": "ccdr",
+      "title": "Temporal trends in hepatitis C incidence in Northern Saskatchewan First Nations communities, Canada, 2004–2023",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-12-december-2026/temporal-trends-hepatitis-c-incidence-northern-saskatchewan-first-nations-communities.html",
+      "category": "Reports",
+      "subject": "communicable",
+      "type": "Original Research",
+      "published": "2026-12-10"
+    },
+    {
+      "id": "2b221cdc87d3d3ba96da",
+      "source": "ccdr",
+      "title": "Space-time clustering of emergency department presentations of respiratory syncytial virus, COVID-19 and influenza in children five years of age and younger in Alberta, Canada, 2021–2023",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-12-december-2026/space-time-clustering-emergency-department-presentations-rsv-covid-19-influenza-children.html",
+      "category": "Reports",
+      "subject": "maternal",
+      "type": "Original Research",
+      "published": "2026-12-10"
+    },
+    {
+      "id": "3a1f49df7abd997599fb",
+      "source": "ccdr",
+      "title": "Comparative evaluation of clinical and wastewater genomic surveillance for SARS-CoV-2 in Alberta: Implications for integrated infectious disease monitoring",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-12-december-2026/comparative-evaluation-clinical-wastewater-genomic-surveillance-sars-cov-2.html",
+      "category": "Reports",
+      "subject": "methods",
+      "type": "Original Research",
+      "published": "2026-12-10"
+    },
+    {
+      "id": "75a3236c95c0addb4bcf",
+      "source": "ccdr",
+      "title": "Impact of influenza and respiratory syncytial virus co‑circulation on test positivity: Implications for surveillance in 2025–2026",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-12-december-2026/impact-influenza-respiratory-syncytial-virus-co-circulation-test-positivity.html",
+      "category": "Surveillance",
+      "subject": "methods",
+      "type": "Surveillance Report",
+      "published": "2026-12-10"
+    },
+    {
+      "id": "4a1e259d7a3364bebd87",
+      "source": "ccdr",
+      "title": "Summary of the National Advisory Committee on Immunization (NACI) Statement: Updated guidance for use of rabies vaccine for pre-exposure prophylaxis (PrEP)",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-11-november-2026/summary-naci-statement-updated-guidance-use-rabies-vaccine-prep.html",
+      "category": "Guidance",
+      "subject": "communicable",
+      "type": "Practice Guideline",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "32a6fb580ff487a3b35d",
+      "source": "ccdr",
+      "title": "Risk of tuberculosis (TB) disease in immigrants referred for post-landing TB medical surveillance: A retrospective cohort study in British Columbia, Canada",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-11-november-2026/risk-tuberculosis-disease-immigrants-referred-post-landing-tb-medical-surveillance.html",
+      "category": "Reports",
+      "subject": "communicable",
+      "type": "Original Research",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "0f4888a8ca6ce91542d3",
+      "source": "ccdr",
+      "title": "Invasive group A Streptococcus in Newfoundland and Labrador: Recent epidemiology and risk factors for severe infection",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-11-november-2026/invasive-group-a-streptococcus-newfoundland-labrador.html",
+      "category": "Reports",
+      "subject": "communicable",
+      "type": "Original Research",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "b93452695ee58d15227d",
+      "source": "ccdr",
+      "title": "After the bite: A descriptive analysis of animal exposure incidents resulting in a human rabies post-exposure prophylaxis recommendation in Ontario, Canada, 2014–2024",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-11-november-2026/analysis-animal-exposure-incidents-resulting-human-rabies-post-exposure-prophylaxis-recommendation.html",
+      "category": "Surveillance",
+      "subject": "communicable",
+      "type": "Surveillance Report",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "21c79bf88973e161d25f",
+      "source": "ccdr",
+      "title": "Advancing wastewater surveillance through cross-border collaboration: A workshop summary",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-11-november-2026/advancing-wastewater-surveillance-cross-border-collaboration.html",
+      "category": "Reports",
+      "subject": "management",
+      "type": "Report / Grey Literature",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "bae937f05790ae97321f",
+      "source": "ccdr",
+      "title": "Summary of the National Advisory Committee on Sexually Transmitted and Blood-Borne Infections (NAC-STBBI) Statement: Recommendations on Screening for Chlamydia trachomatis and Neisseria gonorrhea in Pregnancy, 2023",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-10-october-2026/nac-stbbi-recommendations-pregnancy-screening-chlamydia-trachomatis-neisseria-gonorrhea.html",
+      "category": "Guidance",
+      "subject": "maternal",
+      "type": "Practice Guideline",
+      "published": "2026-10-16"
+    },
+    {
+      "id": "51da09b678252d5dffc0",
+      "source": "ccdr",
+      "title": "Risk factors of sexually transmitted and blood-borne infections and access to harm reduction in Canadian federal prisons",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-10-october-2026/risk-factors-sexually-transmitted-blood-borne-infections-access-harm-reduction-canadian-federal-prisons.html",
+      "category": "Surveillance",
+      "subject": "communicable",
+      "type": "Surveillance Report",
+      "published": "2026-10-16"
+    },
+    {
+      "id": "58c3d9428183e9b39095",
+      "source": "ccdr",
+      "title": "Findings from the Tracks survey on sexually transmitted and blood-borne infections and related factors among Two-Spirit people, gay, bisexual, trans and queer men and non-binary people (2S/GBTQ+) in Canada, 2024",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr/monthly-issue/2026-52/issue-10-october-2026/findings-tracks-survey-sexually-transmitted-blood-borne-infections-related-factors-among-2sgbtq-plus-people-canada.html",
+      "category": "Surveillance",
+      "subject": "communicable",
+      "type": "Surveillance Report",
+      "published": "2026-10-16"
+    },
+    {
+      "id": "4f828f5460be93166ca3",
+      "source": "hpcdp",
+      "title": "Examining lung cancer outcomes among Inuit and non-Indigenous adults in Canada, 2006–2015: a retrospective cohort study using the 2006 Canadian Census Health and Environment Cohort (CanCHEC)",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-46-no-11-12-2026/examining-lung-cancer-outcomes-inuit-non-indigenous-adults-canada-2006-2015-retrospective-cohort-study-2006-canchec.html",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Original Research",
+      "published": "2026-12-03"
+    },
+    {
+      "id": "0b02036240fc4be770cf",
+      "source": "hpcdp",
+      "title": "The role of family and friend social support in shaping the association between compulsive Internet use and anxiety among adolescents: a cross-sectional study",
+      "url": "https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice/vol-46-no-11-12-2026/role-family-friend-social-support-association-compulsive-internet-use-anxiety-adolescents-cross-sectional-study.html",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Original Research",
+      "published": "2026-12-03"
+    },
+    {
+      "id": "b4d0e4b2e87f5733915d",
+      "source": "cjph",
+      "title": "Co-designing a culturally responsive smoking cessation intervention for Black communities in the Greater Toronto Area (GTA): a community-based participatory approach",
+      "url": "https://link.springer.com/article/10.17269/s41997-026-01282-y?error=cookies_not_supported&code=547355ec-6dc7-48dc-8567-749906a76d41",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Original Research",
+      "published": "2026-12-04"
+    },
+    {
+      "id": "6891338b01b0b26239da",
+      "source": "cjph",
+      "title": "Associations of anxiety, depression, and their comorbidity with vaccine hesitancy across survey periods of the COVID-19 pandemic",
+      "url": "https://link.springer.com/article/10.17269/s41997-026-01281-z?error=cookies_not_supported&code=d2dedf51-76a1-412f-b161-db475ef90c77",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Original Research",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "54e92fefae4e63172448",
+      "source": "cjph",
+      "title": "Learning from our ancestors: exploring premature mortality in 59 Northern Ontario First Nations",
+      "url": "https://link.springer.com/article/10.17269/s41997-026-01275-x?error=cookies_not_supported&code=8eb88884-29ea-4878-bd25-4e87b49d29b9",
+      "category": "Reports",
+      "subject": "methods",
+      "type": "Original Research",
+      "published": "2026-11-19"
+    },
+    {
+      "id": "2b2477a1f0a2ee6aa36f",
+      "source": "cjph",
+      "title": "E-cigarette, heated tobacco, and cigarette preferences among Canadian e-cigarette users and nonusers: A discrete choice experiment",
+      "url": "https://link.springer.com/article/10.17269/s41997-026-01270-2?error=cookies_not_supported&code=4641c301-864a-4b86-8d1a-8faa26ea08a7",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Original Research",
+      "published": "2026-10-29"
+    },
+    {
+      "id": "839e55a62be157b2e5b2",
+      "source": "cjph",
+      "title": "Demographic and psychosocial correlates of adolescent substance use: Analysis of the Canadian Student Tobacco, Alcohol and Drug Survey 2021-2022",
+      "url": "https://link.springer.com/article/10.17269/s41997-026-01271-1?error=cookies_not_supported&code=7055a81b-742c-44cc-92ee-46100b5baa79",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Original Research",
+      "published": "2026-10-27"
+    },
+    {
+      "id": "9a177a33322bcc1762b2",
+      "source": "cjph",
+      "title": "Post-breast cancer diagnosis screening mammography among First Nations and non-First Nations women in Ontario",
+      "url": "https://link.springer.com/article/10.17269/s41997-026-01272-0?error=cookies_not_supported&code=2e601ac3-8ba4-4046-857e-41fc1f46d8f9",
+      "category": "Reports",
+      "subject": "systems",
+      "type": "Original Research",
+      "published": "2026-10-27"
+    },
+    {
+      "id": "d8c03d43601594072ec4",
+      "source": "cjph",
+      "title": "Perinatal health outcomes in relation to principal applicant and live-in caregiver status among economic class immigrants to Canada: A retrospective analysis of births from 1993 to 2017",
+      "url": "https://link.springer.com/article/10.17269/s41997-026-01269-9?error=cookies_not_supported&code=801dedd7-00ff-447f-95c2-9fc854985c55",
+      "category": "Reports",
+      "subject": "maternal",
+      "type": "Original Research",
+      "published": "2026-10-21"
+    },
+    {
+      "id": "8ac4fc6cc489af46e0e8",
+      "source": "cjph",
+      "title": "“So much other stuff going on”: Factors influencing syphilis and STBBI testing among street-involved communities in Kingston, Ontario",
+      "url": "https://link.springer.com/article/10.17269/s41997-026-01264-0?error=cookies_not_supported&code=1850c08b-d8dd-4dc4-a177-0846f4866c4d",
+      "category": "Reports",
+      "subject": "communicable",
+      "type": "Original Research",
+      "published": "2026-10-13"
+    },
+    {
+      "id": "bbc9ad83a8d90492981d",
+      "source": "cjph",
+      "title": "Prioritization of zoonoses for health professional knowledge building in Canada",
+      "url": "https://link.springer.com/article/10.17269/s41997-026-01241-7?error=cookies_not_supported&code=7a1a7b1d-cf9b-4950-9515-e4699c1b36cd",
+      "category": "Reports",
+      "subject": "emergency",
+      "type": "Original Research",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "7a1ae975440d977cfee3",
+      "source": "cjph",
+      "title": "Factors influencing human papillomavirus school-based immunization in Alberta: a qualitative inquiry",
+      "url": "https://link.springer.com/article/10.17269/s41997-026-01250-6?error=cookies_not_supported&code=24938b11-f4b3-4288-aa4a-df54a055b732",
+      "category": "Reports",
+      "subject": "maternal",
+      "type": "Original Research",
+      "published": "2026-09-24"
+    },
+    {
+      "id": "20b62035d1d8918f5556",
+      "source": "cjph",
+      "title": "Developing a vision for public health surveillance in Canada: An engagement and expert consensus process",
+      "url": "https://link.springer.com/article/10.17269/s41997-026-01252-4?error=cookies_not_supported&code=a48af14d-6569-4b17-8f5f-684e45fbbfda",
+      "category": "Reports",
+      "subject": "methods",
+      "type": "Original Research",
+      "published": "2026-09-18"
+    },
+    {
+      "id": "5206785afdad3f1fc1a9",
+      "source": "cochrane",
+      "title": "Published today: Cochrane-Campbell Handbook for Qualitative Evidence Synthesis",
+      "url": "https://www.cochrane.org/about-us/news/published-today-cochrane-campbell-handbook-qualitative-evidence-synthesis",
+      "category": "Announcements",
+      "subject": "methods",
+      "type": "News / Announcement",
+      "published": "2026-11-30",
+      "excerpt": "An introduction to the Cochrane-Campbell handbook on methods for qualitative evidence synthesis."
+    },
+    {
+      "id": "4a8d8df5650cd676a07a",
+      "source": "cochrane",
+      "title": "Kangaroo care can save small babies",
+      "url": "https://www.cochrane.org/about-us/news/kangaroo-care-can-save-small-babies",
+      "category": "Reports",
+      "subject": "maternal",
+      "type": "Systematic Review / Meta-analysis",
+      "published": "2026-11-17",
+      "excerpt": "Cochrane’s summary of its systematic review of kangaroo care for small newborns."
+    },
+    {
+      "id": "c56801999f129f14c63a",
+      "source": "cochrane",
+      "title": "Daily iron supplements reduce iron deficiency anaemia in children and adolescents",
+      "url": "https://www.cochrane.org/about-us/news/daily-iron-supplements-reduce-iron-deficiency-anaemia-children-and-adolescents",
+      "category": "Reports",
+      "subject": "maternal",
+      "type": "Systematic Review / Meta-analysis",
+      "published": "2026-11-17",
+      "excerpt": "Cochrane’s summary of its review of daily iron supplementation and anaemia in children and adolescents."
+    },
+    {
+      "id": "19e2890acddffb7f0daf",
+      "source": "cdc",
+      "title": "Severe Pertussis — United States, 2016–2024",
+      "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a3.htm?s_cid=OS_mm7548a3_w",
+      "category": "Surveillance",
+      "subject": "communicable",
+      "type": "Surveillance Report",
+      "published": "2026-12-10",
+      "excerpt": "US data on severe pertussis provide a comparison for Canadian infant protection and immunization planning."
+    },
+    {
+      "id": "07952ab1ca972c0db3be",
+      "source": "who",
+      "title": "WHO guidelines on the clinical management of sepsis",
+      "url": "https://www.who.int/publications/i/item/9789240127418",
+      "category": "Guidance",
+      "subject": "systems",
+      "type": "Practice Guideline",
+      "published": "2026-12-11",
+      "excerpt": "Compare WHO guidance on sepsis care with Canadian approaches to patient safety and health system planning."
+    },
+    {
+      "id": "acee29ba23e6b8a5820d",
+      "source": "who",
+      "title": "World malaria report 2026",
+      "url": "https://www.who.int/publications/i/item/9789240127111",
+      "category": "Reports",
+      "subject": "all",
+      "type": "Report / Grey Literature",
+      "published": "2026-12-09",
+      "excerpt": "Use the global malaria trends to inform risk assessment for Canadian travellers and imported cases."
+    },
+    {
+      "id": "eeffe2f68ffcbeba5f32",
+      "source": "nccih",
+      "title": "Chronic disease among Indigenous women and gender-diverse people",
+      "url": "https://www.nccih.ca/495/chronic-disease-Indigenous-women.nccih?id=10598",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Report / Grey Literature",
+      "published": "2026-12-09",
+      "excerpt": "This summary report examines chronic disease among Indigenous women and gender-diverse people in Canada."
+    },
+    {
+      "id": "3ff89928fbc00e785697",
+      "source": "nccih",
+      "title": "Indigenous digital innovations and mental wellness: Opportunities, tensions, and futures",
+      "url": "https://www.nccih.ca/495/Ind-ditigal-innovation-mental-health.nccih?id=10562",
+      "category": "Reports",
+      "subject": "health-promotion",
+      "type": "Report / Grey Literature",
+      "published": "2026-11-18",
+      "excerpt": "Consider the role of Indigenous self-determination in culturally safe digital mental health services."
+    },
+    {
+      "id": "0e74327748e5ffb56e18",
+      "source": "nccih",
+      "title": "Tsawyewh Ts’eelthis: Strength For All",
+      "url": "https://www.nccih.ca/495/Tsawyewh-Tseelthis-Strength-For-All.nccih?id=10561",
+      "category": "Reports",
+      "subject": "all",
+      "type": "Report / Grey Literature",
+      "published": "2026-11-02",
+      "excerpt": "A collection of stories from Carrier and Sekani Elders about culture, language, identity and community."
+    },
+    {
+      "id": "e34676fc0500ce0a99f0",
+      "source": "nccih",
+      "title": "Alhgoh: A new online course advancing Indigenous cultural safety in primary care",
+      "url": "https://www.nccih.ca/495/.nccih?id=10558",
+      "category": "Guidance",
+      "subject": "systems",
+      "type": "Website / Toolkit",
+      "published": "2026-10-14",
+      "excerpt": "A resource for learning about Indigenous cultural safety in primary care."
+    },
+    {
+      "id": "e33d7773ff73aa65751c",
+      "source": "nccid",
+      "title": "Wolbachia",
+      "url": "https://nccid.ca/debrief/wolbachia/",
+      "category": "Guidance",
+      "subject": "environment",
+      "type": "Website / Toolkit",
+      "updated": "2026-12-07",
+      "excerpt": "A public health overview of Wolbachia and its relevance to mosquito-borne disease prevention."
+    },
+    {
+      "id": "a901beda1e79fa1bb234",
+      "source": "nccid",
+      "title": "NCCID Strategic Plan 2025-2030",
+      "url": "https://nccid.ca/publications/nccid-strategic-plan-2025-2030/",
+      "category": "Reports",
+      "subject": "management",
+      "type": "Report / Grey Literature",
+      "published": "2026-10-22",
+      "excerpt": "Explore how a national public health centre sets priorities and plans its work on infectious diseases."
     }
   ]
 }

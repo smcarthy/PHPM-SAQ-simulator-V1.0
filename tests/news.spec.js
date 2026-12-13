@@ -10,11 +10,11 @@ const sample = {
     statcan: { available: true, lastSuccess: today }
   },
   items: [
-    { source: 'hc', title: 'Example policy', category: 'Policy & programs', updated: '2026-12-04',
+    { source: 'hc', title: 'Example policy', category: 'Policy & programs', subject: 'systems', type: 'Policy / Legislation', updated: '2026-12-04',
       url: 'https://www.canada.ca/en/health-canada/news/example.html' },
-    { source: 'phac', title: 'Example guidance', category: 'Guidance', published: '2026-12-11',
+    { source: 'phac', title: 'Example guidance', category: 'Guidance', subject: 'communicable', type: 'Practice Guideline', published: '2026-12-11',
       url: 'https://www.canada.ca/en/public-health/news/example.html?a=1&b=2#part', excerpt: 'Sample text for search.' },
-    { source: 'statcan', title: 'Example survey', category: 'Surveillance', updated: '2026-10-01',
+    { source: 'statcan', title: 'Example survey', category: 'Surveillance', subject: 'methods', type: 'Surveillance Report', updated: '2026-10-01',
       url: 'https://www.statcan.gc.ca/daily-quotidien/sample.html' }
   ]
 };
@@ -46,14 +46,13 @@ test('source dates, original links and combined filters', async ({ page }) => {
   await expect(first).toContainText('Published Dec 11, 2026');
   await expect(first.locator('a')).toHaveAttribute('href', sample.items[1].url);
   await expect(page.locator('article').nth(1)).toContainText('Updated Dec 4, 2026');
-  await page.locator('#refine').click();
   await page.getByLabel('Date range').selectOption('7');
   await expect(page.locator('article')).toHaveCount(1);
   await page.getByLabel('Source', { exact: true }).selectOption('phac');
-  await page.getByLabel('Category').selectOption('Guidance');
+  await page.getByLabel('Knowledge product').selectOption('Practice Guideline');
   await page.getByRole('searchbox').fill('SAMPLE text');
   await expect(first).toContainText('Example guidance');
-  await page.getByLabel('Category').selectOption('Surveillance');
+  await page.getByLabel('Knowledge product').selectOption('Surveillance Report');
   await expect(page.locator('#notice')).toContainText('No updates match');
   await page.getByText('Clear filters').click();
   await expect(page.getByRole('searchbox')).toBeFocused();
@@ -76,13 +75,13 @@ test('invalid entries, duplicate URLs, titles, IDs and untrusted markup', async 
       { ...item, title: 'EXAMPLE POLICY!', updated: '2025-05-01', url: item.url + 'other' },
       { ...item, id: 'stable', title: 'Earlier', updated: '2025-01-01', url: item.url + 'older' },
       { ...item, id: 'stable' },
-      { ...item, title: '<img src=x>', excerpt: '<b>not HTML</b>', updated: '2026-02-30', url: item.url + '2' }
+      { ...item, title: '<img src=x>', excerpt: '<b>not HTML</b>', updated: '2026-12-01', url: item.url + '2' }
     ]
   });
   await expect(page.locator('article')).toHaveCount(2);
   await expect(page.locator('article').first()).toContainText('Example policy');
-  await expect(page.locator('article').last()).toContainText('Date unavailable');
-  await expect(page.locator('article img,article b')).toHaveCount(0);
+  await expect(page.locator('article').last()).toContainText('<img src=x>');
+  await expect(page.locator('article h3 img, article b')).toHaveCount(0);
   expect(errors).toEqual([]);
 });
 
@@ -99,6 +98,7 @@ test('stale, partial and unknown refresh status remain distinct', async ({ page 
 });
 
 test('missing, malformed and empty data recover on retry', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(today));
   const replies = [{ status: 404 }, { body: 'broken' }, { json: { items: [] } }, { json: sample }];
   await page.route('**/content/news.json', route => route.fulfill(replies.shift()));
   await page.goto('/news.html');
@@ -124,15 +124,23 @@ test('keyboard navigation, layout toggle and pagination preserve focus', async (
   await page.keyboard.press('Tab');
   await expect(page.locator('#recent')).toBeFocused();
   await page.keyboard.press('Tab');
+  await expect(page.locator('#archive')).toBeFocused();
+  await page.keyboard.press('Tab');
   await expect(page.getByRole('searchbox')).toBeFocused();
   await expect(page.getByRole('searchbox')).toHaveCSS('outline-style', 'solid');
-  await page.keyboard.press('Tab');
-  await page.keyboard.press('Enter');
   await expect(page.locator('#options')).toBeVisible();
-  for (let n = 0; n < 4; n++) await page.keyboard.press('Tab');
+  for (const id of ['subject', 'product', 'source', 'period']) {
+    await page.keyboard.press('Tab');
+    await expect(page.locator('#' + id)).toBeFocused();
+  }
+  await page.keyboard.press('Tab');
+  await expect(page.getByLabel('List view')).toBeFocused();
+  await expect(page.getByLabel('List view')).toHaveAttribute('aria-pressed', 'true');
+  await page.keyboard.press('Tab');
   await page.keyboard.press('Enter');
   await expect(page.getByLabel('Grid view')).toHaveAttribute('aria-pressed', 'true');
-  await page.keyboard.press('Tab');
+  await expect(page.locator('#cards')).not.toHaveClass('list');
+  await page.keyboard.press('Shift+Tab');
   await page.keyboard.press('Enter');
   await expect(page.getByLabel('List view')).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#cards')).toHaveClass('list');
@@ -149,11 +157,29 @@ test('desktop and mobile layouts contain long titles, excerpts and filters', asy
     ...sample.items, { ...sample.items[0], url: sample.items[0].url + 'x', title: 'x'.repeat(230), excerpt: 'y'.repeat(290) }
   ] });
   await expect(page.locator('article')).toHaveCount(4);
-  await page.locator('#refine').click();
   for (const width of [1366, 1024, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 900 });
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
     expect(await page.locator('article').evaluateAll(nodes => nodes.every(el => el.scrollWidth <= el.clientWidth + 1))).toBe(true);
     await page.screenshot({ path: testInfo.outputPath('news-' + width + '.png') });
   }
+});
+
+test('90-day search uses Ottawa dates and excludes missing, impossible, future and expired entries', async ({ page }) => {
+  const dates = ['2026-09-13', '2026-09-14', '2026-12-12', '2026-12-13', null, '2026-02-30'];
+  const items = dates.map((updated, i) => ({
+    ...sample.items[0], updated, title: 'Boundary ' + i, url: sample.items[0].url + i
+  }));
+  await page.clock.setFixedTime(new Date('2026-12-13T03:00:00Z'));
+  await page.route('**/content/news.json', route => route.fulfill({ json: { ...sample, items } }));
+  await page.goto('/news.html');
+  await expect(page.locator('#period')).toHaveValue('90');
+  await page.getByRole('searchbox').fill('Boundary');
+  await expect(page.locator('article a')).toHaveText(['Boundary 2', 'Boundary 1']);
+  await page.locator('#period').selectOption('30');
+  await expect(page.locator('article a')).toHaveText(['Boundary 2']);
+  await expect(page.locator('#source option[value=hc]')).toContainText('· 1');
+  await page.locator('#reset').click();
+  await expect(page.locator('#period')).toHaveValue('90');
+  await expect(page.locator('#source option[value=hc]')).toContainText('· 2');
 });
