@@ -1,4 +1,5 @@
 const { test, expect } = require('@playwright/test');
+const { sources, tiers } = require('../news-editions');
 
 // Synthetic test entries only. No claims, dates or links from this fixture are published.
 const today = '2026-12-12T18:00:00Z';
@@ -105,11 +106,35 @@ test('missing, malformed and empty data recover on retry', async ({ page }) => {
   const retry = page.getByRole('button', { name: 'Try again' });
   for (const message of ['could not be loaded', 'could not be loaded', 'No updates are available']) {
     await expect(page.locator('#notice')).toContainText(message);
-    await expect(page.locator('footer a')).toHaveCount(3);
+    await expect(page.locator('footer a')).toHaveCount(Object.keys(sources).length);
     await retry.click();
   }
   await expect(page.locator('article')).toHaveCount(3);
   await expect(retry).toBeHidden();
+});
+
+test('the footer lists every source by tier and works without JavaScript', async ({ browser }) => {
+  const page = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 320, height: 820 } });
+  await page.goto('/news.html');
+  const groups = page.locator('footer details');
+  await expect(groups).toHaveCount(Object.keys(tiers).length);
+  for (const [index, [tier, ids]] of Object.entries(tiers).entries()) {
+    const group = groups.nth(index);
+    const summary = group.locator('summary');
+    const [number, name] = tier.split(' · ');
+    await expect(summary).toHaveText([number, name, ids.length, 'sources'].join(' '));
+    await summary.press('Enter');
+    const links = group.locator('a');
+    await expect(links.first()).toBeVisible();
+    await expect(links).toHaveCount(ids.length);
+    const labels = await links.allTextContents();
+    ids.forEach((id, i) => expect(labels[i]).toContain(sources[id][0]));
+  }
+  const urls = await page.locator('footer a:visible').evaluateAll(links => links.map(link => link.href));
+  expect(new Set(urls).size).toBe(Object.keys(sources).length);
+  for (const url of urls) expect(new URL(url).protocol).toBe('https:');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+  await page.close();
 });
 
 test('keyboard navigation, layout toggle and pagination preserve focus', async ({ page }) => {

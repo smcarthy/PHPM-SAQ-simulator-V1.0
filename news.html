@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Canadian Public Health News | PHPM Exam Hub</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="news.css?v=8" />
+    <link rel="stylesheet" href="news.css?v=9" />
     <link rel="stylesheet" href="banner-motion.css?v=5" />
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
     <script src="phpm-topics.js?v=5" defer></script>
-    <script src="news-editions.js?v=8" defer></script>
-    <script src="news.js?v=8" defer></script>
+    <script src="news-editions.js?v=9" defer></script>
+    <script src="news.js?v=9" defer></script>
     <script src="banner-motion.js?v=5" defer></script>
   </head>
   <body>
@@ -108,14 +108,79 @@
         <button type="button" class="action" id="more" hidden>Show more updates</button>
       </section>
     </main>
-    <footer class="wrap">
+    <footer class="wrap" id="about-updates">
       <h2>About these updates</h2>
       <p>Publication dates and updates come from the original sources. The PHPM Exam Hub uses AI to select weekly readings and draft summaries and practice questions. Check the original publication for context and current guidance.</p>
-      <ul>
-        <li><a href="https://www.canada.ca/en/public-health.html">Public Health Agency of Canada</a></li>
-        <li><a href="https://www.canada.ca/en/health-canada.html">Health Canada</a></li>
-        <li><a href="https://www.statcan.gc.ca/en/subjects-start/health">Statistics Canada</a></li>
-      </ul>
+      <div class="source-directory">
+        <details>
+          <summary>
+            <span class="tier">Tier 1</span> Canadian public health
+            <span class="source-count">14 sources</span>
+          </summary>
+          <ul>
+            <li><a href="https://www.canada.ca/en/public-health.html">Public Health Agency of Canada (PHAC)</a></li>
+            <li><a href="https://www.canada.ca/en/health-canada.html">Health Canada (HC)</a></li>
+            <li><a href="https://www.statcan.gc.ca/en/subjects-start/health">Statistics Canada (StatCan)</a></li>
+            <li><a href="https://www.canada.ca/en/public-health/services/immunization/national-advisory-committee-on-immunization-naci.html">National Advisory Committee on Immunization (NACI)</a></li>
+            <li><a href="https://www.canada.ca/en/public-health/services/canadian-immunization-guide.html">Canadian Immunization Guide (CIG)</a></li>
+            <li><a href="https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada.html">Chief Public Health Officer of Canada (CPHO)</a></li>
+            <li><a href="https://www.publichealthontario.ca/en/About/News">Public Health Ontario (PHO)</a></li>
+            <li><a href="https://www.bccdc.ca/about/news-stories">BC Centre for Disease Control (BCCDC)</a></li>
+            <li><a href="https://www.inspq.qc.ca/publications">Institut national de santé publique du Québec (INSPQ)</a></li>
+            <li><a href="https://www.cihi.ca/en/news-events-and-education/news">Canadian Institute for Health Information (CIHI)</a></li>
+            <li><a href="https://inspection.canada.ca/en">Canadian Food Inspection Agency (CFIA)</a></li>
+            <li><a href="https://www.canada.ca/en/environment-climate-change.html">Environment and Climate Change Canada (ECCC)</a></li>
+            <li><a href="https://www.canada.ca/en/public-safety-canada/news.html">Public Safety Canada</a></li>
+            <li><a href="https://www.canada.ca/en/news.html">Government of Canada</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary>
+            <span class="tier">Tier 2</span> Specialist organizations and journals
+            <span class="source-count">26 sources</span>
+          </summary>
+          <ul>
+            <li><a href="https://www.ccsa.ca/en/news">Canadian Centre on Substance Use and Addiction (CCSA)</a></li>
+            <li><a href="https://www.camh.ca/en/camh-news-and-stories">Centre for Addiction and Mental Health (CAMH)</a></li>
+            <li><a href="https://www.ccohs.ca/">Canadian Centre for Occupational Health and Safety (CCOHS)</a></li>
+            <li><a href="https://www.healthcareexcellence.ca/updates/">Healthcare Excellence Canada (HEC)</a></li>
+            <li><a href="https://cchl-ccls.ca/news/">Canadian College of Health Leaders (CCHL)</a></li>
+            <li><a href="https://www.cpha.ca/">Canadian Public Health Association (CPHA)</a></li>
+            <li><a href="https://fnha.ca/news/">First Nations Health Authority (FNHA)</a></li>
+            <li><a href="https://fnigc.ca/news/">First Nations Information Governance Centre (FNIGC)</a></li>
+            <li><a href="https://sogc.org/">Society of Obstetricians and Gynaecologists of Canada (SOGC)</a></li>
+            <li><a href="https://mentalhealthcommission.ca/news-events/">Mental Health Commission of Canada (MHCC)</a></li>
+            <li><a href="https://cps.ca/en/documents">Canadian Paediatric Society (CPS)</a></li>
+            <li><a href="https://nccph.ca/">National Collaborating Centres for Public Health (NCCPH)</a></li>
+            <li><a href="https://nccdh.ca/">National Collaborating Centre for Determinants of Health (NCCDH)</a></li>
+            <li><a href="https://ncceh.ca/resources">National Collaborating Centre for Environmental Health (NCCEH)</a></li>
+            <li><a href="https://ccnpps-ncchpp.ca/">National Collaborating Centre for Healthy Public Policy (NCCHPP)</a></li>
+            <li><a href="https://www.nccih.ca/en/">National Collaborating Centre for Indigenous Health (NCCIH)</a></li>
+            <li><a href="https://nccid.ca/">National Collaborating Centre for Infectious Diseases (NCCID)</a></li>
+            <li><a href="https://www.nccmt.ca/">National Collaborating Centre for Methods and Tools (NCCMT)</a></li>
+            <li><a href="https://www.canada.ca/en/public-health/services/reports-publications/canada-communicable-disease-report-ccdr.html">Canada Communicable Disease Report (CCDR)</a></li>
+            <li><a href="https://www150.statcan.gc.ca/n1/en/catalogue/82-003-X">Statistics Canada · Health Reports</a></li>
+            <li><a href="https://www.canada.ca/en/public-health/services/reports-publications/health-promotion-chronic-disease-prevention-canada-research-policy-practice.html">Health Promotion and Chronic Disease Prevention in Canada (HPCDP)</a></li>
+            <li><a href="https://www.cmaj.ca/">Canadian Medical Association Journal (CMAJ)</a></li>
+            <li><a href="https://link.springer.com/journal/41997/articles">Canadian Journal of Public Health (CJPH)</a></li>
+            <li><a href="https://www.cochrane.org/evidence">Cochrane</a></li>
+            <li><a href="https://www.bmj.com/">The BMJ</a></li>
+            <li><a href="https://www.thelancet.com/journals/lanpub/home">The Lancet Public Health</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary>
+            <span class="tier">Tier 3</span> International agencies
+            <span class="source-count">4 sources</span>
+          </summary>
+          <ul>
+            <li><a href="https://www.who.int/news">World Health Organization (WHO)</a></li>
+            <li><a href="https://www.cdc.gov/">US Centers for Disease Control and Prevention (US CDC)</a></li>
+            <li><a href="https://www.epa.gov/newsroom/browse-news-releases">US Environmental Protection Agency (US EPA)</a></li>
+            <li><a href="https://www.ecdc.europa.eu/en/news-events">European Centre for Disease Prevention and Control (ECDC)</a></li>
+          </ul>
+        </details>
+      </div>
       <p>PHPM Exam Hub is an independent study resource. It has no affiliation with or endorsement from the Royal College or any university PHPM program.</p>
     </footer>
     <dialog id="guide" aria-labelledby="guide-heading">
@@ -153,9 +218,8 @@
         Discuss with your study group
       </button>
       <div class="study" hidden>
-        <h4>Discuss with your study group</h4>
-        <h5>SAQ</h5><p class="saq"></p>
-        <h5>Mock oral</h5><p class="oral"></p>
+        <h4>SAQ</h4><p class="saq"></p>
+        <h4>Mock oral</h4><p class="oral"></p>
       </div>
     </template>
   </body>
