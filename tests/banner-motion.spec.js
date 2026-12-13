@@ -4,6 +4,23 @@ const { test, expect } = require('@playwright/test');
 // pass the test when a scene has stopped rendering.
 async function scene(page) {
   return page.evaluate(() => {
+    const desk = document.querySelector('.desk-art')?.contentDocument;
+    if (desk) {
+      return {
+        clock: desk.querySelector('#second-hand').getAttribute('transform'),
+        sky: desk.querySelector('#morning-clouds').getAttribute('transform'),
+        birds: desk.querySelector('#swifts').getAttribute('transform'),
+        steam: desk.querySelector('#steam path').getAttribute('d')
+      };
+    }
+    const station = document.querySelector('.station-art');
+    if (station) {
+      return {
+        speech: station.querySelector('.response circle').getAttribute('cy'),
+        map: [...station.querySelectorAll('.map-points circle')].map(c => c.getAttribute('r')).join(),
+        route: [...station.querySelectorAll('.routes path')].map(p => p.getAttribute('stroke-dashoffset')).join()
+      };
+    }
     const canvas = document.querySelector('.library-scene canvas');
     if (canvas) {
       const ctx = canvas.getContext('2d');
@@ -49,7 +66,7 @@ async function expectStill(page) {
   expect(await scene(page)).toEqual(before);
 }
 
-for (const name of ['reading', 'news']) {
+for (const name of ['reading', 'news', 'index', 'applied-exam']) {
   test(name + ' banner moves, pauses via keyboard and stops offscreen', async ({ page }) => {
     await page.goto(name + '.html');
     const toggle = page.locator('.banner-toggle');
@@ -60,8 +77,12 @@ for (const name of ['reading', 'news']) {
     await expectStill(page);
     await toggle.press('Space');
     await expectMotion(page);
+    // On desktop, a short landing page can fit inside just one viewport.
+    if (name === 'index' || name === 'applied-exam') {
+      await page.setViewportSize({ width: 390, height: 640 });
+    }
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
-    await expect(page.locator('main section').first()).not.toBeInViewport();
+    await expect(page.locator('section:has(> .banner-toggle)')).not.toBeInViewport();
     await expectStill(page);
     await page.evaluate(() => window.scrollTo(0, 0));
     await expectMotion(page);
@@ -84,12 +105,14 @@ for (const name of ['reading', 'news']) {
   });
 }
 
-test('pausing one banner also pauses the other in the same tab', async ({ page }) => {
+test('pausing one banner pauses the other three in the same tab', async ({ page }) => {
   await page.goto('reading.html');
   await page.getByRole('button', { name: 'Pause banner animation' }).click();
-  await page.locator('.site-tabs').getByText('Public Health News').click();
-  await expect(page.getByRole('button', { name: 'Play banner animation' })).toBeVisible();
-  await expectStill(page);
+  for (const name of ['Public Health News', 'Applied Exam Hub', 'Written SAQ Simulator']) {
+    await page.locator('.site-tabs').getByText(name).click();
+    await expect(page.getByRole('button', { name: 'Play banner animation' })).toBeVisible();
+    await expectStill(page);
+  }
 });
 
 test('the cat lifts its head briefly and settles back down once a minute', async ({ page }) => {

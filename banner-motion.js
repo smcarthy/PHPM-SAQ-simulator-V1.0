@@ -321,6 +321,53 @@
     };
   }
 
+  function deskScene(svg) {
+    const hand = svg.querySelector('#second-hand');
+    const clouds = svg.querySelector('#morning-clouds');
+    const birds = svg.querySelector('#swifts');
+    const wisps = svg.querySelectorAll('#steam path');
+    if (!hand || !clouds || !birds) return null;
+    return time => {
+      hand.setAttribute('transform', 'rotate(' + 6 * Math.floor(time) + ')');
+      clouds.setAttribute('transform', 'translate(' + 37 * sin(time * .055) + ' 0)');
+      birds.setAttribute('transform', `translate(${45 * sin(time * .14)} ${6 * sin(time * .76)})`);
+      wisps.forEach((wisp, i) => {
+        const rise = (time / 3.8 + i / 3) % 1;
+        const curl = 16 * sin(2 * PI * rise + i);
+        const height = 45 + 24 * rise;
+        wisp.setAttribute('opacity', .9 * sin(PI * rise));
+        wisp.setAttribute('d', `M${18 * (i - 1)} ${-12 - 24 * rise}c${curl} -24 ${-curl} -34 0 ${-height}`);
+      });
+    };
+  }
+
+  function stationScene(svg) {
+    const routes = svg.querySelector('.routes');
+    const points = svg.querySelector('.map-points');
+    const dots = svg.querySelectorAll('.response circle');
+    const lines = routes.querySelectorAll('path');
+    const rings = points.querySelectorAll('circle');
+    return time => {
+      routes.setAttribute('opacity', '1');
+      points.setAttribute('opacity', '1');
+      // Stagger the traces so each part of the map has a quiet interval.
+      lines.forEach((path, i) => {
+        const phase = (time / 8 + i / lines.length) % 1;
+        const travel = Math.min(1, phase * 2.5);
+        path.setAttribute('stroke-dashoffset', -travel);
+        path.setAttribute('opacity', sin(PI * travel));
+        const ripple = Math.min(1, phase * 3);
+        rings[i].setAttribute('r', 18 + 34 * ripple);
+        rings[i].setAttribute('opacity', sin(PI * ripple) * .85);
+      });
+      dots.forEach((dot, i) => {
+        const lift = Math.max(0, sin(time * 2.5 - i * .85));
+        dot.setAttribute('cy', -11 * lift);
+        dot.setAttribute('opacity', .58 + .42 * lift);
+      });
+    };
+  }
+
   function run(draw) {
     if (!draw) return;
     const reduce = matchMedia('(prefers-reduced-motion: reduce)');
@@ -379,7 +426,12 @@
     toggle.hidden = false;
   }
 
+  const stations = document.querySelector('.station-art svg');
   const painting = document.querySelector('.library-scene img');
+  if (stations) {
+    run(stationScene(stations));
+    return;
+  }
   if (painting) {
     const canvas = document.querySelector('.library-scene canvas');
     const start = () => {
@@ -390,13 +442,14 @@
     if (painting.complete) start();
     else painting.addEventListener('load', start, { once: true });
   } else {
-    const coast = document.querySelector('.shore-art');
-    if (!coast) return;
+    const art = document.querySelector('.shore-art, .desk-art');
+    if (!art) return;
+    const scene = art.classList.contains('desk-art') ? deskScene : shoreScene;
     const start = () => {
-      const svg = coast.contentDocument?.documentElement;
-      if (svg?.localName === 'svg') run(shoreScene(svg));
+      const svg = art.contentDocument?.documentElement;
+      if (svg?.localName === 'svg') run(scene(svg));
     };
-    if (coast.contentDocument?.documentElement?.localName === 'svg') start();
-    else coast.addEventListener('load', start, { once: true });
+    if (art.contentDocument?.documentElement?.localName === 'svg') start();
+    else art.addEventListener('load', start, { once: true });
   }
 })();

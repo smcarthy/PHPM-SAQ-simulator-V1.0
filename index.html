@@ -5,18 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>PHPM SAQ Exam Simulator</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="practice.css?v=1" />
+    <link rel="stylesheet" href="banner-motion.css?v=5" />
+    <script src="practice.js?v=1" defer></script>
+    <script src="banner-motion.js?v=6" defer></script>
     <!-- Import Open Sans font for a consistent modern look -->
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   </head>
   <body>
-    <header class="site-header saq-header">
+    <header class="site-header practice-header saq-header">
       <div class="site-header-inner">
         <div class="site-branding">
           <div class="site-brand-mark" aria-hidden="true"><img src="assets/applied/medicine rod.png" alt="" loading="eager" /></div>
-          <div class="site-brand-copy">
-            <h1>Public Health &amp; Preventive Medicine Written SAQ Simulator</h1>
-            <p class="site-version-badge">Version 4.0 • NRC 2026</p>
-          </div>
+          <span>PHPM Exam Hub</span>
         </div>
         <nav class="site-tabs" aria-label="PHPM simulator pages">
           <a href="index.html" class="tab-link active" aria-current="page">Written SAQ Simulator</a>
@@ -28,65 +29,64 @@
     </header>
     <main>
       <!-- Landing page -->
-      <section id="landing" class="dashboard-landing">
-        <h2>Welcome</h2>
-        <p class="landing-intro">This simulator approximates the written short‑answer question (SAQ) portion of the Royal College Public Health and Preventive Medicine exam.</p>
-        <details id="what-to-expect">
-          <summary><h3>What to Expect</h3></summary>
-          <!-- Order of paragraphs adjusted to follow the requested narrative -->
-          <p>
-            This simulation is timed and contains multi‑part questions. Each sub‑question has an assigned point value. Some prompts instruct you to list a specific number of items; each item should be entered separately. Certain prompts may also include “must‑have” points that are required to obtain any credit for that part.
-          </p>
-          <p>
-            Example: You might be asked to list FIVE steps in the progressive management of an underperforming employee. You must provide FIVE discrete steps, and the rubric includes at least one mandatory item. Another part might ask for TWO <u>immediate</u> recommendations for contaminated well water; failure to mention boiling or disinfecting means zero points even if other suggestions are provided.
-          </p>
-          <p>
-            Workflow: choose an exam length below, answer the questions in sequence (flag any you want to revisit), review your answers, then submit. You may pause the timer if you need a break, but be aware that the timer runs continuously for the real exam. Upon submission your answers will be automatically downloaded as a file. You can upload this file into the recommended AI Practice Assistant for grading and feedback. Good luck!
-          </p>
-        </details>
-        <p id="data-warning" class="hidden" role="alert"></p>
-        <div class="options">
-          <div id="resume-option" class="exam-option hidden">
-            <button id="resume-exam" class="secondary-action">Resume Saved Exam</button>
-            <p class="resume-copy">Continue your most recent unfinished written exam attempt.</p>
+      <section id="landing">
+        <section class="practice-banner written-banner" aria-labelledby="written-title">
+          <object class="desk-art" type="image/svg+xml" data="assets/practice/desk.svg?v=1" aria-hidden="true" tabindex="-1" inert>
+            <img src="assets/practice/desk.svg" alt="" />
+          </object>
+          <div class="practice-wrap">
+            <div class="practice-intro">
+              <p class="site-version-badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#cf4146" d="M15 30l.5-6.2-8 1.2 1.2-3L1 16l2.8-1.2-1.3-5.3 5.2 1.2L9 8l4 5-2-10 3 1.7L16 0l2.3 4.7L21 3l-2 10 4-5 1.3 2.7 5.2-1.2-1.3 5.3L31 16l-7.7 6 1.2 3-8-1.2L17 30z"/></svg> Version 5.0 • NRC 2026</p>
+              <h1 id="written-title">Written SAQ Simulator</h1>
+              <p class="landing-intro">Practise timed short-answer questions for the Royal College Public Health and Preventive Medicine exam.</p>
+              <button type="button" class="practice-help" aria-haspopup="dialog" aria-controls="practice-guide">
+                <svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5h-1m1-3.5v.1"/></svg> What to expect on the written exam
+              </button>
+            </div>
           </div>
-          <div class="exam-option" data-exam-form-id="EXAM_AHD_15">
-            <h3>Focused Practice</h3>
-            <p class="exam-option-meta">15 minutes • 4 questions</p>
-            <p>A short practice block for focused SAQ work.</p>
-            <button id="start-ahd" data-exam-form-id="EXAM_AHD_15">Start Focused Practice</button>
-          </div>
-          <div class="exam-option" data-exam-form-id="EXAM_180_V1">
-            <h3>Full Practice Exam</h3>
-            <p class="exam-option-meta">3 hours • Full simulation</p>
-            <p>A longer timed practice experience for exam-day pacing and endurance.</p>
-            <button id="start-full" data-exam-form-id="EXAM_180_V1">Start Full Practice Exam</button>
-          </div>
-        </div>
-
-        <section class="version-highlights" aria-labelledby="version-highlights-title">
-          <h3 id="version-highlights-title">What’s new in Version 4.0</h3>
-          <ul>
-            <li>Nine topic-specific AI Practice Assistants for Applied Exam preparation.</li>
-            <li>A redesigned Applied Exam Practice Hub with challenge scenarios and custom station building.</li>
-            <li>Simplified Written SAQ practice with focused and full-exam modes.</li>
-            <li>Updated project architecture to support continued question-bank and educational development.</li>
-          </ul>
+          <button type="button" class="banner-toggle" hidden aria-label="Pause banner animation"></button>
         </section>
+        <div class="practice-wrap written-options">
+          <p id="data-warning" class="hidden" role="alert"></p>
+          <div class="options">
+            <div id="resume-option" class="exam-option hidden">
+              <button id="resume-exam" class="secondary-action">Resume Saved Exam</button>
+              <p class="resume-copy">Continue your most recent unfinished written exam attempt.</p>
+            </div>
+            <div class="exam-option" data-exam-form-id="EXAM_AHD_15">
+              <div class="mode-title">
+                <svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 4V2m0 12 3-4m3-2 2-2"/></svg>
+                <div>
+                  <h2>Focused Practice</h2>
+                  <p class="exam-option-meta">15 minutes • 4 questions</p>
+                </div>
+              </div>
+              <p>Use a short session to practise concise answers.</p>
+              <button id="start-ahd" data-exam-form-id="EXAM_AHD_15">Start Focused Practice <svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+            </div>
+            <div class="exam-option" data-exam-form-id="EXAM_180_V1">
+              <div class="mode-title">
+                <svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7zM14 2v5h5M9 11h6m-6 4h6m-6 4h3"/></svg>
+                <div>
+                  <h2>Full Practice Exam</h2>
+                  <p class="exam-option-meta">3 hours • Full simulation</p>
+                </div>
+              </div>
+              <p>Work through a full exam to practise pacing and endurance.</p>
+              <button id="start-full" data-exam-form-id="EXAM_180_V1">Start Full Practice Exam <svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+            </div>
+          </div>
 
-        <!-- Decorative art for the landing page -->
-        <div class="landing-art">
-          <!-- The decorative art image is stored in the project root as landing_art.png -->
-          <img src="landing_art.png" alt="Decorative art">
+          <section class="version-highlights" aria-labelledby="version-highlights-title">
+            <h2 id="version-highlights-title"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m10 4 1.7 5.1a3.4 3.4 0 0 0 2.2 2.2L19 13l-5.1 1.7a3.4 3.4 0 0 0-2.2 2.2L10 22l-1.7-5.1a3.4 3.4 0 0 0-2.2-2.2L1 13l5.1-1.7a3.4 3.4 0 0 0 2.2-2.2zM19 2v6m-3-3h6"/></svg>What’s new in Version 5.0</h2>
+            <p>Explore two new tabs. Visit <a href="reading.html">Foundational Reading</a> for core texts and study guides, and <a href="news.html">Public Health News</a> for Monday briefings and practice questions.</p>
+            <p>During the week of <strong>December 13–19, 2026</strong>, I’m working on converting all nine custom GPTs into ChatGPT plugins. <span>— Stephen McCarthy</span></p>
+          </section>
+          <div id="credits">
+            <span>Created by <strong>Stephen McCarthy</strong>, uOttawa PHPM alumni · NRC 2026</span>
+            <a href="mailto:smcca104@uottawa.ca">smcca104@uottawa.ca</a>
+          </div>
         </div>
-
-        <!-- Credits positioned at the bottom right of the landing section -->
-        <div id="credits">
-          Created by Stephen McCarthy, uOttawa PGY5. Version 4.0 • NRC 2026.
-          For questions, feedback or suggestions, email: <a href="mailto:smcca104@uottawa.ca">smcca104@uottawa.ca</a>.
-        </div>
-
-        <!-- Developer note removed as requested -->
       </section>
 
       <!-- Exam interface -->
@@ -142,6 +142,22 @@
         <button id="return-home" class="primary">Return to Landing Page</button>
       </section>
     </main>
+    <dialog class="practice-guide" id="practice-guide" aria-labelledby="guide-title">
+      <form method="dialog">
+        <h2 id="guide-title">What to expect on the written exam</h2>
+        <button aria-label="Close guide"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      </form>
+      <div class="guide-copy">
+        <p>This simulator approximates the written short-answer question (SAQ) portion of the Royal College Public Health and Preventive Medicine exam.</p>
+        <h3>Answer each part separately</h3>
+        <p>Each part has a point value. If a question asks you to list FIVE steps in managing an underperforming employee, enter five separate answers. Some parts require a specific point for any credit.</p>
+        <p>In the example about contaminated well water, you’re asked for TWO <u>immediate</u> recommendations. The rubric awards no marks for that part unless you mention boiling or disinfecting the water.</p>
+        <h3>Manage your time</h3>
+        <p>Choose an exam length, answer the questions in sequence and flag any you want to revisit. You can pause the simulator, but the timer runs continuously during the real exam.</p>
+        <h3>Review and submit</h3>
+        <p>Review your answers before submitting. Your answers will download automatically. You can upload the file to the recommended AI Practice Assistant for grading and feedback.</p>
+      </div>
+    </dialog>
     <script src="script.js"></script>
     
     <!-- Calculator icon and panel (pop-up) -->
