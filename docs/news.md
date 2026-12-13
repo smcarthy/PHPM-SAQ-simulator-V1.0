@@ -32,12 +32,14 @@ changes retain their existing review process.
    and related entry, supply a `subject` key from `phpm-topics.js` and a
    `type` exactly as listed in `products` in `news-editions.js`. The legacy
    six-value `category` is still used by the candidate export.
-4. For each pick, add a one-sentence `summary`, one specific `saq` starting with "List"
-   and a number, and one applied `oral` scenario. Base each prompt on the
-   source. Check factual and numerical claims against it. Exclude answers,
-   hints, rubrics, personal information and confidential exam content.
-   Use `related` for other verified, relevant resources, including a short
-   `excerpt` in your own words. These are searchable outside the weekly picks.
+4. Every pick and every related release needs its own `saq` beginning with
+   “List” and an explicit number, plus one applied `oral` scenario for a
+   Canadian PHPM resident. Verify the original source supports the requested
+   number of points. Ground the scenario in that particular finding, policy
+   or decision. Check factual and numerical claims. Exclude answers, hints,
+   rubrics, personal information and confidential exam content. Give each
+   pick a one-sentence `summary` and each related item a short `excerpt` in
+   your own words. Keep the prompts when the reading leaves the briefing.
 5. Run `node scripts/stage_briefing.js /path/to/issue.json` from a fresh
    checkout of main. It validates and appends the edition to `content/news.json`.
    With no argument it checks existing editions without writing anything.
@@ -57,8 +59,10 @@ archive retains older releases, with the newest revision winning duplicates.
 Search and All updates show the last 90 Ottawa calendar days including today.
 A zero beside a publisher means no matching item in this curated collection.
 The directory does not imply a complete index of a publisher's website.
-Only the current Monday issue receives a gold highlight. When a release is
-missed, the previous issue retains its original date and loses the highlight.
+Gold marks the current Monday picks until 9 a.m. Eastern the next Monday.
+Other readings inside the 14-day window receive pine accents. Older items
+return to the neutral palette. These rules also apply when a release is missed.
+The panel matches its reading in all three views and retains the original prompts.
 
 ## Finding additional candidates
 
@@ -81,5 +85,5 @@ the weekly publication task.
   The tests cover the publication boundary, daylight saving time, stale
   issues, filters, date counts, archive search, mobile and keyboard access.
 - Verify the public links, exact issue date, original source, SAQ and mock
-  oral for each pick. Confirm the page retains the last good edition if
+  oral for each pick and related item. Confirm the page retains the last good edition if
   information is missing. The rest of the exam hub is outside this task.

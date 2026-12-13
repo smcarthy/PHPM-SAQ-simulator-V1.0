@@ -184,8 +184,94 @@ test('require recognized subject and knowledge product on picks and related arch
   const extra = { ...pick, title: 'Additional source', url: pick.url + '-extra' };
   const issue = { ...firstEdition, picks: [pick], related: [extra] };
   expect(validIssue(issue, topics)).toBe(true);
-  for (const invalid of [{ subject: 'bogus' }, { type: 'News release' }]) {
+  for (const invalid of [{ subject: 'bogus' }, { type: 'News release' }, { saq: 'List examples' }, { oral: ' ' }]) {
     expect(validIssue({ ...issue, related: [{ ...extra, ...invalid }] }, topics)).toBe(false);
     expect(validIssue({ ...issue, picks: [{ ...pick, ...invalid }] }, topics)).toBe(false);
   }
+});
+
+test('all 129 archive results retain distinct source-specific discussions and matching accents', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-12-12T18:00:00Z'));
+  await page.goto('/news.html');
+  await page.locator('#archive').click();
+  while (await page.locator('#more').isVisible()) await page.locator('#more').click();
+  const expected = new Map([...feed.items, ...firstEdition.picks].map(item => [item.url, item]));
+  const rows = await page.locator('article').evaluateAll(cards => cards.map(card => ({
+    url: card.querySelector('a').href,
+    button: card.querySelector('.talk').getAttribute('aria-controls'),
+    panel: card.querySelector('.study').id,
+    saq: card.querySelector('.saq').textContent,
+    oral: card.querySelector('.oral').textContent,
+    date: card.querySelector('time').dateTime,
+    gold: card.classList.contains('current-pick'),
+    pine: card.classList.contains('recent-update')
+  })));
+  expect(rows).toHaveLength(129);
+  for (const key of ['panel', 'saq', 'oral']) {
+    expect(new Set(rows.map(row => row[key])).size).toBe(rows.length);
+  }
+  for (const row of rows) {
+    const source = expected.get(row.url);
+    expect(row.button).toBe(row.panel);
+    expect(row.saq).toMatch(/^List (?:the )?(?:[1-9]\d*|TWO|THREE|FOUR|FIVE)\b/);
+    expect(row.saq).toBe(source.saq);
+    expect(row.oral).toBe(source.oral);
+    expect(row.gold).toBe(firstEdition.picks.some(item => item.url === row.url));
+    expect(row.pine).toBe(!row.gold && row.date >= '2026-11-29');
+  }
+  await expect(page.locator('.recent-update')).toHaveCount(42);
+  await expect(page.locator('.current-pick')).toHaveCount(3);
+  await page.locator('#recent').click();
+  const recent = page.locator('article').first();
+  await recent.locator('a').hover();
+  await expect(recent.locator('.study')).toBeVisible();
+  await expect(recent.locator('.study')).toHaveCSS('background-image', /239, 250, 244/);
+  await expect(recent).toHaveCSS('border-left-color', 'rgb(23, 96, 113)');
+  await page.keyboard.press('Escape');
+  await page.locator('#weekly').click();
+  await recent.locator('.talk').click();
+  await expect(recent.locator('.study')).toHaveCSS('background-image', /255, 249, 229/);
+  await page.locator('#query').fill('Ottawa Charter');
+  await page.locator('#source').selectOption('pho');
+  await expect(page.locator('article')).toHaveCount(1);
+  await page.locator('[data-view=grid]').click();
+  await page.setViewportSize({ width: 320, height: 740 });
+  await recent.locator('.talk').click();
+  await expect(recent.locator('.study')).toHaveCSS('background-image', 'none');
+  await expect(recent.locator('.saq')).toContainText('FIVE action areas');
+  await expect(recent.locator('.oral')).toContainText('nicotine pouches');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+});
+
+test('a Monday release transfers gold and keeps earlier questions as pine and then neutral', async ({ page }) => {
+  const previous = firstEdition.picks[0];
+  const pick = { ...previous, title: 'New Monday reading', updated: '2026-12-10', url: previous.url + '-next' };
+  const other = { ...previous, title: 'Another new reading', updated: '2026-12-09', url: previous.url + '-other',
+    saq: 'List THREE program features.', oral: 'How would you evaluate this program?' };
+  const next = { date: '2026-12-14', picks: [pick], related: [other] };
+  await page.route('**/content/news.json', route => route.fulfill({ json: {
+    items: [], briefings: [firstEdition, next]
+  } }));
+  await page.clock.install({ time: new Date('2026-12-14T13:58:00Z') });
+  await page.clock.pauseAt(new Date('2026-12-14T13:59:35Z'));
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/news.html');
+  await page.locator('#archive').click();
+  await expect(page.locator('.current-pick')).toHaveCount(3);
+  await page.clock.fastForward(30000);
+  await expect(page.locator('.current-pick a')).toHaveText(pick.title);
+  await expect(page.locator('.recent-update')).toHaveCount(4);
+  const related = page.locator('article').filter({ hasText: other.title });
+  await related.locator('.talk').click();
+  await expect(related.locator('.saq')).toHaveText(other.saq);
+  await expect(related.locator('.oral')).toHaveText(other.oral);
+  const former = page.locator('article').filter({ hasText: previous.title });
+  await expect(former).toHaveClass('recent-update');
+  await page.clock.fastForward(4 * 86400000);
+  await expect(former.locator('.pick-label')).toHaveCount(0);
+  await expect(former.locator('.study')).toHaveCSS('background-image', 'none');
+  await former.locator('.talk').click();
+  await expect(former.locator('.saq')).toHaveText(previous.saq);
+  await expect(former.locator('.oral')).toHaveText(previous.oral);
+  await expect(page.locator('#count')).toHaveText('2');
 });

@@ -13,7 +13,7 @@ const subjectKeywords = {
   methods: 'population health epidemiology biostatistics research',
   communicable: 'infectious diseases'
 };
-const { sources, tiers, aliases, products, icons, validItem, validIssue, dateOnly, shift, calendar } = NewsEditions;
+const { sources, tiers, aliases, products, icons, validItem, hasDiscussion, validIssue, dateOnly, shift, calendar } = NewsEditions;
 let items = [];
 let weekly = [];
 let recent = [];
@@ -155,19 +155,21 @@ function makeCard(item) {
     icon.alt = '';
     tag.replaceChildren(icon, topic.label);
     tag.classList.add('topic');
-    if (item.featured) addDiscussion(card, item);
   } else {
     const icon = icons[item.category];
     tag.classList.add(icon);
     tag.querySelector('use').setAttribute('href', 'assets/news/icons.svg#' + icon);
     tag.querySelector('span').textContent = item.category;
   }
+  if (hasDiscussion(item)) addDiscussion(card, item);
+
+  // A pick keeps its questions when it moves from gold to pine to the plain archive.
   const date = card.querySelector('.date');
-  if (item.current) {
-    card.classList.add('current-pick');
+  if (item.current || within(14, item)) {
+    card.classList.add(item.current ? 'current-pick' : 'recent-update');
     const flag = document.createElement('span');
     flag.className = 'pick-label';
-    flag.textContent = 'This week';
+    flag.textContent = item.current ? 'This week' : 'Last 14 days';
     date.append(flag, ' ');
   }
   date.append(item.organization + ' · ');
