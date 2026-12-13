@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 350">
+  <title>Morning study desk overlooking the river</title>
+  <defs>
+    <clipPath id="tile" clipPathUnits="objectBoundingBox">
+      <rect width="1" height="1" rx=".19"/>
+    </clipPath>
+    <style>#subjects image { clip-path: url(#tile); }</style>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#9bd2eb"/><stop offset=".49" stop-color="#fff1cd"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fffdeb"/><stop offset="1" stop-color="#ffedbe" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wood" x2="0" y2="1">
+      <stop stop-color="#f8cd91"/><stop offset=".52" stop-color="#ffe1ac"/><stop offset="1" stop-color="#dfa76a"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2=".86" y2="1">
+      <stop stop-color="#155276"/><stop offset=".8" stop-color="#298a9c"/><stop offset="1" stop-color="#7bc5c6"/>
+    </linearGradient>
+    <linearGradient id="ceramic">
+      <stop stop-color="#4eb1b1"/><stop offset=".38" stop-color="#1c8291"/><stop offset="1" stop-color="#09516b"/>
+    </linearGradient>
+    <linearGradient id="aluminium" x2="0" y2="1">
+      <stop stop-color="#91aec2"/><stop offset="1" stop-color="#e8f5f6"/>
+    </linearGradient>
+    <linearGradient id="paper">
+      <stop stop-color="#fff9e6"/><stop offset=".48" stop-color="#fffdf0"/>
+      <stop offset=".51" stop-color="#d5c3a3"/><stop offset=".57" stop-color="#fcf4d9"/><stop offset="1" stop-color="#fffefa"/>
+    </linearGradient>
+    <pattern id="keys" width="17" height="8" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="15" height="6" rx="1.7" fill="#28475e"/>
+    </pattern>
+    <pattern id="windows" width="9" height="11" patternUnits="userSpaceOnUse">
+      <path d="M2 0v6h4V0" fill="#ecf5e7" opacity=".54"/>
+    </pattern>
+    <path id="pine" d="M0 0-6 16-3 15-11 29-6 28-16 45-10 43-20 59h18v7h4v-7h18l-10-16 6 2-10-17 5 1-8-14 3 1Z"/>
+    <g id="town">
+      <path d="M0 95V41h12v-7h20v20h12V27h14v-6h18v6h8v52h5V50h27v-9h10V14h4V8h22v6h7v45h5V32h18v63Z" fill="#7099ac"/>
+      <path d="M15 38h13v49H15zm33-7h31v48H48zm46 25h20v33H94zm38-38h22v70h-22z" fill="url(#windows)"/>
+    </g>
+    <g id="pines">
+      <use href="#pine" transform="translate(0 30) scale(.7)"/><use href="#pine" x="22" y="18"/>
+      <use href="#pine" transform="translate(48 0) scale(1.3)"/><use href="#pine" x="70" y="24"/>
+    </g>
+    <path id="marks" d="M0-45v6M0 45v-6" stroke="#21516b" stroke-linecap="round" stroke-width="3"/>
+    <g id="page-lines" fill="none" stroke="#a3bfbe" stroke-width="1.4">
+      <path d="M0 0h77M0 8h77M0 16h77M0 24h77M0 32h77"/>
+    </g>
+    <g id="leaf">
+      <path fill="#297670" d="M0 0Q-25-34-7-76Q13-50 0 0Z"/>
+      <path fill="#559974" d="M0 0Q-2-30-7-76Q13-50 0 0Z"/>
+    </g>
+  </defs>
+
+  <!-- River valley in early light. -->
+  <path fill="url(#sky)" d="M0 0h840v350H0z"/>
+  <circle cx="254" cy="110" r="151" fill="url(#glow)"/>
+  <circle cx="254" cy="110" r="46" fill="#fffce5"/>
+  <g id="morning-clouds" fill="#fff" opacity=".76">
+    <path d="M84 65q13-9 47-8c7-19 20-25 37-21 14-27 60-24 71 9q23-4 31 14l37 6Z"/>
+    <path d="M527 50q20-9 49-10c10-14 20-17 37-12C633 0 675 9 681 31q23-6 36 11l44 8Z"/>
+    <path d="M239 105q27-7 49-5 21-23 45-8 20-4 43 13zM684 101q17-8 48-9 16-19 39-8c13-31 57-28 74-3l44 20z"/>
+  </g>
+  <g id="swifts" fill="none" stroke="#386780" stroke-width="2.6" stroke-linecap="round">
+    <path d="M294 47q6-3 13 4 3-9 13-10M257 60q4-2 9 3 3-6 8-7M329 30q5-1 9 4 4-6 10-6"/>
+  </g>
+  <path fill="#90b4c5" d="M0 156 100 92l35 8 45 33 42-10 37 15 105-47 111 45 81 15 90-14 65-27 60 9 69-31v106H0Z"/>
+  <path fill="#74a7b5" d="M0 180q108-111 246-21l106-45 124 33 181 18 101-26 82-9v67H0Z"/>
+  <use href="#town" x="63" y="90"/><use href="#town" x="564" y="87"/>
+  <use href="#town" transform="translate(743 83) scale(1.18)"/>
+  <path fill="#548899" d="M0 157q92-8 183 15l88-6 71 8 222-23 106 17 170-11v47H0Z"/>
+  <path fill="#9bd3d9" d="M0 184h840v53H0z"/>
+  <path fill="#fff5cb" opacity=".85" d="M209 185h91l-21 3 80 5-102 4 43 6-128-10 70-4z"/>
+  <path stroke="#e5f6ef" stroke-width="2" stroke-linecap="round" d="M123 194h52m92 8h84m283-12h83m-33 9h34m-52 9h72"/>
+  <g fill="#2e787b"><use href="#pines" x="114" y="131"/><use href="#pines" x="756" y="127"/></g>
+  <g fill="#165c66"><use href="#pines" x="75" y="147"/><use href="#pines" x="724" y="149"/></g>
+
+  <!-- Table, cast shadows and study materials. -->
+  <path fill="url(#wood)" d="M0 223h840v127H0z"/>
+  <path fill="#fff0c9" d="M195 223h257L281 350H65Z" opacity=".75"/>
+  <path d="M18 253h226m446-12h150M0 310h840M540 327h127m-43 5h95m-331-31h142m213-15h97" stroke="#ab754b" stroke-opacity=".35" stroke-width="2"/>
+  <g fill="#834723" opacity=".27">
+    <ellipse cx="523" cy="296" rx="188" ry="15"/><ellipse cx="260" cy="272" rx="97" ry="11"/>
+    <ellipse cx="745" cy="294" rx="82" ry="15"/>
+  </g>
+  <!-- Planter. -->
+  <g transform="translate(807 188)">
+    <use href="#leaf" transform="rotate(33) scale(1.5)"/><use href="#leaf" transform="rotate(58) scale(1.2)"/>
+    <use href="#leaf" transform="rotate(-22) scale(1.65)"/><use href="#leaf" transform="rotate(-45) scale(1.36)"/>
+    <use href="#leaf" transform="rotate(5) scale(1.2)"/><use href="#leaf" transform="rotate(-67)"/>
+    <path d="M-43-7h86l-10 67q-32 12-66 0Z" fill="#c5674e"/>
+    <path d="M-43-7h52l-4 72q-18 2-38-5Z" fill="#ef9260"/>
+    <rect x="-48" y="-11" width="96" height="16" rx="5" fill="#ffba7c"/>
+  </g>
+  <!-- Twin-bell clock. -->
+  <g transform="translate(242 205)">
+    <path d="M-37 44-47 65m84-21 10 21M0-50v-20" stroke="#123f55" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-11-69h22" stroke="#eda539" stroke-width="8" stroke-linecap="round"/>
+    <g fill="#f2a530" stroke="#925230" stroke-width="3">
+      <path d="M-71-31a29 25-42 0 1 45-36Z"/><path d="M71-31a29 25 42 0 0-45-36Z"/>
+    </g>
+    <circle cx="5" r="62" fill="#144559"/>
+    <circle r="61" fill="url(#ceramic)" stroke="#0c566b" stroke-width="3"/>
+    <circle r="52" fill="#fff9e3" stroke="#e9b760" stroke-width="3"/>
+    <use href="#marks"/><use href="#marks" transform="rotate(30)"/><use href="#marks" transform="rotate(60)"/>
+    <use href="#marks" transform="rotate(90)"/><use href="#marks" transform="rotate(120)"/><use href="#marks" transform="rotate(150)"/>
+    <path d="M-20-13 0 0 20-28" fill="none" stroke="#164056" stroke-width="5" stroke-linecap="round"/>
+    <path id="second-hand" d="M0 10V-39" stroke="#d55933" stroke-width="2.5"/>
+    <circle r="5" fill="#d55933"/>
+  </g>
+
+  <!-- Laptop with the nine Reading Room subjects in study order. -->
+  <g transform="matrix(1 0 -.065 1 343 42)">
+    <rect width="306" height="211" rx="13" fill="#9cb5c5" stroke="#244a60" stroke-width="3"/>
+    <rect x="3" y="3" width="300" height="208" rx="11" fill="#14324d"/>
+    <circle cx="153" cy="8" r="2.5" fill="#54778f"/>
+    <rect x="14" y="14" width="278" height="181" rx="4" fill="url(#screen)"/>
+    <path fill="#b2f7ff" opacity=".14" d="M14 175Q115 89 184 155T292 132v63H14Z"/>
+    <path fill="#fff" opacity=".12" d="M14 14h126L14 142Zm164 0h17L14 195v-17Z"/>
+    <g id="subjects" transform="translate(57 26)">
+      <image href="../reading/all.webp" width="45" height="45"/>
+      <image href="../reading/health-promotion.webp" x="74" width="45" height="45"/>
+      <image href="../reading/communicable.webp" x="148" width="45" height="45"/>
+      <image href="../reading/environment.webp" y="56" width="45" height="45"/>
+      <image href="../reading/systems.webp" x="74" y="56" width="45" height="45"/>
+      <image href="../reading/methods.webp" x="148" y="56" width="45" height="45"/>
+      <image href="../reading/management.webp" y="112" width="45" height="45"/>
+      <image href="../reading/emergency.webp" x="74" y="112" width="45" height="45"/>
+      <image href="../reading/maternal.webp" x="148" y="112" width="45" height="45"/>
+    </g>
+  </g>
+  <path fill="#506c81" d="M303 290v6q3 8 19 8h320q15 0 19-8v-6Z"/>
+  <path d="M330 250h305l26 42H303Z" fill="url(#aluminium)" stroke="#22445e" stroke-width="2"/>
+  <path d="M337 255h290l12 24H324Z" fill="url(#keys)"/>
+  <path fill="#273f51" d="M433 273h96v6h-96z"/>
+  <path fill="#b0c7d1" stroke="#7798ab" d="M438 282h88l4 8h-96Z"/>
+  <path fill="#304e66" d="M446 293h72l-6 5h-60Z"/>
+
+  <!-- Coffee and leaf emblem. -->
+  <g transform="translate(710 211)">
+    <path d="M30 8C91-18 76 55 37 54" stroke="#0b596c" stroke-width="14" fill="none"/>
+    <path d="M-46-4q-3 72 13 83 35 11 67 0Q47 67 46-4" fill="url(#ceramic)"/>
+    <path d="M-36 12q0 41 6 53" stroke="#73c7c0" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <ellipse cy="-4" rx="46" ry="10" fill="#f5e9d1"/>
+    <ellipse cy="-3" rx="40" ry="7" fill="#683f2b"/>
+    <path fill="#fff8dc" transform="translate(-20 18) scale(1.37)" d="M15 30l.5-6.2-8 1.2 1.2-3L1 16l2.8-1.2-1.3-5.3 5.2 1.2L9 8l4 5-2-10 3 1.7L16 0l2.3 4.7L21 3l-2 10 4-5 1.3 2.7 5.2-1.2-1.3 5.3L31 16l-7.7 6 1.2 3-8-1.2L17 30z"/>
+    <g id="steam" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" opacity=".8">
+      <path d="M-16-22c18-20-18-34 0-57"/><path d="M4-21c18-22-18-45 0-74"/><path d="M21-23c16-18-20-32 0-48"/>
+    </g>
+  </g>
+
+  <!-- Open notebook and sharpened pencil. -->
+  <g transform="translate(186 278) skewX(-28)">
+    <path fill="#935739" opacity=".32" d="M-2 5h233v74H-2Z"/>
+    <path fill="#19647b" d="M-7 1h226v72H-7z"/>
+    <path fill="#cba97d" d="M-3 4h218v63H-3z"/>
+    <path d="M0 0Q59-9 106 1 163-9 212 0v60q-60-7-106 4Q56 53 0 60Z" fill="url(#paper)"/>
+    <use href="#page-lines" transform="translate(14 12) rotate(1)"/><use href="#page-lines" transform="translate(123 14) rotate(-2)"/>
+    <path stroke="#426b87" stroke-width="2.5" stroke-linecap="round" d="M16 10h49M16 18h68M16 26h39M16 34h55"/>
+    <path fill="#b64542" d="M109 60h10v20l-5-4-5 4z"/>
+  </g>
+  <g transform="translate(354 332) rotate(-12)">
+    <path d="M0 6 26-1h143v13H26Z" fill="#994928" opacity=".33"/>
+    <path d="M0 0 25-6h10V6H25Z" fill="#edbd7f"/>
+    <path d="M0 0 10-2v4Z" fill="#143a51"/>
+    <rect x="23" y="-6" width="126" height="12" rx="2" fill="#d98519"/>
+    <path d="M24-4h125" stroke="#ffdc52" stroke-width="5"/>
+    <rect x="152" y="-6" width="15" height="12" rx="3" fill="#db6866"/>
+    <path d="M145-6h10V6h-10Z" fill="#a5bac3"/>
+  </g>
+</svg>

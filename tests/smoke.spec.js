@@ -91,7 +91,7 @@ async function runCommonFlow(page, expectedMode) {
 test('applied exam start practising cards render updated descriptions without overlap', async ({ page }) => {
   await page.goto('/applied-exam.html');
 
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Public Health & Preventive Medicine Applied Exam Hub');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Applied Exam Practice Hub');
   await expect(page.getByRole('link', { name: 'Applied Exam Hub' })).toHaveAttribute('aria-current', 'page');
 
   const subtabs = page.locator('.applied-subtab');
@@ -105,11 +105,13 @@ test('applied exam start practising cards render updated descriptions without ov
     expect(backgroundImage).toContain('assets/applied/');
   }
 
-  const bannerBox = await page.locator('.site-header .applied-subtabs').boundingBox();
+  const artBox = await page.locator('.applied-banner').boundingBox();
+  const bannerBox = await page.locator('.applied-subtabs').boundingBox();
   const homeBox = await page.locator('#applied-home').boundingBox();
   expect(bannerBox).not.toBeNull();
   expect(homeBox).not.toBeNull();
-  expect(bannerBox.y).toBeLessThan(homeBox.y);
+  expect(artBox.y + artBox.height).toBeLessThanOrEqual(bannerBox.y);
+  expect(bannerBox.y + bannerBox.height).toBeLessThanOrEqual(homeBox.y);
 
   await page.getByRole('tab', { name: /start practising/i }).click();
 
@@ -154,7 +156,7 @@ test('all nine assistant destinations and centralized recommendation routes are 
   page.on('pageerror', (error) => pageErrors.push(error.message));
   await page.goto('/applied-exam.html');
 
-  await expect(page.locator('.site-version-badge')).toContainText('Version 4.0');
+  await expect(page.locator('.site-version-badge')).toContainText('Version 5.0 • NRC 2026');
   await page.getByRole('tab', { name: /start practising/i }).click();
   await expect(page.locator('#panel-start-practising')).toBeVisible();
 
@@ -198,24 +200,24 @@ test('all nine assistant destinations and centralized recommendation routes are 
   expect(pageErrors).toEqual([]);
 });
 
-test('written landing banner and intro stay centered with updated title', async ({ page }) => {
+test('written landing introduces both new tabs and the Version 5.0 migration', async ({ page }) => {
   await page.goto('/index.html');
-
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Public Health & Preventive Medicine Written SAQ Simulator');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Written SAQ Simulator');
   await expect(page.getByRole('link', { name: 'Written SAQ Simulator' })).toHaveAttribute('aria-current', 'page');
-  await expect(page.locator('.landing-intro')).toContainText(/This simulator approximates the written short.answer question/);
-  await expect(page.locator('.site-version-badge')).toContainText('Version 4.0 • NRC 2026');
-  await expect(page.locator('.version-highlights')).toContainText('What’s new in Version 4.0');
-
-  const introAlignment = await page.locator('.landing-intro').evaluate((node) => {
-    const rect = node.getBoundingClientRect();
-    const parentRect = node.parentElement.getBoundingClientRect();
-    const midpoint = rect.left + (rect.width / 2);
-    const parentMidpoint = parentRect.left + (parentRect.width / 2);
-    return Math.abs(midpoint - parentMidpoint);
-  });
-
-  expect(introAlignment).toBeLessThan(24);
+  await expect(page.locator('.landing-intro')).toContainText('short-answer questions for the Royal College');
+  await expect(page.locator('.site-version-badge')).toContainText('Version 5.0 • NRC 2026');
+  const highlights = page.locator('.version-highlights');
+  await expect(highlights.getByRole('heading')).toHaveText('What’s new in Version 5.0');
+  await expect(highlights.getByRole('link', { name: 'Foundational Reading' })).toHaveAttribute('href', 'reading.html');
+  await expect(highlights.getByRole('link', { name: 'Public Health News' })).toHaveAttribute('href', 'news.html');
+  await expect(highlights).toContainText('December 13–19, 2026');
+  await expect(highlights).toContainText('nine custom GPTs into ChatGPT plugins');
+  await expect(highlights).toContainText('Stephen McCarthy');
+  await expect(page.locator('#credits')).toContainText('uOttawa PHPM alumni');
+  const intro = await page.locator('.landing-intro').boundingBox();
+  const title = await page.locator('#written-title').boundingBox();
+  expect(Math.abs(intro.x - title.x)).toBeLessThan(1);
+  expect(intro.y).toBeGreaterThan(title.y + title.height);
 });
 
 test('written landing exposes only full and focused starts, and focused launches EXAM_AHD_15', async ({ page }) => {

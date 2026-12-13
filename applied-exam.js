@@ -855,9 +855,6 @@
         if (challengePromptNode) {
           challengePromptNode.textContent = getScenarioPromptPreview(challenge);
         }
-        if (challengeButton) {
-          challengeButton.setAttribute('aria-label', `Show another challenge after ${challenge.title}`);
-        }
         cardNode.dataset.challengeTarget = launcher ? launcher.id : 'gpt-all';
       });
     }
@@ -875,7 +872,7 @@
 
     cardNode.addEventListener('click', (event) => {
       const target = event.target;
-      if (target instanceof HTMLElement && target.closest('.today-challenge-next')) {
+      if (target instanceof Element && target.closest('button')) {
         return;
       }
       const openPanelButton = cardNode.querySelector('[data-open-panel]');

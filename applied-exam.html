@@ -5,17 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>PHPM Applied Exam | Practice Hub</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="practice.css?v=1" />
+    <link rel="stylesheet" href="banner-motion.css?v=5" />
+    <script src="practice.js?v=1" defer></script>
+    <script src="banner-motion.js?v=6" defer></script>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
   </head>
   <body>
-    <header class="site-header applied-header">
+    <header class="site-header practice-header applied-header">
       <div class="site-header-inner">
         <div class="site-branding">
           <div class="site-brand-mark" aria-hidden="true"><img src="assets/applied/medicine rod.png" alt="" loading="eager" /></div>
-          <div class="site-brand-copy">
-            <h1>Public Health &amp; Preventive Medicine Applied Exam Hub</h1>
-            <p class="site-version-badge">Version 4.0 • NRC 2026</p>
-          </div>
+          <span>PHPM Exam Hub</span>
         </div>
         <nav class="site-tabs" aria-label="PHPM simulator pages">
           <a href="index.html" class="tab-link">Written SAQ Simulator</a>
@@ -23,6 +24,42 @@
           <a href="reading.html" class="tab-link">Foundational Reading</a>
           <a href="news.html" class="tab-link">Public Health News</a>
         </nav>
+      </div>
+    </header>
+    <main class="applied-page">
+      <section class="practice-banner applied-banner" aria-labelledby="applied-title">
+        <div class="station-art" aria-hidden="true">
+          <img src="assets/practice/stations.webp" alt="" width="1440" height="803" />
+          <svg viewBox="0 0 2048 1142" fill="none">
+            <!-- Follow the routes already drawn on the map. -->
+            <g class="routes" stroke="#ffed94" stroke-width="9" stroke-linecap="round" stroke-dasharray=".045 1" opacity="0">
+              <path pathLength="1" d="M580 647Q666 473 816 423"/>
+              <path pathLength="1" d="M1065 710Q1080 656 1128 641"/>
+              <path pathLength="1" d="M1350 519Q1483 454 1612 516"/>
+              <path pathLength="1" d="M1443 728Q1464 672 1448 593"/>
+            </g>
+            <g class="map-points" stroke="#b65b21" stroke-width="4" opacity="0">
+              <circle cx="580" cy="647" r="21"/><circle cx="816" cy="423" r="21"/>
+              <circle cx="1065" cy="710" r="21"/><circle cx="1448" cy="593" r="21"/>
+            </g>
+            <g class="response" transform="translate(1022 502)">
+              <path fill="#126774" d="M-49-40h98a30 30 0 0 1 30 30v20a30 30 0 0 1-30 30H7l-32 23 3-23h-27a30 30 0 0 1-30-30v-20a30 30 0 0 1 30-30Z"/>
+              <g fill="white"><circle cx="-34" r="9"/><circle r="9"/><circle cx="34" r="9"/></g>
+            </g>
+          </svg>
+        </div>
+        <div class="practice-wrap">
+          <div class="practice-intro">
+            <p class="site-version-badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#cf4146" d="M15 30l.5-6.2-8 1.2 1.2-3L1 16l2.8-1.2-1.3-5.3 5.2 1.2L9 8l4 5-2-10 3 1.7L16 0l2.3 4.7L21 3l-2 10 4-5 1.3 2.7 5.2-1.2-1.3 5.3L31 16l-7.7 6 1.2 3-8-1.2L17 30z"/></svg> Version 5.0 • NRC 2026</p>
+            <h1 id="applied-title">Applied Exam Practice Hub</h1>
+            <p class="landing-intro">Rehearse a mock oral, build a station or practise explaining a public health decision to an examiner.</p>
+            <button type="button" class="practice-help" aria-haspopup="dialog" aria-controls="practice-guide">
+              <svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5h-1m1-3.5v.1"/></svg> How to use the Applied Exam Hub
+            </button>
+          </div>
+        </div>
+        <button type="button" class="banner-toggle" hidden aria-label="Pause banner animation"></button>
+      </section>
       <div class="applied-subtabs-banner-wrap">
         <nav class="applied-subtabs applied-subtabs-banner" aria-label="Applied exam sections" role="tablist">
           <button id="tab-start-practising" type="button" class="applied-subtab" role="tab" aria-selected="false" aria-controls="panel-start-practising" data-panel="panel-start-practising"><span class="applied-subtab-icon icon-gears" aria-hidden="true"></span><span>Start Practising</span></button>
@@ -33,84 +70,40 @@
           <button id="tab-study-planner" type="button" class="applied-subtab" role="tab" aria-selected="false" aria-controls="panel-study-planner" data-panel="panel-study-planner"><span class="applied-subtab-icon icon-planning" aria-hidden="true"></span><span>Study Planner</span></button>
         </nav>
       </div>
-      </div>
-    </header>
-
-    <main class="applied-page">
-      <section id="applied-home" class="applied-hero applied-hero-intro" aria-labelledby="applied-overview" data-home-panel>
-        <div class="applied-hero-top applied-hero-with-image">
-          <div class="applied-hero-copy">
-            <h2 id="applied-overview">Applied Exam Practice Hub</h2>
-            <p>
-              This page is your compact Royal College PHPM applied-exam practice hub for targeted mock oral rehearsal, station drills, and concise
-              decision-focused prep.
-            </p>
+      <section id="applied-home" class="applied-home-grid" aria-label="Daily practice and resources" data-home-panel>
+        <article class="applied-mini-card today-challenge-card" aria-labelledby="today-challenge-title">
+          <div class="challenge-intro">
+            <img src="assets/practice/challenge.webp" alt="" width="660" height="368" />
+            <h2 id="today-challenge-title"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><circle cx="11" cy="13" r="9"/><circle cx="11" cy="13" r="5"/><path d="m11 13 7-7m0 0V3l3-2v3h2l-2 2z"/></svg>Today’s Challenge</h2>
+            <div class="today-challenge-body" aria-live="polite">
+              <h3 id="current-challenge" class="today-challenge-name"></h3>
+              <p class="today-challenge-context"></p>
+              <p class="today-challenge-prompt"></p>
+            </div>
           </div>
-          <figure class="applied-section-figure applied-hero-figure">
-            <img src="assets/applied/Applied Exam Landing page image 1.png" alt="Applied exam practice illustration" loading="lazy" />
-          </figure>
-        </div>
+          <div class="feature-card-actions">
+            <button type="button" class="home-quick-action today-challenge-next" aria-describedby="current-challenge"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 15-4l2 2m0-5v5h-5m6 6a9 9 0 0 1-15 4l-2-2m0 5v-5h5"/></svg>New challenge</button>
+            <button type="button" class="home-quick-action" data-open-panel="panel-challenge-scenarios">Open in Challenge Scenarios<svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+          </div>
+        </article>
 
-        <div class="applied-home-grid">
-          <article class="applied-mini-card applied-overview-card">
-            <h3>What this page offers</h3>
-            <ul class="applied-intro-list">
-              <li>Nine topic-based AI Practice Assistants mapped to applied-exam content.</li>
-              <li>Curated challenge scenarios for realistic oral practice.</li>
-              <li>A build-a-station prompt tool for tailored mock oral prep.</li>
-              <li>Concise review tabs on what the RC exam tests and prep for exam day.</li>
-              <li>Suggestions for hot topics and a final-month study planner.</li>
-            </ul>
-          </article>
-          <article class="applied-mini-card applied-howto-card">
-            <h3>How to use the hub</h3>
-            <ul class="applied-intro-list">
-              <li>Pick one section button above to focus on one practice mode at a time.</li>
-              <li>Run short, repeated stations and prioritize structure, judgment, and safety.</li>
-              <li>Debrief immediately: what mattered most, what recommendation was safest, and what to improve next.</li>
-            </ul>
-            <p class="applied-motivating-line">
-              You do not need to predict the exact station to do well. Residents improve by repeatedly giving clear, safe, decision-focused
-              public health answers across diverse realistic scenarios.
-            </p>
-          </article>
-          <article class="applied-mini-card applied-resource-card" aria-label="Official Royal College resources">
-            <h3>Official Royal College resources</h3>
-            <div class="applied-resource-strip">
-              <a class="sample-exam-link" href="https://www.royalcollege.ca/en/eligibility-and-exams/exam-formats/public-health-and-preventive-medicine-exam-format.html" target="_blank" rel="noopener noreferrer">Exam format</a>
-              <a class="sample-exam-link" href="https://www.royalcollege.ca/content/dam/documents/ibd/public-health-and-preventive-medicine/2025-phpm-sample-applied-exam-e.pdf" target="_blank" rel="noopener noreferrer">Sample applied exam</a>
-              <a class="sample-exam-link" href="https://www.royalcollege.ca/content/dam/documents/ibd/public-health-and-preventive-medicine/public-health-preventive-medicine-otr-e.pdf" target="_blank" rel="noopener noreferrer">2014 objectives of training</a>
-              <a class="sample-exam-link" href="https://www.royalcollege.ca/content/dam/documents/ibd/public-health-and-preventive-medicine/phpm-competencies-e.pdf" target="_blank" rel="noopener noreferrer">2025 objectives of training</a>
-            </div>
-          </article>
-
-          <article class="applied-mini-card today-challenge-card" aria-labelledby="today-challenge-title" tabindex="0">
-            <div class="today-challenge-card-header">
-              <div>
-                <h3 id="today-challenge-title">Today's Challenge</h3>
-                <div class="today-challenge-body" aria-live="polite">
-                  <p class="today-challenge-name"></p>
-                  <p class="today-challenge-context"></p>
-                  <p class="today-challenge-prompt"></p>
-                </div>
-              </div>
-              <figure class="today-challenge-figure">
-                <img src="assets/applied/Challenge 2.png" alt="Challenge illustration for Today's Challenge" loading="lazy" />
-              </figure>
-            </div>
-            <div class="feature-card-actions">
-              <button type="button" class="home-quick-action today-challenge-next">New challenge</button>
-              <button type="button" class="home-quick-action" data-open-panel="panel-challenge-scenarios">Open in Challenge Scenarios</button>
-            </div>
-          </article>
-
-          <article class="applied-mini-card framework-day-card" aria-labelledby="framework-day-title" tabindex="0">
-            <h3 id="framework-day-title">Framework of the Day</h3>
-            <p class="framework-day-name" id="framework-day-name"></p>
-            <div class="framework-day-content" id="framework-day-content" aria-live="polite"></div>
-            <button type="button" class="home-quick-action framework-day-next" id="framework-day-next">Next framework</button>
-          </article>
-        </div>
+        <article class="applied-mini-card framework-day-card" aria-labelledby="framework-day-title">
+          <h2 id="framework-day-title"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>Framework of the Day</h2>
+          <h3 class="framework-day-name" id="framework-day-name"></h3>
+          <div class="framework-day-content" id="framework-day-content" aria-live="polite"></div>
+          <div class="feature-card-actions">
+            <button type="button" class="home-quick-action framework-day-next" id="framework-day-next"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 15-4l2 2m0-5v5h-5m6 6a9 9 0 0 1-15 4l-2-2m0 5v-5h5"/></svg>Next framework</button>
+          </div>
+        </article>
+        <article class="applied-mini-card applied-resource-card" aria-label="Official Royal College resources">
+          <h2><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M12 6Q9 3 2 4v15q7-1 10 2 3-3 10-2V4q-7-1-10 2v15"/></svg>Official Royal College resources</h2>
+          <div class="applied-resource-strip">
+            <a class="sample-exam-link" href="https://www.royalcollege.ca/en/eligibility-and-exams/exam-formats/public-health-and-preventive-medicine-exam-format.html" target="_blank" rel="noopener noreferrer">Exam format</a>
+            <a class="sample-exam-link" href="https://www.royalcollege.ca/content/dam/documents/ibd/public-health-and-preventive-medicine/2025-phpm-sample-applied-exam-e.pdf" target="_blank" rel="noopener noreferrer">Sample applied exam</a>
+            <a class="sample-exam-link" href="https://www.royalcollege.ca/content/dam/documents/ibd/public-health-and-preventive-medicine/public-health-preventive-medicine-otr-e.pdf" target="_blank" rel="noopener noreferrer">2014 objectives of training</a>
+            <a class="sample-exam-link" href="https://www.royalcollege.ca/content/dam/documents/ibd/public-health-and-preventive-medicine/phpm-competencies-e.pdf" target="_blank" rel="noopener noreferrer">2025 objectives of training</a>
+          </div>
+        </article>
       </section>
 
       <div class="applied-home-controls" data-home-controls hidden>
@@ -518,8 +511,26 @@
         <div id="study-planner-content" aria-live="polite"></div>
       </section>
     </main>
+    <dialog class="practice-guide" id="practice-guide" aria-labelledby="guide-title">
+      <form method="dialog">
+        <h2 id="guide-title">How to use the Applied Exam Hub</h2>
+        <button aria-label="Close guide"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      </form>
+      <div class="guide-copy">
+        <h3>Choose a practice mode</h3>
+        <ul>
+          <li><strong>Start Practising</strong> connects you with nine topic-based AI Practice Assistants.</li>
+          <li><strong>Challenge Scenarios</strong> offers mock oral cases. <strong>Build a Station</strong> lets you tailor a case to your needs.</li>
+          <li><strong>Past Resident Advice</strong> covers what the exam tests and how to prepare for exam day.</li>
+          <li>Use <strong>Hot Topics</strong> for recent examples and <strong>Study Planner</strong> to organize your final month.</li>
+        </ul>
+        <h3>Practise and debrief</h3>
+        <p>Run short, repeated stations. Aim for clear reasoning and safe recommendations. Debrief immediately with your practice partner. What mattered most? Which recommendation was safest? What would you improve next time?</p>
+        <p>You do not need to predict the exact station to do well. Practise giving clear, safe recommendations across a range of public health scenarios.</p>
+      </div>
+    </dialog>
 
     <script src="phpm-topics.js"></script>
-    <script src="applied-exam.js"></script>
+    <script src="applied-exam.js?v=5"></script>
   </body>
 </html>

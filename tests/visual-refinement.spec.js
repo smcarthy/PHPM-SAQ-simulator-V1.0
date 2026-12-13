@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 
 // Guard the release's visible workflows, containment and unchanged prompt copying.
 for (const width of [1366, 768, 390, 320]) {
-  test(`V4 presentation and controls at ${width}px`, async ({ page, context }, testInfo) => {
+  test(`V5 presentation and controls at ${width}px`, async ({ page, context }, testInfo) => {
     await page.setViewportSize({ width, height: 900 });
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);
@@ -25,10 +25,17 @@ for (const width of [1366, 768, 390, 320]) {
       expect(start.y + start.height).toBeLessThan(900);
     }
     await capture('written');
-    await page.locator('#what-to-expect summary').focus();
-    await page.keyboard.press('Enter');
-    await expect(page.locator('#what-to-expect p').first()).toBeVisible();
-    await page.keyboard.press('Enter');
+    const checkGuide = async () => {
+      const help = page.locator('.practice-help');
+      await help.press('Enter');
+      await expect(page.getByRole('dialog')).toBeVisible();
+      await expect(page.locator('.guide-copy p').first()).toBeVisible();
+      await noOverflow();
+      await page.keyboard.press('Escape');
+      await expect(page.getByRole('dialog')).toBeHidden();
+      await expect(help).toBeFocused();
+    };
+    await checkGuide();
     await page.locator('#start-ahd').click();
     await expect(page.locator('#question-content input').first()).toBeVisible();
     await expect(page.locator('#landing')).toBeHidden();
@@ -40,6 +47,23 @@ for (const width of [1366, 768, 390, 320]) {
     await page.evaluate(() => document.fonts.ready);
     await noOverflow();
     await capture('applied-home');
+    await checkGuide();
+    const challenge = page.locator('.today-challenge-card');
+    const names = new Set();
+    for (let i = 0; i < 6; i++) {
+      names.add(await challenge.locator('h3').textContent());
+      const picture = await challenge.locator('img').boundingBox();
+      const controls = await challenge.locator('.feature-card-actions').boundingBox();
+      expect(picture.y + picture.height + 10).toBeLessThanOrEqual(controls.y);
+      await expect(challenge.getByRole('button')).toHaveCount(2);
+      await challenge.getByRole('button', { name: 'New challenge', exact: true }).click();
+    }
+    expect(names.size).toBe(6);
+    await challenge.getByRole('button', { name: 'Open in Challenge Scenarios' }).click();
+    await expect(page.locator('#panel-challenge-scenarios')).toBeVisible();
+    await expect(page.locator('.applied-banner')).toBeHidden();
+    await page.locator('[data-open-home]').click();
+    await expect(page.locator('.applied-banner')).toBeVisible();
     await page.locator('#tab-start-practising').click();
     await expect(page.locator('.gpt-launcher-item')).toHaveCount(9);
     await noOverflow();
