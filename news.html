@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Canadian Public Health News | PHPM Exam Hub</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="news.css?v=5" />
+    <link rel="stylesheet" href="news.css?v=6" />
     <link rel="stylesheet" href="banner-motion.css?v=5" />
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
-    <script src="news.js" defer></script>
+    <script src="phpm-topics.js?v=5" defer></script>
+    <script src="news-editions.js?v=6" defer></script>
+    <script src="news.js?v=6" defer></script>
     <script src="banner-motion.js?v=5" defer></script>
   </head>
   <body>
@@ -38,60 +40,78 @@
             News &amp; hot topics
           </p>
           <h1 id="headline">What’s new in<br /> Canadian public health?</h1>
-          <p class="intro">Track the latest guidance, policy changes and population health research from Canadian public health organizations.</p>
-          <p id="freshness" role="status" hidden></p>
+          <p class="intro">Start your week with up to seven public health updates selected for PHPM residents.</p>
+          <button id="help" hidden type="button" aria-haspopup="dialog" aria-controls="guide">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg>
+            Getting the most out of Public Health News
+          </button>
         </div>
         <button class="banner-toggle" type="button" aria-label="Pause banner animation" hidden></button>
       </section>
-
-      <section class="wrap feed" id="updates" aria-labelledby="heading" tabindex="-1">
+      <section id="updates" class="wrap feed" aria-label="Browse the news" tabindex="-1">
         <p id="source-warning" hidden></p>
         <form role="search" id="filters" hidden>
-          <label class="search">
-            <svg aria-hidden="true"><use href="assets/news/icons.svg#search"/></svg>
-            <input type="search" placeholder="Search updates…" aria-label="Search updates" id="query" />
-          </label>
-          <label>
-            <svg aria-hidden="true"><use href="assets/news/icons.svg#layers"/></svg>
-            <select id="category" aria-label="Category"><option value="">All categories</option></select>
-          </label>
-          <label>
-            <svg aria-hidden="true"><use href="assets/news/icons.svg#building"/></svg>
-            <select id="source" aria-label="Source"><option value="">All sources</option></select>
-          </label>
-          <label>
-            <svg aria-hidden="true"><use href="assets/news/icons.svg#calendar"/></svg>
-            <select id="period" aria-label="Date range">
-              <option value="">All dates</option>
-              <option value="7">Last 7 days</option>
-              <option value="30">Last 30 days</option>
-              <option value="90">Last 90 days</option>
-            </select>
-          </label>
+          <div class="toolbar">
+            <div class="modes" role="group" aria-label="Pick a collection">
+              <button type="button" id="weekly" aria-pressed="true">Monday Morning Briefing</button>
+              <button type="button" id="recent" aria-pressed="false">Latest updates <span id="count"></span></button>
+            </div>
+            <div class="search-tools">
+              <label class="search">
+                <svg aria-hidden="true"><use href="assets/news/icons.svg#search"/></svg>
+                <input type="search" id="query" placeholder="Search all updates…" aria-label="Search all updates" />
+              </label>
+              <button type="button" id="refine" aria-expanded="false" aria-controls="options">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h8m4 0h6M3 18h3m4 0h11"/><circle cx="13" cy="6" r="2"/><circle cx="8" cy="18" r="2"/></svg>
+                Filters
+              </button>
+            </div>
+          </div>
+          <div id="options" hidden>
+            <label>
+              <svg aria-hidden="true"><use href="assets/news/icons.svg#layers"/></svg>
+              <select id="category" aria-label="Category"><option value="">All categories</option></select>
+            </label>
+            <label>
+              <svg aria-hidden="true"><use href="assets/news/icons.svg#building"/></svg>
+              <select id="source" aria-label="Source"><option value="">All sources</option></select>
+            </label>
+            <label>
+              <svg aria-hidden="true"><use href="assets/news/icons.svg#calendar"/></svg>
+              <select id="period" aria-label="Date range">
+                <option value="">All dates</option>
+                <option value="7">Last 7 days</option>
+                <option value="14">Last 14 days</option>
+                <option value="30">Last 30 days</option>
+                <option value="90">Last 90 days</option>
+              </select>
+            </label>
+            <div class="views" role="group" aria-label="Display updates">
+              <button type="button" aria-label="Grid view" title="Grid view" aria-pressed="false">
+                <svg aria-hidden="true"><use href="assets/news/icons.svg#grid"/></svg>
+              </button>
+              <button type="button" aria-label="List view" title="List view" aria-pressed="true">
+                <svg aria-hidden="true"><use href="assets/news/icons.svg#list"/></svg>
+              </button>
+            </div>
+          </div>
         </form>
         <div class="heading">
-          <h2 id="heading">Latest updates</h2>
-          <span id="count" role="status"></span>
+          <h2 id="heading" aria-live="polite">Monday Morning Briefing</h2>
           <button type="button" id="reset" hidden>Clear filters</button>
-          <div class="views" role="group" aria-label="Display updates" hidden>
-            <button type="button" aria-label="Grid view" title="Grid view" aria-pressed="true">
-              <svg aria-hidden="true"><use href="assets/news/icons.svg#grid"/></svg>
-            </button>
-            <button type="button" aria-label="List view" title="List view" aria-pressed="false">
-              <svg aria-hidden="true"><use href="assets/news/icons.svg#list"/></svg>
-            </button>
-          </div>
+          <p id="freshness" role="status" hidden></p>
         </div>
         <noscript>Enable JavaScript to view updates, or visit the official sources below.</noscript>
         <div id="notice" role="status"></div>
         <button type="button" class="action" id="retry" hidden>Try again</button>
-        <div id="cards"></div>
+        <div id="cards" class="list"></div>
         <button type="button" class="action" id="more" hidden>Show more updates</button>
+        <button type="button" class="action" id="archive" hidden>Browse all updates</button>
       </section>
     </main>
     <footer class="wrap">
       <h2>About these updates</h2>
-      <p>Titles and excerpts come from the original publishers. Dates reflect publication or revision by the source. Categories are assigned by keyword and publisher. Open the original document for full context and current guidance.</p>
+      <p>Publication dates and updates come from the original sources. The PHPM Exam Hub uses AI to select weekly readings and draft summaries and practice questions. Check the original publication for context and current guidance.</p>
       <ul>
         <li><a href="https://www.canada.ca/en/public-health.html">Public Health Agency of Canada</a></li>
         <li><a href="https://www.canada.ca/en/health-canada.html">Health Canada</a></li>
@@ -99,20 +119,44 @@
       </ul>
       <p>PHPM Exam Hub is an independent study resource. It has no affiliation with or endorsement from the Royal College or any university PHPM program.</p>
     </footer>
+    <dialog id="guide" aria-labelledby="guide-heading">
+      <div class="dialog-top">
+        <h2 id="guide-heading">Getting the most out of Public Health News</h2>
+        <form method="dialog"><button type="submit" aria-label="Close guide" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></form>
+      </div>
+      <div class="guide-text">
+        <h3>Monday Morning Briefing</h3>
+        <p>Every <strong>Monday at 9 a.m. Eastern</strong>, look for up to seven picks from the previous Monday through Sunday. Start with one that relates to your current rotation.</p>
+        <h3>How we choose the readings</h3>
+        <p>Each week, AI reviews original publications for findings that could change public health practice in Canada. It looks for new guidelines, policy changes, emerging threats and evidence from surveillance or peer-reviewed research, including systematic reviews and meta-analyses.</p>
+        <p>Canadian sources come first. We include updates from WHO, the US CDC, the US EPA and ECDC when they have significant implications for Canada.</p>
+        <h3>Find more articles</h3>
+        <p><strong>Latest updates</strong> counts items in our collection published or updated in the last 14 days. Search the full collection, including older items, by keyword or organization. Select a title to read the original publication.</p>
+        <button id="example" type="button"><svg aria-hidden="true"><use href="assets/news/icons.svg#search"/></svg>Try searching for “oral health”</button>
+        <h3>Discuss with your study group</h3>
+        <p>Hover over a featured title or tap <strong>Discuss</strong> for a list-style SAQ and a mock oral stem based on that reading. Try answering before or after you read, then compare your reasoning with your group.</p>
+      </div>
+    </dialog>
     <template id="card">
       <article>
         <div class="meta">
           <span class="tag"><svg aria-hidden="true"><use/></svg><span></span></span>
           <span class="date"></span>
         </div>
-        <h3><a target="_blank" rel="noopener noreferrer"></a></h3>
+        <h3><a target="_blank" rel="noopener noreferrer"></a> <svg aria-hidden="true"><use href="assets/news/icons.svg#external"/></svg></h3>
         <p class="excerpt"></p>
-        <div class="byline">
-          <svg aria-hidden="true"><use href="assets/news/icons.svg#building"/></svg>
-          <div><strong></strong><span></span></div>
-          <svg class="external" aria-hidden="true"><use href="assets/news/icons.svg#external"/></svg>
-        </div>
       </article>
+    </template>
+    <template id="discussion">
+      <button type="button" class="talk" aria-expanded="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v13H10l-6 4zM8 9h8M8 12h5"/></svg>
+        Discuss with your study group
+      </button>
+      <div class="study" hidden>
+        <h4>Discuss with your study group</h4>
+        <h5>SAQ</h5><p class="saq"></p>
+        <h5>Mock oral</h5><p class="oral"></p>
+      </div>
     </template>
   </body>
 </html>

@@ -46,6 +46,7 @@ test('source dates, original links and combined filters', async ({ page }) => {
   await expect(first).toContainText('Published Dec 11, 2026');
   await expect(first.locator('a')).toHaveAttribute('href', sample.items[1].url);
   await expect(page.locator('article').nth(1)).toContainText('Updated Dec 4, 2026');
+  await page.locator('#refine').click();
   await page.getByLabel('Date range').selectOption('7');
   await expect(page.locator('article')).toHaveCount(1);
   await page.getByLabel('Source', { exact: true }).selectOption('phac');
@@ -121,9 +122,17 @@ test('keyboard navigation, layout toggle and pagination preserve focus', async (
   await expect(page.locator('.skip')).toBeFocused();
   await page.keyboard.press('Enter');
   await page.keyboard.press('Tab');
+  await expect(page.locator('#recent')).toBeFocused();
+  await page.keyboard.press('Tab');
   await expect(page.getByRole('searchbox')).toBeFocused();
   await expect(page.getByRole('searchbox')).toHaveCSS('outline-style', 'solid');
-  for (let n = 0; n < 5; n++) await page.keyboard.press('Tab');
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#options')).toBeVisible();
+  for (let n = 0; n < 4; n++) await page.keyboard.press('Tab');
+  await page.keyboard.press('Enter');
+  await expect(page.getByLabel('Grid view')).toHaveAttribute('aria-pressed', 'true');
+  await page.keyboard.press('Tab');
   await page.keyboard.press('Enter');
   await expect(page.getByLabel('List view')).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#cards')).toHaveClass('list');
@@ -140,6 +149,7 @@ test('desktop and mobile layouts contain long titles, excerpts and filters', asy
     ...sample.items, { ...sample.items[0], url: sample.items[0].url + 'x', title: 'x'.repeat(230), excerpt: 'y'.repeat(290) }
   ] });
   await expect(page.locator('article')).toHaveCount(4);
+  await page.locator('#refine').click();
   for (const width of [1366, 1024, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 900 });
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
