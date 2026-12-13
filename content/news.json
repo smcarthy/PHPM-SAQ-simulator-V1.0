@@ -14,6 +14,50 @@
       "lastSuccess": "2026-12-12T18:16:26Z"
     }
   },
+  "briefings": [
+    {
+      "date": "2026-12-07",
+      "picks": [
+        {
+          "source": "phac",
+          "title": "Improving access to treatments for drug-resistant infections in Canada",
+          "url": "https://www.canada.ca/en/public-health/news/2026/12/improving-access-to-treatments-for-drug-resistant-infections-in-canada.html",
+          "updated": "2026-12-04",
+          "category": "Policy & programs",
+          "subject": "communicable",
+          "type": "News release",
+          "summary": "Canada’s three-year Antimicrobial Innovation Pilot will test incentives to bring up to two priority antimicrobial drugs to Canadian hospitals.",
+          "saq": "List THREE goals of the Antimicrobial Innovation Pilot described in the PHAC announcement.",
+          "oral": "You advise a provincial health ministry. How would you assess whether the pilot improves hospital access to priority drugs while supporting appropriate antimicrobial use?"
+        },
+        {
+          "source": "statcan",
+          "title": "Oral health in Canada: Latest findings indicate ongoing challenges for lower-income households and those without private dental insurance, 2022 to 2024",
+          "url": "https://www.statcan.gc.ca/daily-quotidien/261202/dq261202a-eng.htm",
+          "updated": "2026-12-02",
+          "category": "Surveillance",
+          "subject": "health-promotion",
+          "type": "Research",
+          "summary": "The Canadian Health Measures Survey found differences in dental coverage, access to care and tooth decay by household income.",
+          "saq": "List FOUR indicators of oral health or access to dental care that differed between the lowest and highest income quartiles. State the direction of each difference.",
+          "oral": "Your board of health is considering a school dental program. The survey found dental caries in 72% of children aged 6 to 11 in the lowest income quartile and 43% in the highest. How would you assess local need and evaluate whether the program narrows that gap?"
+        },
+        {
+          "source": "statcan",
+          "title": "Canadian Health Survey on Children and Youth, 2025",
+          "url": "https://www.statcan.gc.ca/daily-quotidien/261201/dq261201a-eng.htm",
+          "updated": "2026-12-01",
+          "category": "Surveillance",
+          "subject": "maternal",
+          "type": "Surveillance",
+          "summary": "New estimates for children and youth aged 1 to 17 cover mental health, access to primary care and other health needs.",
+          "saq": "List FOUR health topics measured in the 2025 Canadian Health Survey on Children and Youth.",
+          "oral": "A school board wants to apply the survey estimates to all local children. How would you explain who the estimates represent and identify whose experiences might be missing?"
+        }
+      ],
+      "related": []
+    }
+  ],
   "items": [
     {
       "id": "88c45e6847c1abc86fc1",

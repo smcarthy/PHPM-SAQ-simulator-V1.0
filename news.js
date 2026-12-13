@@ -7,23 +7,15 @@ const cards = byId('cards');
 const more = byId('more');
 const DAY = 86400000;
 const PAGE_SIZE = 9;
-const sources = {
-  phac: ['Public Health Agency of Canada', /^https:\/\/www\.canada\.ca\/en\/public-health\/news\//],
-  hc: ['Health Canada', /^https:\/\/www\.canada\.ca\/en\/health-canada\/news\//],
-  statcan: ['Statistics Canada', /^https:\/\/www(?:150)?\.statcan\.gc\.ca\/(?:n1\/)?daily-quotidien\//]
-};
-const icons = {
-  'Surveillance': 'chart', 'Emerging issues': 'alert', 'Guidance': 'book',
-  'Reports': 'file', 'Policy & programs': 'building', 'Announcements': 'megaphone'
-};
+const { sources, icons, validItem, validIssue, dateOnly, shift, calendar } = NewsEditions;
 let items = [];
+let weekly = [];
+let recent = [];
 let matches = [];
-
-function dateOnly(value) {
-  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return '';
-  const date = new Date(value);
-  return Number.isFinite(date.getTime()) && date.toISOString().startsWith(value) ? value : '';
-}
+let mode = 'weekly';
+let edition = '';
+let clock;
+let snapshot;
 
 function formatDate(value, time = false) {
   return new Date(value).toLocaleDateString('en-CA', {
@@ -35,11 +27,7 @@ function formatDate(value, time = false) {
 function cleanRecords(records) {
   const valid = [];
   for (const item of records) {
-    if (!item || typeof item.title !== 'string' || !item.title.trim() ||
-        typeof item.source !== 'string' || !Object.hasOwn(sources, item.source) ||
-        typeof item.url !== 'string' || !sources[item.source][1].test(item.url) ||
-        typeof item.category !== 'string' || !Object.hasOwn(icons, item.category)) continue;
-
+    if (!validItem(item)) continue;
     const published = dateOnly(item.published);
     const updated = dateOnly(item.updated);
     const date = updated || published;
@@ -72,13 +60,18 @@ function describeRefresh(data) {
   const age = Date.now() - Date.parse(timestamp);
   const known = typeof timestamp === 'string' && dateOnly(timestamp.slice(0, 10)) &&
     Number.isFinite(age) && age >= 0;
-  const stale = known && age >= 2 * DAY;
+  const stale = edition ? edition < clock.monday : known && age >= 2 * DAY;
   status.hidden = !known && !data.items.length;
   status.classList.toggle('caution', !known || stale || unavailable.length > 0);
   status.textContent = known
     ? (stale ? 'Refresh overdue' : unavailable.length ? 'Saved feed' : 'Up to date') +
       '  ·  Last refreshed ' + formatDate(timestamp, true)
     : 'Last refresh unknown';
+  if (edition) {
+    status.classList.toggle('caution', stale || unavailable.length > 0);
+    status.textContent = stale ? 'Latest briefing available · ' + formatDate(edition) :
+      'Mondays at 9 a.m. Eastern';
+  }
   warning.hidden = !unavailable.length;
   if (unavailable.length) {
     warning.textContent = unavailable.map(id => {
@@ -90,38 +83,97 @@ function describeRefresh(data) {
   }
 }
 
+let dismissDiscussion;
+function addDiscussion(card, item) {
+  card.append(byId('discussion').content.cloneNode(true));
+  const button = card.querySelector('.talk');
+  const panel = card.querySelector('.study');
+  const link = card.querySelector('a');
+  panel.id = 'discussion-' + cards.childElementCount;
+  button.setAttribute('aria-controls', panel.id);
+  panel.querySelector('.saq').textContent = item.saq;
+  panel.querySelector('.oral').textContent = item.oral;
+
+  let pinned = false;
+  function close() {
+    pinned = false;
+    panel.hidden = true;
+    button.setAttribute('aria-expanded', 'false');
+    if (dismissDiscussion === close) dismissDiscussion = null;
+  }
+  function show() {
+    if (dismissDiscussion !== close) dismissDiscussion?.();
+    dismissDiscussion = close;
+    panel.hidden = false;
+    button.setAttribute('aria-expanded', 'true');
+    const rect = card.getBoundingClientRect();
+    panel.classList.toggle('above', rect.bottom + panel.offsetHeight > innerHeight && rect.top > panel.offsetHeight);
+  }
+
+  link.addEventListener('pointerenter', event => {
+    if (event.pointerType === 'mouse') show();
+  });
+  link.addEventListener('focus', () => {
+    if (link.matches(':focus-visible')) show();
+  });
+  button.addEventListener('click', () => {
+    if (pinned) return close();
+    pinned = true;
+    show();
+  });
+  card.addEventListener('pointerleave', () => {
+    if (!pinned && !link.matches(':focus-visible')) close();
+  });
+  card.addEventListener('focusout', event => {
+    if (!card.contains(event.relatedTarget)) close();
+  });
+}
+
 function makeCard(item) {
   const card = byId('card').content.firstElementChild.cloneNode(true);
-  const icon = icons[item.category];
   const tag = card.querySelector('.tag');
-  tag.classList.add(icon);
-  tag.querySelector('use').setAttribute('href', 'assets/news/icons.svg#' + icon);
-  tag.querySelector('span').textContent = item.category;
+  if (item.featured) {
+    const topic = TOPIC_META[item.subject];
+    const icon = document.createElement('img');
+    icon.src = 'assets/reading/' + topic.id + '.webp';
+    icon.alt = '';
+    tag.replaceChildren(icon, topic.label);
+    tag.classList.add('topic');
+    addDiscussion(card, item);
+  } else {
+    const icon = icons[item.category];
+    tag.classList.add(icon);
+    tag.querySelector('use').setAttribute('href', 'assets/news/icons.svg#' + icon);
+    tag.querySelector('span').textContent = item.category;
+  }
   const date = card.querySelector('.date');
+  date.append(item.organization + ' · ');
+  if (item.featured) date.append(item.type + ' · ');
   if (item.date) {
     const time = document.createElement('time');
     time.dateTime = item.date;
     time.textContent = formatDate(item.date);
     date.append(item.date === item.published ? 'Published ' : 'Updated ', time);
   } else {
-    date.textContent = 'Date unavailable';
+    date.append('Date unavailable');
   }
   const link = card.querySelector('a');
   link.textContent = item.title;
   link.href = item.url;
   link.setAttribute('aria-label', item.title + ' (opens in a new tab)');
-  card.querySelector('.excerpt').textContent = item.excerpt;
-  card.querySelector('strong').textContent = item.organization;
-  card.querySelector('.byline span').textContent = item.jurisdiction || 'Canada';
+  card.querySelector('.excerpt').textContent = item.featured ? item.summary : item.excerpt;
   return card;
 }
 
 function nextPage() {
   const start = cards.childElementCount;
-  const batch = matches.slice(start, start + PAGE_SIZE).map(makeCard);
-  cards.append(...batch);
+  for (const item of matches.slice(start, start + PAGE_SIZE)) cards.append(makeCard(item));
   more.hidden = cards.childElementCount === matches.length;
-  if (start) batch[0].querySelector('a').focus();
+  if (start) cards.children[start].querySelector('a').focus();
+}
+
+function within(days, item) {
+  return item.date >= shift(clock.today, 1 - days) && item.date <= clock.today;
 }
 
 function filterItems() {
@@ -129,50 +181,136 @@ function filterItems() {
   const category = byId('category').value;
   const source = byId('source').value;
   const days = Number(byId('period').value);
-  const cutoff = new Date(Date.now() - (days - 1) * DAY).toISOString().slice(0, 10);
-  matches = items.filter(item =>
-    (!category || item.category === category) && (!source || item.source === source) &&
-    (!days || item.date >= cutoff) &&
-    [item.title, item.excerpt, item.organization, item.category].join(' ').toLowerCase().includes(query)
-  );
-  byId('reset').hidden = !(query || category || source || days);
-  byId('count').textContent = matches.length;
-  byId('notice').textContent = matches.length ? '' : 'No updates match these filters. Try a different search or clear the filters.';
+  const searching = !!(query || category || source || days);
+  const active = searching ? 'search' : mode;
+
+  if (searching) {
+    matches = items.filter(item =>
+      (!category || item.category === category) && (!source || item.source === source) &&
+      (!days || within(days, item)) &&
+      [item.title, item.excerpt, item.organization, item.category, item.type, item.summary,
+        item.featured && TOPIC_META[item.subject].label].filter(Boolean).join(' ').toLowerCase().includes(query)
+    );
+  } else {
+    matches = active === 'weekly' ? weekly : active === 'recent' ? recent : items;
+  }
+
+  const n = matches.length;
+  const heading = byId('heading');
+  if (active === 'weekly') {
+    const label = new Date(edition).toLocaleDateString('en-CA', {
+      weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC'
+    });
+    heading.textContent = label + ' · ' + n + (n === 1 ? ' pick' : ' picks');
+  } else if (active === 'recent') {
+    heading.textContent = 'Last 14 days · ' + formatDate(shift(clock.today, -13)) + ' – ' + formatDate(clock.today);
+  } else {
+    heading.textContent = searching ? n + (n === 1 ? ' result' : ' results') + ' in the full collection' :
+      'All updates · ' + n;
+  }
+
+  for (const id of ['weekly', 'recent']) {
+    byId(id).setAttribute('aria-pressed', String(id === active));
+  }
+  byId('reset').hidden = !searching;
+  byId('archive').hidden = active === 'archive' || searching;
+  byId('notice').textContent = n ? '' : active === 'recent' ?
+    'No updates in the last 14 days. Search the full collection for earlier articles.' :
+    'No updates match these filters. Try a different search or clear the filters.';
+  dismissDiscussion?.();
   cards.replaceChildren();
   nextPage();
 }
 
+function populateFilter(id, options) {
+  const field = byId(id);
+  const previous = field.value;
+  field.length = 1;
+  for (const [value, label] of options) field.add(new Option(label, value));
+  if (options.some(([value]) => value === previous)) field.value = previous;
+}
+
+function prepare(data, now) {
+  const editions = (Array.isArray(data.briefings) ? data.briefings : [])
+    .filter(issue => validIssue(issue, TOPIC_META) && issue.date <= now.monday)
+    .sort((a, b) => b.date.localeCompare(a.date));
+
+  // Keep past questions with the exact source version they were written for.
+  const picks = issue => issue.picks.map(item => ({ ...item, featured: true }));
+  const features = editions.flatMap(picks);
+  const other = [...editions.flatMap(issue => issue.related), ...data.items];
+  const collection = cleanRecords([...features, ...other.map(item => ({ ...item, featured: false }))]);
+  if (!collection.length) return false;
+
+  clock = now;
+  items = collection;
+  edition = editions[0]?.date || '';
+  weekly = edition ? cleanRecords(picks(editions[0])) : [];
+  if (!edition && mode === 'weekly') mode = 'archive';
+  recent = items.filter(item => within(14, item));
+  byId('count').textContent = recent.length;
+  byId('recent').setAttribute('aria-label', 'Latest updates, ' + recent.length + ' in the last 14 days');
+  byId('weekly').hidden = !edition;
+  byId('archive').textContent = 'Browse all ' + items.length + ' updates';
+  byId('query').placeholder = 'Search all ' + items.length + ' updates…';
+  populateFilter('category', [...new Set(items.map(item => item.category))].sort().map(c => [c, c]));
+  populateFilter('source', Object.keys(sources).filter(id => items.some(i => i.source === id))
+    .map(id => [id, sources[id][0]]));
+  describeRefresh(data);
+  filters.hidden = false;
+  filterItems();
+  return true;
+}
+
 async function loadNews() {
   const notice = byId('notice');
-  byId('retry').hidden = true;
   notice.textContent = 'Loading updates…';
+  byId('retry').hidden = true;
   try {
     const response = await fetch('content/news.json', { cache: 'no-cache', signal: AbortSignal.timeout?.(12000) });
     if (!response.ok) throw new Error('Feed unavailable');
     const feed = await response.json();
     if (!Array.isArray(feed?.items)) throw new Error('Invalid snapshot');
-    items = cleanRecords(feed.items);
-    describeRefresh(feed);
+    if (prepare(feed, calendar())) {
+      snapshot = feed;
+      return;
+    }
+    notice.textContent = 'No updates are available yet. Check back later or visit the official sources below.';
   } catch {
     notice.textContent = 'Updates could not be loaded. Try again or visit the official sources below.';
-    byId('retry').hidden = false;
-    return;
   }
-  if (!items.length) {
-    notice.textContent = 'No updates are available yet. Check back later or visit the official sources below.';
-    byId('retry').hidden = false;
-    return;
+  byId('retry').hidden = false;
+}
+
+// An open tab can cross midnight or the Monday release even while suspended.
+async function checkCalendar() {
+  if (!snapshot || document.hidden) return;
+  const now = calendar();
+  if (now.monday !== clock.monday) {
+    prepare(snapshot, now);
+    if (edition !== now.monday) await loadNews();
+  } else if (now.today !== clock.today) {
+    prepare(snapshot, now);
   }
-  for (const category of [...new Set(items.map(i => i.category))].sort()) {
-    byId('category').add(new Option(category, category));
-  }
-  for (const id of Object.keys(sources)) {
-    if (items.some(i => i.source === id)) byId('source').add(new Option(sources[id][0], id));
-  }
-  filters.hidden = views.hidden = false;
+}
+
+function choose(collection) {
+  mode = collection;
+  filters.reset();
   filterItems();
 }
 
+for (const id of ['weekly', 'recent', 'archive']) {
+  byId(id).addEventListener('click', () => {
+    choose(id);
+    if (id === 'archive') byId('query').focus();
+  });
+}
+byId('refine').addEventListener('click', () => {
+  const options = byId('options');
+  options.hidden = !options.hidden;
+  byId('refine').setAttribute('aria-expanded', String(!options.hidden));
+});
 filters.addEventListener('submit', event => event.preventDefault());
 filters.addEventListener('input', filterItems);
 byId('reset').addEventListener('click', () => {
@@ -186,6 +324,40 @@ views.addEventListener('click', event => {
   for (const button of views.children) button.setAttribute('aria-pressed', button === selected);
   cards.classList.toggle('list', selected === views.lastElementChild);
 });
+
+const guide = byId('guide');
+function openGuide() {
+  guide.showModal();
+  guide.scrollTop = 0;
+}
+byId('help').hidden = false;
+byId('help').addEventListener('click', openGuide);
+guide.addEventListener('close', () => {
+  if (location.hash === '#guide') history.replaceState(null, '', location.pathname + location.search);
+});
+byId('example').addEventListener('click', () => {
+  guide.close();
+  filters.reset();
+  byId('query').value = 'oral health';
+  if (snapshot) {
+    filterItems();
+    byId('query').focus();
+    byId('updates').scrollIntoView({ block: 'start' });
+  }
+});
+if (location.hash === '#guide') {
+  byId('help').focus({ preventScroll: true });
+  openGuide();
+}
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') dismissDiscussion?.();
+});
 byId('retry').addEventListener('click', loadNews);
 more.addEventListener('click', nextPage);
+document.addEventListener('visibilitychange', checkCalendar);
+// Align the first check with the next minute, including at 09:00:00.
+setTimeout(() => {
+  checkCalendar();
+  setInterval(checkCalendar, 60000);
+}, 60000 - Date.now() % 60000);
 loadNews();
