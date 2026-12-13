@@ -813,16 +813,16 @@
     });
   }
 
-  function animateSwap(container, renderContent) {
-    if (!(container instanceof HTMLElement)) {
-      renderContent();
-      return;
-    }
-
-    container.classList.remove('panel-slide-in');
-    void container.offsetWidth;
-    renderContent();
-    container.classList.add('panel-slide-in');
+  // Render synchronously, then animate only the new content. Repeated clicks
+  // restart the effect immediately without queuing cases or moving the buttons.
+  function animateAdvance(card) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    card.classList.remove('advancing');
+    void card.offsetWidth;
+    card.classList.add('advancing');
+    card.onanimationend = event => {
+      if (event.target === card) card.classList.remove('advancing');
+    };
   }
 
   function renderTodayChallenge() {
@@ -845,18 +845,16 @@
     function draw() {
       const challenge = TODAY_CHALLENGES[index % TODAY_CHALLENGES.length];
       const launcher = launchersById[challenge.recommendedGptId] || launchersById['gpt-all'];
-      animateSwap(cardNode.querySelector('.today-challenge-body'), () => {
-        if (challengeNameNode) {
-          challengeNameNode.textContent = challenge.title;
-        }
-        if (challengeContextNode) {
-          challengeContextNode.textContent = challenge.context;
-        }
-        if (challengePromptNode) {
-          challengePromptNode.textContent = getScenarioPromptPreview(challenge);
-        }
-        cardNode.dataset.challengeTarget = launcher ? launcher.id : 'gpt-all';
-      });
+      if (challengeNameNode) {
+        challengeNameNode.textContent = challenge.title;
+      }
+      if (challengeContextNode) {
+        challengeContextNode.textContent = challenge.context;
+      }
+      if (challengePromptNode) {
+        challengePromptNode.textContent = getScenarioPromptPreview(challenge);
+      }
+      cardNode.dataset.challengeTarget = launcher ? launcher.id : 'gpt-all';
     }
 
     draw();
@@ -867,6 +865,7 @@
         index = (index + 1) % TODAY_CHALLENGES.length;
         window.localStorage.setItem('appliedTodayChallengeIndex', String(index));
         draw();
+        animateAdvance(cardNode);
       });
     }
 
@@ -897,18 +896,13 @@
 
     function draw() {
       const framework = FRAMEWORKS_OF_THE_DAY[index % FRAMEWORKS_OF_THE_DAY.length];
-      animateSwap(contentNode, () => {
-        nameNode.textContent = framework.name;
-        contentNode.innerHTML = `
-          <p><strong>Meaning:</strong> ${escapeHtml(framework.meaning)}</p>
-          <p><strong>When to use:</strong> ${escapeHtml(framework.whenToUse)}</p>
-          <p><strong>Mock oral use:</strong> ${escapeHtml(framework.mockOralUse)}</p>
-          <p><strong>Avoid:</strong> ${escapeHtml(framework.commonMistake)}</p>
-        `;
-      });
-      if (cardNode instanceof HTMLElement) {
-        cardNode.classList.add('is-featured');
-      }
+      nameNode.textContent = framework.name;
+      contentNode.innerHTML = `
+        <p><strong>Meaning</strong> ${escapeHtml(framework.meaning)}</p>
+        <p><strong>When to use</strong> ${escapeHtml(framework.whenToUse)}</p>
+        <p><strong>Mock oral use</strong> ${escapeHtml(framework.mockOralUse)}</p>
+        <p><strong>Avoid</strong> ${escapeHtml(framework.commonMistake)}</p>
+      `;
     }
 
     draw();
@@ -922,6 +916,7 @@
       index = (index + 1) % FRAMEWORKS_OF_THE_DAY.length;
       window.localStorage.setItem('appliedFrameworkIndex', String(index));
       draw();
+      if (cardNode) animateAdvance(cardNode);
     }
 
     nextButton.addEventListener('click', (event) => {

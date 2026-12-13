@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>PHPM Applied Exam | Practice Hub</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="practice.css?v=1" />
+    <link rel="stylesheet" href="practice.css?v=2" />
     <link rel="stylesheet" href="banner-motion.css?v=5" />
     <script src="practice.js?v=1" defer></script>
     <script src="banner-motion.js?v=6" defer></script>
@@ -71,30 +71,6 @@
         </nav>
       </div>
       <section id="applied-home" class="applied-home-grid" aria-label="Daily practice and resources" data-home-panel>
-        <article class="applied-mini-card today-challenge-card" aria-labelledby="today-challenge-title">
-          <div class="challenge-intro">
-            <img src="assets/practice/challenge.webp" alt="" width="660" height="368" />
-            <h2 id="today-challenge-title"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><circle cx="11" cy="13" r="9"/><circle cx="11" cy="13" r="5"/><path d="m11 13 7-7m0 0V3l3-2v3h2l-2 2z"/></svg>Today’s Challenge</h2>
-            <div class="today-challenge-body" aria-live="polite">
-              <h3 id="current-challenge" class="today-challenge-name"></h3>
-              <p class="today-challenge-context"></p>
-              <p class="today-challenge-prompt"></p>
-            </div>
-          </div>
-          <div class="feature-card-actions">
-            <button type="button" class="home-quick-action today-challenge-next" aria-describedby="current-challenge"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 15-4l2 2m0-5v5h-5m6 6a9 9 0 0 1-15 4l-2-2m0 5v-5h5"/></svg>New challenge</button>
-            <button type="button" class="home-quick-action" data-open-panel="panel-challenge-scenarios">Open in Challenge Scenarios<svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
-          </div>
-        </article>
-
-        <article class="applied-mini-card framework-day-card" aria-labelledby="framework-day-title">
-          <h2 id="framework-day-title"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>Framework of the Day</h2>
-          <h3 class="framework-day-name" id="framework-day-name"></h3>
-          <div class="framework-day-content" id="framework-day-content" aria-live="polite"></div>
-          <div class="feature-card-actions">
-            <button type="button" class="home-quick-action framework-day-next" id="framework-day-next"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 15-4l2 2m0-5v5h-5m6 6a9 9 0 0 1-15 4l-2-2m0 5v-5h5"/></svg>Next framework</button>
-          </div>
-        </article>
         <article class="applied-mini-card applied-resource-card" aria-label="Official Royal College resources">
           <h2><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M12 6Q9 3 2 4v15q7-1 10 2 3-3 10-2V4q-7-1-10 2v15"/></svg>Official Royal College resources</h2>
           <div class="applied-resource-strip">
@@ -102,6 +78,35 @@
             <a class="sample-exam-link" href="https://www.royalcollege.ca/content/dam/documents/ibd/public-health-and-preventive-medicine/2025-phpm-sample-applied-exam-e.pdf" target="_blank" rel="noopener noreferrer">Sample applied exam</a>
             <a class="sample-exam-link" href="https://www.royalcollege.ca/content/dam/documents/ibd/public-health-and-preventive-medicine/public-health-preventive-medicine-otr-e.pdf" target="_blank" rel="noopener noreferrer">2014 objectives of training</a>
             <a class="sample-exam-link" href="https://www.royalcollege.ca/content/dam/documents/ibd/public-health-and-preventive-medicine/phpm-competencies-e.pdf" target="_blank" rel="noopener noreferrer">2025 objectives of training</a>
+          </div>
+        </article>
+
+        <article class="applied-mini-card today-challenge-card" aria-labelledby="today-challenge-title">
+          <div class="daily-heading">
+            <h2 id="today-challenge-title"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><circle cx="11" cy="13" r="9"/><circle cx="11" cy="13" r="5"/><path d="m11 13 7-7m0 0V3l3-2v3h2l-2 2z"/></svg>Today’s Challenge</h2>
+            <button type="button" class="home-quick-action today-challenge-next" aria-describedby="current-challenge"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 15-4l2 2m0-5v5h-5m6 6a9 9 0 0 1-15 4l-2-2m0 5v-5h5"/></svg>New challenge</button>
+          </div>
+          <div class="challenge-intro">
+            <div class="today-challenge-body" aria-live="polite" aria-atomic="true">
+              <h3 id="current-challenge" class="today-challenge-name"></h3>
+              <p class="today-challenge-context"></p>
+              <p class="today-challenge-prompt"></p>
+            </div>
+            <img src="assets/practice/challenge.webp" alt="" width="660" height="368" />
+          </div>
+          <div class="feature-card-actions">
+            <button type="button" class="home-quick-action" data-open-panel="panel-challenge-scenarios">Open in Challenge Scenarios<svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+          </div>
+        </article>
+
+        <article class="applied-mini-card framework-day-card" aria-labelledby="framework-day-title">
+          <div class="daily-heading">
+            <h2 id="framework-day-title"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>Framework of the Day</h2>
+            <button type="button" class="home-quick-action framework-day-next" id="framework-day-next"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 10a9 9 0 0 1 15-4l2 2m0-5v5h-5m6 6a9 9 0 0 1-15 4l-2-2m0 5v-5h5"/></svg>Next framework</button>
+          </div>
+          <div aria-live="polite" aria-atomic="true">
+            <h3 class="framework-day-name" id="framework-day-name"></h3>
+            <div class="framework-day-content" id="framework-day-content"></div>
           </div>
         </article>
       </section>
@@ -531,6 +536,6 @@
     </dialog>
 
     <script src="phpm-topics.js"></script>
-    <script src="applied-exam.js?v=5"></script>
+    <script src="applied-exam.js?v=6"></script>
   </body>
 </html>

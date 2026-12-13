@@ -152,7 +152,7 @@ html:has(.practice-guide[open]) { overflow: hidden; }
 .applied-subtab .icon-hot { background-position: 80%; }
 .applied-subtab .icon-planning { background-position: 100%; }
 #applied-home {
-  grid-template-columns: 1.1fr 1fr; grid-template-areas: 'challenge framework' 'resources resources';
+  grid-template-columns: minmax(0, 1fr); grid-template-areas: 'resources' 'challenge' 'framework';
   padding: 0 0 32px; gap: 20px;
 }
 #applied-home .applied-mini-card {
@@ -166,12 +166,6 @@ html:has(.practice-guide[open]) { overflow: hidden; }
 #applied-home .applied-resource-card { border-top: 1px solid var(--surface-border); background: white; }
 #applied-home h2 { font-size: 1.09rem; color: var(--accent); }
 #applied-home h2 .line-icon { width: 23px; height: 23px; }
-.challenge-intro { display: flow-root; }
-.challenge-intro img {
-  float: right; width: 36%; max-width: 194px; margin: 0 0 9px 22px; height: auto; display: block; border-radius: 10px;
-}
-@keyframes change-case { from { opacity: 0; } }
-.today-challenge-body.panel-slide-in { animation-name: change-case; }
 #applied-home h3 {
   color: var(--practice-ink); font-size: 1.28rem; line-height: 1.26; letter-spacing: -.025em;
   margin: 16px 0 9px; text-align: left;
@@ -180,7 +174,7 @@ html:has(.practice-guide[open]) { overflow: hidden; }
 #applied-home .today-challenge-context { color: #20445c; }
 #applied-home .framework-day-content strong { color: var(--accent); }
 .feature-card-actions {
-  padding-top: 14px; margin-top: auto; gap: 10px; justify-content: flex-start;
+  margin-top: 20px; gap: 10px; justify-content: flex-start;
 }
 #applied-home .home-quick-action {
   font-size: .875rem; padding: 10px 13px; gap: 7px; border-color: #b4c7d2; color: var(--accent);
@@ -191,6 +185,97 @@ html:has(.practice-guide[open]) { overflow: hidden; }
 #applied-home .home-quick-action[data-open-panel]:hover { background: #064c58; }
 #applied-home .applied-resource-strip { margin-top: 16px; justify-items: stretch; }
 #applied-home .sample-exam-link { border-color: #bad0d9; font-size: .9rem; padding-inline: 6px; }
+
+/* Keep the hover target under the pointer while the tab lifts. */
+.applied-page .applied-subtab {
+  --tool: #106596;
+  --tilt: -12deg;
+  position: relative;
+}
+#tab-challenge-scenarios { --tool: #ad520e; --tilt: 12deg; }
+#tab-builder { --tool: #117469; --tilt: 24deg; }
+#tab-exam-tests { --tool: #6b4d9c; }
+#tab-hot-topics { --tool: #c34329; --tilt: 10deg; }
+#tab-study-planner { --tool: #1e6680; }
+.applied-page .applied-subtabs .applied-subtab:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, var(--tool) 6%, white);
+  box-shadow: 0 7px 16px color-mix(in srgb, var(--tool) 15%, transparent);
+  color: var(--tool); border-color: var(--tool);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .applied-page .applied-subtabs .applied-subtab {
+    transition: transform .23s cubic-bezier(.2,.9,.32,1.45), box-shadow .2s, background-color .2s, border-color .2s;
+  }
+  .applied-subtab::after {
+    content: ""; position: absolute; bottom: 0; width: 56%; left: 22%; height: 3px;
+    background: var(--tool); border-radius: 3px 3px 0 0; transform: scaleX(0); transition: transform .25s ease;
+  }
+  .applied-page .applied-subtabs .applied-subtab:is(:hover, :focus-visible) { transform: translateY(-5px); }
+  .applied-subtab:hover::before { content: ""; position: absolute; inset: 0 0 -6px; }
+  .applied-subtab:is(:hover, :focus-visible)::after { transform: scaleX(1); }
+  .applied-subtab:is(:hover, :focus-visible) .applied-subtab-icon {
+    animation: tool-hop .52s cubic-bezier(.22,.61,.36,1) both;
+  }
+  .applied-page .applied-subtabs .applied-subtab:active { transform: translateY(0) scale(.97); }
+  @keyframes tool-hop {
+    30% { transform: translateY(-5px) rotate(var(--tilt)) scale(1.24); }
+    60% { transform: translateY(1px) rotate(calc(var(--tilt) * -.36)) scale(1.04); }
+    100% { transform: scale(1.12); }
+  }
+}
+
+/* The actions stay above the changing copy, in the same place for every case. */
+.daily-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.daily-heading button { flex-shrink: 0; }
+#applied-home .daily-heading button:is(:hover, :focus-visible) {
+  border-color: var(--accent); background: color-mix(in srgb, var(--accent) 9%, white);
+}
+.challenge-intro {
+  display: grid; grid-template-columns: minmax(0, 1fr) min(28%, 252px);
+  align-items: center; gap: 30px; margin-top: 20px;
+}
+.challenge-intro img { width: 100%; height: auto; display: block; border-radius: 12px; }
+#applied-home .today-challenge-name { margin-top: 0; }
+#applied-home .today-challenge-prompt { margin-bottom: 0; max-width: 84ch; }
+#applied-home .framework-day-content {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; margin-top: 18px;
+}
+#applied-home .framework-day-content p { border-left: 3px solid #d4c3e9; padding-left: 13px; margin: 0; }
+#applied-home .framework-day-content strong { display: block; margin-bottom: 2px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Short, single-pass animations. Only the copy and icons move. */
+  .advancing { animation: card-glow .63s ease-out; }
+  .advancing .daily-heading button svg { animation: refresh-turn .55s cubic-bezier(.19,.77,.32,1.14); }
+  .advancing h3, .advancing .today-challenge-body p { animation: deal-case .43s cubic-bezier(.19,.78,.34,1.14) both; }
+  .advancing .today-challenge-context { animation-delay: .055s; }
+  .advancing .today-challenge-prompt { animation-delay: .11s; }
+  .advancing .challenge-intro img { animation: photo-tilt .48s ease-out; }
+  .advancing .framework-day-content p { animation: raise-point .38s cubic-bezier(.2,.8,.3,1.15) both; }
+  .advancing .framework-day-content p:nth-child(2) { animation-delay: .055s; }
+  .advancing .framework-day-content p:nth-child(3) { animation-delay: .11s; }
+  .advancing .framework-day-content p:nth-child(4) { animation-delay: .165s; }
+  @keyframes card-glow {
+    25% { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 21%, transparent),
+                      0 8px 25px color-mix(in srgb, var(--accent) 14%, transparent); }
+  }
+  @keyframes refresh-turn {
+    0% { transform: rotate(-360deg) scale(.75); }
+    75% { transform: rotate(12deg) scale(1.18); }
+  }
+  @keyframes deal-case {
+    from { opacity: 0; transform: translateX(-18px) scale(.97); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes photo-tilt {
+    35% { transform: rotate(2deg) scale(1.035); }
+    72% { transform: rotate(-.6deg); }
+  }
+  @keyframes raise-point {
+    from { transform: translateY(14px); opacity: 0; }
+    to { transform: none; opacity: 1; }
+  }
+}
 
 @media (min-width: 1600px) {
   .desk-art { right: calc(50% - 800px); mask-image: linear-gradient(90deg, transparent, #0002 10%, black 23%, black 86%, transparent); }
@@ -214,7 +299,6 @@ html:has(.practice-guide[open]) { overflow: hidden; }
   .practice-intro { width: 46%; }
   .practice-banner h1 { font-size: 2.15rem; }
   .practice-banner .practice-help { margin-top: 6px; }
-  #applied-home { grid-template-columns: 1fr; grid-template-areas: 'challenge' 'framework' 'resources'; }
   .station-art { right: 0; width: 53%; }
   .desk-art { width: 58%; }
 }
@@ -246,10 +330,12 @@ html:has(.practice-guide[open]) { overflow: hidden; }
   #applied-home { gap: 14px; }
   #applied-home .feature-card-actions { flex-direction: column; align-items: stretch; }
   #applied-home h2 { font-size: 1rem; }
-  .challenge-intro img { margin: 0 0 0 10px; }
-  .today-challenge-body { clear: both; }
+  .challenge-intro { grid-template-columns: 1fr; gap: 15px; }
+  .challenge-intro img { width: min(100%, 300px); justify-self: center; }
+  #applied-home .framework-day-content { grid-template-columns: 1fr; }
+  #applied-home .daily-heading button { width: auto; }
   #applied-home .home-quick-action { font-size: .86rem; }
 }
-@media (prefers-reduced-motion: reduce) {
-  #applied-home .panel-slide-in { animation: none; }
+@media (max-width: 460px) {
+  .daily-heading { flex-wrap: wrap; }
 }
