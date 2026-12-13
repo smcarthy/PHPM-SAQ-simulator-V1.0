@@ -200,6 +200,8 @@ test('all 129 archive results retain distinct source-specific discussions and ma
     url: card.querySelector('a').href,
     button: card.querySelector('.talk').getAttribute('aria-controls'),
     panel: card.querySelector('.study').id,
+    headings: [...card.querySelectorAll('.study h4')].map(heading => heading.textContent),
+    elements: card.querySelector('.study').childElementCount,
     saq: card.querySelector('.saq').textContent,
     oral: card.querySelector('.oral').textContent,
     date: card.querySelector('time').dateTime,
@@ -213,6 +215,8 @@ test('all 129 archive results retain distinct source-specific discussions and ma
   for (const row of rows) {
     const source = expected.get(row.url);
     expect(row.button).toBe(row.panel);
+    expect(row.headings).toEqual(['SAQ', 'Mock oral']);
+    expect(row.elements).toBe(4);
     expect(row.saq).toMatch(/^List (?:the )?(?:[1-9]\d*|TWO|THREE|FOUR|FIVE)\b/);
     expect(row.saq).toBe(source.saq);
     expect(row.oral).toBe(source.oral);
@@ -223,7 +227,7 @@ test('all 129 archive results retain distinct source-specific discussions and ma
   await expect(page.locator('.current-pick')).toHaveCount(3);
   await page.locator('#recent').click();
   const recent = page.locator('article').first();
-  await recent.locator('a').hover();
+  await recent.locator('.talk').hover();
   await expect(recent.locator('.study')).toBeVisible();
   await expect(recent.locator('.study')).toHaveCSS('background-image', /239, 250, 244/);
   await expect(recent).toHaveCSS('border-left-color', 'rgb(23, 96, 113)');

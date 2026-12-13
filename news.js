@@ -126,9 +126,11 @@ function addDiscussion(card, item) {
     panel.classList.toggle('above', rect.bottom + panel.offsetHeight > innerHeight && rect.top > panel.offsetHeight);
   }
 
-  link.addEventListener('pointerenter', event => {
-    if (event.pointerType === 'mouse') show();
-  });
+  for (const trigger of [link, button]) {
+    trigger.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse') show();
+    });
+  }
   link.addEventListener('focus', () => {
     if (link.matches(':focus-visible')) show();
   });

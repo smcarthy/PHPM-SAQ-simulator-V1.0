@@ -16,7 +16,7 @@ main { max-width: none; padding: 0; }
 .news-header .site-header-inner { grid-template-columns: 1fr auto; }
 .skip { position: absolute; left: 8px; top: -100px; padding: 12px; background: white; z-index: 2; }
 .skip:focus { top: 8px; }
-:is(a, button, input, select):focus-visible { outline: 3px solid #007392; outline-offset: 3px; }
+:is(a, button, input, select, summary):focus-visible { outline: 3px solid #007392; outline-offset: 3px; }
 .site-tabs a:focus-visible { outline-color: #ffdb87; }
 svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
 button, input, select { font: inherit; color: inherit; box-sizing: border-box; }
@@ -155,9 +155,9 @@ article:hover a, h3 a:focus-visible { color: var(--teal); text-decoration: under
   font-size: .92rem; line-height: 1.5; background: var(--study-bg, #fcfdfe);
   border: 1px solid var(--study-line, #c4d6e1);
 }
-.study h4 { font-size: .98rem; letter-spacing: -.015em; padding-bottom: 9px; border-bottom: 1px solid var(--study-line, #d7e2ec); }
 .study h4, .study p { margin: 0; }
-.study h5 { color: var(--study-ink, var(--teal)); margin: 11px 0 2px; font-size: .87rem; }
+.study h4 { color: var(--study-ink, var(--teal)); font-size: .9rem; margin-bottom: 3px; }
+.study p + h4 { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--study-line, #d7e2ec); }
 @media (min-width: 1081px) and (min-height: 680px) {
   #cards.list .study {
     position: absolute; right: 14px; top: calc(100% - 9px); width: min(460px, 60%); z-index: 3;
@@ -171,8 +171,44 @@ article:hover a, h3 a:focus-visible { color: var(--teal); text-decoration: under
 #source-warning { padding: 14px; color: #79420b; background: #fff0d8; margin: 0 0 20px; border-radius: 10px; }
 footer { border-top: 1px solid var(--line); color: var(--muted); padding: 28px 0; font-size: .875rem; line-height: 1.55; }
 footer h2 { font-size: 1.1rem; color: var(--ink); }
-footer ul { display: flex; flex-wrap: wrap; gap: 8px 24px; list-style-type: none; padding: 0; }
-footer a { color: var(--teal); text-underline-offset: 3px; }
+.source-directory { margin: 18px 0; display: grid; gap: 8px; }
+.source-directory details { border: 1px solid var(--line); background: white; border-radius: 12px; }
+.source-directory summary {
+  display: flex; align-items: center; gap: 12px; list-style: none; cursor: pointer;
+  padding: 13px 18px; border-radius: 12px; font-weight: 700; color: var(--ink); font-size: .94rem;
+}
+.source-directory summary::-webkit-details-marker { display: none; }
+.source-directory summary::after {
+  content: ""; border: solid var(--teal); border-width: 0 2px 2px 0; width: 8px; height: 8px;
+  flex: none; transform: translateY(-2px) rotate(45deg); margin: 0 4px 0 2px;
+}
+.source-directory details[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.source-directory summary:hover, .source-directory details[open] summary { background: #eff7f8; }
+.source-directory .tier {
+  background: #dceff1; color: #135b6a; font-size: .8rem; padding: 3px 10px;
+  white-space: nowrap; border-radius: 7px;
+}
+.source-count { color: var(--muted); margin-left: auto; font-size: .82rem; font-weight: 600; white-space: nowrap; }
+.source-directory ul {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 30px;
+  margin: 0; padding: 14px 20px; list-style: none;
+}
+.source-directory a {
+  display: block; padding: 7px 0; color: var(--teal); font-weight: 600;
+  text-underline-offset: 3px; text-decoration-color: #9abdc3; overflow-wrap: anywhere;
+}
+.source-directory a:hover { color: var(--ink); text-decoration-color: currentColor; }
+@media (max-width: 960px) {
+  .source-directory ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .source-directory summary { padding: 12px; gap: 9px; font-size: .88rem; }
+  .source-directory .tier { padding: 3px 7px; }
+  .source-count { display: none; }
+  .source-directory summary::after { margin-left: auto; }
+  .source-directory ul { grid-template-columns: minmax(0, 1fr); padding: 10px 16px; }
+  .source-directory a { padding: 10px 0; }
+}
 
 @media (max-width: 1270px) {
   .shore-art { width: 61%; height: auto; }
