@@ -32,17 +32,17 @@ test('the guide searches beyond the weekly picks, without changing the 14-day co
   await expect(guide).toHaveAccessibleName('Getting the most out of Public Health News');
   await expect(guide).toContainText('Monday at 9 a.m. Eastern');
   await expect(guide).toContainText('14 days');
-  await expect(page.locator('#count')).toHaveText('45');
+  await expect(page.locator('#count')).toHaveText('57');
   await guide.getByRole('button', { name: /oral health/i }).click();
   await expect(page.getByRole('searchbox')).toHaveValue('oral health');
   await expect(page.locator('article')).toHaveCount(2);
-  await expect(page.locator('#count')).toHaveText('45');
+  await expect(page.locator('#count')).toHaveText('57');
   await page.locator('#recent').click();
   await expect(page.locator('article')).toHaveCount(9);
   await page.locator('#weekly').click();
   await expect(page.locator('article')).toHaveCount(3);
   await page.getByRole('searchbox').fill('Measles');
-  await expect(page.locator('article')).toHaveCount(2);
+  await expect(page.locator('article')).toHaveCount(5);
   await page.locator('#reset').click();
   await expect(page.locator('article')).toHaveCount(3);
   await page.locator('#period').selectOption('7');
@@ -52,7 +52,7 @@ test('the guide searches beyond the weekly picks, without changing the 14-day co
   await expect(page.locator('article').first()).toBeVisible();
   await page.locator('#archive').click();
   while (await page.locator('#more').isVisible()) await page.locator('#more').click();
-  await expect(page.locator('article')).toHaveCount(129);
+  await expect(page.locator('article')).toHaveCount(239);
 });
 
 test('the original source and both prompts stay together, including on touch layouts', async ({ page }) => {
@@ -190,7 +190,7 @@ test('require recognized subject and knowledge product on picks and related arch
   }
 });
 
-test('all 129 archive results retain distinct source-specific discussions and matching accents', async ({ page }) => {
+test('all 239 archive results retain distinct source-specific discussions and matching accents', async ({ page }) => {
   await page.clock.setFixedTime(new Date('2026-12-12T18:00:00Z'));
   await page.goto('/news.html');
   await page.locator('#archive').click();
@@ -208,7 +208,7 @@ test('all 129 archive results retain distinct source-specific discussions and ma
     gold: card.classList.contains('current-pick'),
     pine: card.classList.contains('recent-update')
   })));
-  expect(rows).toHaveLength(129);
+  expect(rows).toHaveLength(239);
   for (const key of ['panel', 'saq', 'oral']) {
     expect(new Set(rows.map(row => row[key])).size).toBe(rows.length);
   }
@@ -223,7 +223,7 @@ test('all 129 archive results retain distinct source-specific discussions and ma
     expect(row.gold).toBe(firstEdition.picks.some(item => item.url === row.url));
     expect(row.pine).toBe(!row.gold && row.date >= '2026-11-29');
   }
-  await expect(page.locator('.recent-update')).toHaveCount(42);
+  await expect(page.locator('.recent-update')).toHaveCount(54);
   await expect(page.locator('.current-pick')).toHaveCount(3);
   await page.locator('#recent').click();
   const recent = page.locator('article').first();
