@@ -6,13 +6,13 @@
     <title>Foundational Reading | PHPM Exam Hub</title>
     <link rel="stylesheet" href="style.css" />
     <!-- Bump the Reading Room asset versions together when the template or data format changes. -->
-    <link rel="stylesheet" href="reading.css?v=5" />
+    <link rel="stylesheet" href="reading.css?v=6" />
     <link rel="preload" as="image" href="assets/reading/library.webp" />
-    <link rel="stylesheet" href="banner-motion.css?v=5" />
+    <link rel="stylesheet" href="banner-motion.css?v=6" />
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
-    <script src="phpm-topics.js?v=5" defer></script>
-    <script src="reading.js?v=5" defer></script>
-    <script src="banner-motion.js?v=5" defer></script>
+    <script src="phpm-topics.js?v=6" defer></script>
+    <script src="reading.js?v=6" defer></script>
+    <script src="banner-motion.js?v=6" defer></script>
   </head>
   <body>
     <a href="#collection" class="skip">Skip to reading collection</a>
@@ -55,7 +55,11 @@
           <button type="button" id="browse" aria-expanded="false" aria-controls="subjects">
             <span></span><svg aria-hidden="true"><use href="#down"/></svg>
           </button>
-          <div id="subjects" role="group" aria-label="Subjects"></div>
+          <div id="subjects" role="group" aria-label="Subjects">
+            <button type="button" data-id="entire" aria-pressed="true">
+              <svg aria-hidden="true"><use href="#layers"/></svg><span>Entire collection</span><small></small>
+            </button>
+          </div>
         </aside>
         <section class="collection" aria-labelledby="collection-title">
           <div class="collection-head">
@@ -68,7 +72,7 @@
           <div id="filters" role="search" hidden>
             <label>
               <svg aria-hidden="true"><use href="#search"/></svg>
-              <input type="search" id="query" aria-label="Search readings" placeholder="Title, publisher or keyword…" />
+              <input type="search" id="query" aria-label="Search readings" placeholder="Search by topic, title or publisher…" />
             </label>
             <label>
               <svg aria-hidden="true"><use href="#layers"/></svg>
@@ -101,10 +105,12 @@
       <form method="dialog"><button aria-label="Close guide" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form>
       <h2 id="guide-heading">Getting the most out of the Reading Room</h2>
       <h3>During a core PGY2/3 block</h3>
-      <p>Pick one of the nine subjects and start with an <strong>Essential</strong> reading. Open its study guide for a section to focus on alongside your notes. The goal is familiarity, not yet memorization. Some like the federal TB guidelines should be approached multiple times in your training.</p>
-      <p>Try <strong>Recommended</strong> readings for more depth or <strong>Further reading</strong> for a particular interest. The same reading may appear under different subjects given the cross-cutting nature of public health.</p>
-      <h3>In the 12-months before Royal College exam studying</h3>
-      <p>Discuss essential readings when your study group meets. Consider taking turns answering the suggest SAQ or Mock oral question without notes, then compare your reasoning process with the source material.</p>
+      <p>Pick one of the nine subjects and start with an <strong>Essential</strong> reading. Open its study guide for a section to focus on alongside your notes. The goal is familiarity, not yet memorization. Revisit resources such as the Canadian Tuberculosis Standards at different stages of training.</p>
+      <p>Try <strong>Recommended</strong> readings for more depth or <strong>Further reading</strong> for a particular interest. Each resource has one primary subject. Open its study guide to see how it connects to another subject. Select <strong>Entire collection</strong> to search all nine.</p>
+      <p>Some study guides include exercises, interactive tools, videos or links to individual reports. Some courses require registration.</p>
+      <h3>In the year before the Royal College exams</h3>
+      <p>Discuss Essential readings with your study group. Take turns answering the suggested SAQ or mock oral question without notes, then compare your reasoning with the source material.</p>
+      <p>In PGY5, leave the annual CPHO reports until you’ve completed all Essential and Recommended readings and all other exam preparation.</p>
       <h3>In the final six months before the Royal College exams</h3>
       <p>Once you’ve covered the foundations, use <a href="https://smcarthy.github.io/PHPM-SAQ-simulator-V1.0/news.html">Public Health News</a> to find recent examples for written and oral practice.</p>
     </dialog>
@@ -130,14 +136,28 @@
           <h4>When to read</h4><p class="when"></p>
           <h4>Where to start</h4><p class="focus"></p>
           <p class="shortcut"><strong>Short on time?</strong> <a class="quick" target="_blank" rel="noopener noreferrer"></a></p>
+          <div class="supplements"></div>
           <h4>Discuss with your study group</h4>
           <div class="practice">
             <h5>SAQ</h5><p class="saq"></p>
             <h5>Mock oral</h5><p class="oral"></p>
           </div>
-          <p class="also"></p>
+          <div class="also"><h4></h4><p></p></div>
         </div>
       </article>
+    </template>
+    <template id="exercise">
+      <details class="activity">
+        <summary></summary>
+        <div class="drill">
+          <p class="scenario"></p>
+          <a target="_blank" rel="noopener noreferrer"></a>
+          <fieldset><legend></legend></fieldset>
+          <button class="check" type="button">Check reasoning</button>
+          <button class="reset" type="button">Reset</button>
+          <p class="score" role="status" hidden></p>
+        </div>
+      </details>
     </template>
     <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
       <symbol id="open-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
