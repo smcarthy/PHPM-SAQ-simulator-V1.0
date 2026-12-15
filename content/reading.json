@@ -2,156 +2,201 @@
   {
     "id": "primer",
     "subjects": [
-      "all",
-      "systems",
-      "management"
+      "all"
     ],
     "level": "Essential",
     "title": "Indigenous Health Primer",
     "publisher": "Royal College of Physicians and Surgeons of Canada",
-    "edition": "85 pages",
-    "url": "https://www.royalcollege.ca/content/dam/document/about/indigenous-health-primer-e.pdf",
-    "focus": "Read the cases in chapters 2 and 4 together. Notice who gets to say whether care was culturally safe.",
-    "keywords": "RCPSC",
     "format": "PDF",
     "year": 2019,
+    "edition": "85 pages",
+    "url": "https://www.royalcollege.ca/content/dam/document/about/indigenous-health-primer-e.pdf",
+    "keywords": "RCPSC",
     "rotation": "systems",
+    "focus": "Read the cases in chapters 2 and 4 together. Notice who gets to say whether care was culturally safe.",
     "quick": "Read the case that opens chapter 4 on printed page 27 (PDF page 36).",
     "quickUrl": "https://www.royalcollege.ca/content/dam/document/about/indigenous-health-primer-e.pdf#page=36",
     "saq": "Define cultural safety. Who determines whether an encounter was culturally safe? Give two examples of how a service could assess this.",
-    "oral": "You lead a public health clinic. Indigenous patients describe racism despite high staff training completion rates. Explain to the clinic director how you would work with patients and local Indigenous partners to change care and assess progress."
+    "oral": "You lead a public health clinic. Indigenous patients describe racism despite high staff training completion rates. Explain to the clinic director how you would work with patients and local Indigenous partners to change care and assess progress.",
+    "related": "systems",
+    "connection": "Consider who sets the standards for culturally safe care and whose experience informs them."
   },
   {
     "id": "ottawa",
     "subjects": [
-      "health-promotion",
-      "management"
+      "health-promotion"
     ],
     "level": "Essential",
     "title": "Ottawa Charter for Health Promotion",
     "publisher": "World Health Organization",
-    "url": "https://www.canada.ca/en/public-health/services/health-promotion/population-health/ottawa-charter-health-promotion-international-conference-on-health-promotion.html",
-    "focus": "Read the prerequisites for health and the five action areas. Apply each action area to one issue in your community.",
-    "keywords": "WHO",
     "format": "Website",
     "year": 1986,
+    "url": "https://www.canada.ca/en/public-health/services/health-promotion/population-health/ottawa-charter-health-promotion-international-conference-on-health-promotion.html",
+    "keywords": "WHO",
+    "focus": "Read the prerequisites for health and the five action areas. Apply each action area to one issue in your community.",
     "quick": "Read the five headings and the first paragraph under each in “Health promotion action means”.",
     "quickUrl": "https://www.canada.ca/en/public-health/services/health-promotion/population-health/ottawa-charter-health-promotion-international-conference-on-health-promotion.html#a2",
     "saq": "List the five action areas of the Ottawa Charter for Health Promotion. Give one example of how to apply each to reduce alcohol-related harm.",
-    "oral": "A school board reports rising nicotine pouch use among teenagers. As the local medical officer of health, describe your health promotion approach and propose three activities. Explain how you would involve students."
+    "oral": "A school board reports rising nicotine pouch use among teenagers. As the local medical officer of health, describe your health promotion approach and propose three activities. Explain how you would involve students.",
+    "related": "management",
+    "connection": "Turn the five action areas into a program plan with partners and measurable objectives."
   },
   {
-    "id": "tb",
+    "id": "cig",
     "subjects": [
       "communicable"
     ],
     "level": "Essential",
-    "title": "Canadian Tuberculosis Standards",
-    "publisher": "Canadian Thoracic Society and PHAC",
-    "edition": "8th edition",
-    "url": "https://www.canada.ca/en/public-health/services/diseases/tuberculosis/health-professionals/canadian-tuberculosis-standards.html",
-    "focus": "Start with chapters 11, 12 and 15. Connect the public health responsibilities in a contact investigation with cultural safety and program evaluation. Revisit these chapters during exam preparation.",
-    "keywords": "TB",
+    "title": "Canadian Immunization Guide",
+    "publisher": "Public Health Agency of Canada",
     "format": "Website",
-    "year": 2022,
-    "quick": "Read “Key points” and section 2, “Objectives of contact investigation”, in chapter 11.",
-    "quickUrl": "https://www.canada.ca/en/public-health/services/diseases/tuberculosis/health-professionals/canadian-tuberculosis-standards/contact-investigation-outbreak-management.html#a2",
-    "saq": "List the three objectives of a tuberculosis contact investigation. Name two measures of equitable access to follow-up.",
-    "oral": "Your region has low attendance at TB follow-up appointments. Describe how you would work with community partners to understand barriers, improve access and evaluate the changes."
+    "yearType": "Page published",
+    "year": 2021,
+    "edition": "Updated 2026",
+    "url": "https://www.canada.ca/en/public-health/services/canadian-immunization-guide.html",
+    "keywords": "CIG vaccines vaccination PHAC",
+    "focus": "Use part 1 for general principles and part 3 for specific populations. Compare one topic with your provincial or territorial schedule.",
+    "quick": "In part 1, read the opening paragraphs on immunization policy and program development in “Immunization in Canada”.",
+    "quickUrl": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-1-key-immunization-information/page-2-immunization-in-canada.html#p1c1a1",
+    "saq": "Identify the roles of NACI, PHAC and provincial or territorial governments in Canadian immunization programs.",
+    "oral": "A parent asks why a vaccine recommended nationally is absent from the publicly funded schedule. Explain how recommendations become programs and where you would verify local eligibility.",
+    "related": "maternal",
+    "connection": "Find age-specific recommendations and consider barriers to access for children and families.",
+    "modes": [
+      "tool"
+    ]
   },
   {
-    "id": "water",
+    "id": "one-health",
     "subjects": [
-      "environment",
-      "emergency"
+      "environment"
     ],
     "level": "Essential",
-    "title": "Canadian Drinking Water Guidelines",
-    "publisher": "Health Canada",
-    "url": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/water-quality/drinking-water/canadian-drinking-water-guidelines.html",
-    "focus": "Use the summary tables to distinguish health-based values from aesthetic objectives. Check how your jurisdiction adopts the guidelines.",
-    "format": "Website",
-    "year": 2025,
-    "yearType": "Summary tables",
-    "quick": "Read the first two paragraphs of the summary tables’ introduction. Compare the abbreviations for maximum acceptable concentration and aesthetic objective.",
-    "quickUrl": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/water-quality/guidelines-canadian-drinking-water-quality-summary-table.html#a",
-    "saq": "Define a maximum acceptable concentration and an aesthetic objective. Explain one difference in how they inform public health advice.",
-    "oral": "Residents report discoloured tap water. A councillor asks whether appearance alone tells them the water is safe. Explain what you would clarify with the water utility and how you would communicate uncertainty."
+    "title": "One Health: A primer for environmental public health practice",
+    "publisher": "Craig Stephen · NCCEH",
+    "format": "PDF",
+    "kind": "Primer",
+    "year": 2022,
+    "url": "https://ncceh.ca/sites/default/files/One%20Health%20primer%20-%20Sept%202022%20EN.pdf",
+    "keywords": "NCCEH zoonoses wildlife animal environmental One Health",
+    "focus": "Begin with the links between people, animals and their shared environment. For a local concern, draw the partners around the table and describe both shared goals and potential conflicts.",
+    "quick": "Read the opening explanation on p. 2. Draw a small map of human, animal and environmental partners for a local concern.",
+    "quickUrl": "https://ncceh.ca/sites/default/files/One%20Health%20primer%20-%20Sept%202022%20EN.pdf#page=2",
+    "saq": "List three health challenges the primer describes as requiring a One Health approach.",
+    "oral": "A northern community reports wildlife illness and worries about the effects on food security. Explain how you would bring local knowledge, animal health and environmental perspectives into the response.",
+    "related": "communicable",
+    "connection": "Map the responsibilities of community, animal health and human health partners in a zoonotic event."
   },
   {
-    "id": "cha",
+    "id": "upshur",
     "subjects": [
       "systems"
     ],
     "level": "Essential",
-    "title": "About the Canada Health Act",
-    "publisher": "Health Canada",
-    "edition": "Updated 2026",
-    "url": "https://www.canada.ca/en/health-canada/services/health-care-system/canada-health-care-system-medicare/canada-health-act.html",
-    "focus": "Review the five criteria for provincial and territorial insurance plans. Follow the link to the statute to compare the wording.",
-    "keywords": "CHA",
+    "title": "Principles for the Justification of Public Health Intervention",
+    "publisher": "R. E. G. Upshur · Canadian Journal of Public Health",
     "format": "Website",
-    "year": 2004,
-    "yearType": "Page published",
-    "quick": "Read the first paragraph and the two short paragraphs on coverage and insured services before “Contact us”.",
-    "saq": "List the five criteria of the Canada Health Act and briefly explain accessibility.",
-    "oral": "A resident says a clinic charged them for a service they expected to be insured. Explain what you need to establish, who has jurisdiction and how you would help them find an answer."
+    "kind": "Paper",
+    "year": 2002,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6979585/",
+    "focus": "Use harm, least restrictive means, reciprocity and transparency to justify an intervention. Ask what the health unit owes a person whose liberty it restricts.",
+    "quick": "Read pp. 101–103. On a first pass, use the four principles on p. 102 and work through Example 1.",
+    "saq": "List the four principles Upshur proposes for justifying a public health intervention.",
+    "oral": "A health unit proposes a restrictive order for someone who cannot isolate at home. How would you justify your decision and describe what the unit owes that person?",
+    "related": "communicable",
+    "connection": "Use the four principles to justify a restriction during a communicable disease response."
   },
   {
-    "id": "afmc",
+    "id": "screening",
     "subjects": [
       "methods"
     ],
     "level": "Essential",
-    "title": "Methods: Measuring Health",
-    "publisher": "Association of Faculties of Medicine of Canada",
-    "edition": "Chapter 6 · Updated 2024",
-    "url": "https://phprimer.afmc.ca/en/part-ii/chapter-6/",
-    "focus": "Work through measures of disease frequency and population health. State the numerator, denominator and time period for each measure you use.",
-    "keywords": "AFMC epidemiology biostatistics biostats",
+    "title": "Revisiting Wilson and Jungner in the genomic age: a review of screening criteria over the past 40 years",
+    "publisher": "Andermann et al. · Bulletin of the WHO",
     "format": "Website",
-    "year": 2018,
-    "quick": "Read the first two paragraphs under “Incidence and Prevalence” in chapter 6.",
-    "quickUrl": "https://phprimer.afmc.ca/en/part-ii/chapter-6/#_incidenceandprevalance",
-    "saq": "Define incidence proportion and point prevalence. Specify the numerator, denominator and time reference for each.",
-    "oral": "A councillor interprets higher diabetes prevalence as proof that prevention has failed. Explain two other possible reasons and the data you would request."
+    "kind": "Paper",
+    "year": 2008,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2647421/",
+    "focus": "Connect classic screening criteria with informed choice, equity and evaluation. Distinguish test accuracy from the value of an organized program.",
+    "quick": "Read boxes 1 and 2 side by side. Apply both to a proposal to expand newborn screening.",
+    "saq": "List five classic Wilson and Jungner screening criteria from box 1.",
+    "oral": "Your province is considering an expansion of newborn screening. Which evidence and community perspectives would you seek before recommending a pilot?",
+    "related": "maternal",
+    "connection": "Apply the screening criteria to the proposed expansion of a newborn screening panel."
   },
   {
-    "id": "plan6",
+    "id": "cdcpev",
     "subjects": [
-      "management",
-      "health-promotion"
-    ],
-    "level": "Essential",
-    "title": "Planning Health Promotion Programs",
-    "publisher": "Public Health Ontario",
-    "url": "https://www.publichealthontario.ca/-/media/Documents/P/25/planning-health-promotion-programs.pdf",
-    "focus": "Use the planning steps to connect a local needs assessment to a specific objective. Identify where community partners can shape decisions.",
-    "keywords": "PHO",
-    "format": "PDF",
-    "year": 2024,
-    "quick": "Read figure 1 on page 2 for the six planning steps.",
-    "quickUrl": "https://www.publichealthontario.ca/-/media/Documents/P/25/planning-health-promotion-programs.pdf#page=2",
-    "saq": "List the six steps in Public Health Ontario’s planning model. Give one example of an output from the situational assessment.",
-    "oral": "A partner has proposed a campaign before the problem has been defined. Lead the first planning meeting and explain how you would agree on a goal, an audience and an indicator."
-  },
-  {
-    "id": "healthrisk",
-    "subjects": [
-      "emergency",
       "management"
     ],
     "level": "Essential",
-    "title": "Health Emergency and Disaster Risk Management Framework",
-    "publisher": "World Health Organization",
-    "url": "https://www.who.int/publications/i/item/9789241516181",
-    "focus": "Map prevention, preparedness, response and recovery to a local hazard. Identify the roles of community organizations across these phases.",
-    "keywords": "WHO",
+    "title": "CDC Program Evaluation Framework",
+    "publisher": "US Centers for Disease Control and Prevention",
     "format": "Website",
-    "year": 2019,
-    "quick": "Read the two “Overview” paragraphs beginning “This Health Emergency” and “The Framework also”.",
-    "saq": "Name four phases of emergency management and give a public health responsibility in each.",
-    "oral": "A regional emergency plan assumes that all households have access to a car. Explain how you would involve residents without transportation in revising and testing the plan."
+    "year": 2024,
+    "url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm",
+    "keywords": "CDC",
+    "focus": "Read the framework steps and cross-cutting actions. Work backwards from a real decision the evaluation needs to inform.",
+    "quick": "Study figure 1 and its caption for the steps, standards and cross-cutting actions.",
+    "quickUrl": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm#F1_down",
+    "saq": "List the six steps and three cross-cutting actions in the 2024 CDC Program Evaluation Framework.",
+    "oral": "A funder and community partners disagree about what success means. Describe how you would design an evaluation that addresses both perspectives and leads to a decision.",
+    "related": "methods",
+    "connection": "Select indicators and data sources that can answer the evaluation question."
+  },
+  {
+    "id": "ihr",
+    "subjects": [
+      "emergency"
+    ],
+    "level": "Essential",
+    "title": "Canada and the International Health Regulations (IHR)",
+    "publisher": "Public Health Agency of Canada",
+    "format": "Website",
+    "kind": "Overview",
+    "yearType": "Updated",
+    "year": 2026,
+    "edition": "IHR amended in 2024",
+    "url": "https://www.canada.ca/en/public-health/services/emergency-preparedness-response/international-health-regulations/assessment-reporting.html",
+    "keywords": "IHR PHEIC Annex 2 instrument WHO pandemic public health emergency international concern",
+    "focus": "A public health emergency of international concern (PHEIC) is an extraordinary event that poses a public health risk to other countries through international disease spread and may require a coordinated international response. Practise applying Annex 2 to an event with pandemic potential. Distinguish notification by Canada through its National IHR Focal Point from the determination by WHO’s Director-General under Article 12.",
+    "quick": "Open Annex 2 on page 47. Follow the decision instrument for an unexplained cluster of severe respiratory illness. Refer to the examples on the following pages.",
+    "quickUrl": "https://apps.who.int/gb/bd/pdf_files/IHR_2014-2022-2024-en.pdf#page=47",
+    "saq": "List the four assessment questions in the event-based branch of Annex 2 of the IHR.",
+    "oral": "An Ontario hospital reports an unusual cluster of severe acute respiratory illness of unknown cause with pandemic potential. Several patients need intensive care. Apply Annex 2, explain Canada’s notification responsibilities and distinguish them from a PHEIC determination.",
+    "related": "communicable",
+    "connection": "Consider why an unusual respiratory cluster might warrant international notification before the cause is known.",
+    "modes": [
+      "tool"
+    ],
+    "links": [
+      {
+        "name": "How Canada implements the IHR",
+        "url": "https://www.canada.ca/en/public-health/services/emergency-preparedness-response/international-health-regulations.html"
+      },
+      {
+        "name": "WHO regulations · Article 12 on page 11",
+        "url": "https://apps.who.int/gb/bd/pdf_files/IHR_2014-2022-2024-en.pdf#page=11"
+      }
+    ],
+    "exercise": {
+      "name": "Annex 2 exercise",
+      "intro": "Several previously healthy adults in one Ontario city develop severe acute respiratory illness of unknown cause within days. Some need intensive care. The cluster is unusual for this time of year. No international link or travel restriction has been identified.",
+      "question": "Which criteria are already supported by this information? Choose all that apply.",
+      "choices": [
+        "Serious public health impact",
+        "Unusual or unexpected event",
+        "Significant risk of international spread",
+        "Significant risk of international travel or trade restrictions"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "feedback": "Severe illness requiring intensive care supports seriousness. The unexpected cluster supports unusualness. On this branch of Annex 2, two positive criteria meet the threshold for WHO notification. A missing international link does not rule out that duty. Canada notifies WHO through its National IHR Focal Point within 24 hours of assessing a qualifying event. WHO’s Director-General determines whether the event constitutes a PHEIC. Some named diseases follow a separate notification branch.",
+      "source": "Review Annex 2 on page 47"
+    }
   },
   {
     "id": "maternity",
@@ -161,311 +206,448 @@
     "level": "Essential",
     "title": "Family-Centred Maternity and Newborn Care",
     "publisher": "Public Health Agency of Canada",
-    "edition": "National guidelines · Updated 2023",
-    "url": "https://www.canada.ca/en/public-health/services/maternity-newborn-care-guidelines.html",
-    "focus": "Begin with chapter 1 on principles, then compare chapter 5 on postpartum care with chapter 6 on breastfeeding support.",
-    "keywords": "PHAC",
     "format": "Website",
     "year": 2017,
+    "edition": "National guidelines · Updated 2023",
+    "url": "https://www.canada.ca/en/public-health/services/maternity-newborn-care-guidelines.html",
+    "keywords": "PHAC",
+    "focus": "Begin with chapter 1 on principles, then compare chapter 5 on postpartum care with chapter 6 on breastfeeding support.",
     "quick": "Read the first three principles on the chapter 1 fact sheet.",
     "quickUrl": "https://www.canada.ca/en/public-health/services/publications/healthy-living/principles-maternity-newborn-care-fact-sheet.html",
     "saq": "List three principles of family-centred maternity and newborn care and give one example of each during discharge planning.",
-    "oral": "Families are losing contact with services after hospital discharge. Describe how you would work with families, hospitals and community providers to improve the transition."
-  },
-  {
-    "id": "trccalls",
-    "subjects": [
-      "all",
-      "systems",
-      "maternal"
-    ],
-    "level": "Essential",
-    "title": "Truth and Reconciliation Commission of Canada: Calls to Action",
-    "publisher": "National Centre for Truth and Reconciliation",
-    "url": "https://nctr.ca/about/truth-and-reconciliation-commission-of-canada-calls-to-action/",
-    "focus": "Start with health calls 18–24. Separate the responsibilities of governments, professional bodies and educators.",
-    "keywords": "TRC",
-    "format": "Website",
-    "year": 2015,
-    "rotation": "systems",
-    "quick": "Read Calls 18 and 19 under “Health”.",
-    "saq": "Identify one responsibility in Call 18 and two types of health indicators named in Call 19.",
-    "oral": "Your board asks for a report on progress toward Call 19. Describe how you would agree on priorities, data governance and reporting with local First Nations, Inuit or Métis partners."
-  },
-  {
-    "id": "alcohol",
-    "subjects": [
-      "health-promotion",
-      "systems"
-    ],
-    "level": "Essential",
-    "title": "Canada’s Guidance on Alcohol and Health",
-    "publisher": "Canadian Centre on Substance Use and Addiction",
-    "url": "https://www.ccsa.ca/en/guidance-tools-resources/substances/alcohol/canadas-guidance-alcohol-and-health",
-    "focus": "Compare the public-facing guidance with its account of risk. Notice how the same evidence can inform individual decisions and population policy.",
-    "keywords": "CCSA",
-    "format": "Website",
-    "year": 2023,
-    "quick": "Read the risk continuum in the public summary infographic, Drinking Less Is Better.",
-    "quickUrl": "https://www.ccsa.ca/en/canadas-guidance-alcohol-and-health-public-summary-drinking-less-better-infographic",
-    "saq": "Identify three health risks associated with alcohol use and two ways to communicate risk without stigmatizing people who drink.",
-    "oral": "Council is considering longer alcohol sales hours. Brief councillors on potential harms, explain uncertainty and recommend two ways to monitor local effects."
-  },
-  {
-    "id": "cig",
-    "subjects": [
-      "communicable",
-      "maternal"
-    ],
-    "level": "Essential",
-    "title": "Canadian Immunization Guide",
-    "publisher": "Public Health Agency of Canada",
-    "edition": "Updated 2026",
-    "url": "https://www.canada.ca/en/public-health/services/canadian-immunization-guide.html",
-    "focus": "Use part 1 for general principles and part 3 for specific populations. Compare one topic with your provincial or territorial schedule.",
-    "keywords": "CIG vaccines vaccination PHAC",
-    "format": "Website",
-    "year": 2021,
-    "yearType": "Page published",
-    "quick": "In part 1, read the opening paragraphs on immunization policy and program development in “Immunization in Canada”.",
-    "quickUrl": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-1-key-immunization-information/page-2-immunization-in-canada.html#p1c1a1",
-    "saq": "Identify the roles of NACI, PHAC and provincial or territorial governments in Canadian immunization programs.",
-    "oral": "A parent asks why a vaccine recommended nationally is absent from the publicly funded schedule. Explain how recommendations become programs and where you would verify local eligibility."
-  },
-  {
-    "id": "control",
-    "subjects": [
-      "environment",
-      "management"
-    ],
-    "level": "Essential",
-    "title": "Hazard and Risk: Hierarchy of Controls",
-    "publisher": "Canadian Centre for Occupational Health and Safety",
-    "edition": "Revised 2024",
-    "url": "https://www.ccohs.ca/oshanswers/hsprograms/hazard/hierarchy_controls.html",
-    "focus": "Map each level of the hierarchy to a workplace exposure. Identify who has authority to make each change.",
-    "keywords": "CCOHS",
-    "format": "Website",
-    "year": 2022,
-    "quick": "Read the hierarchy diagram and list in “What is the hierarchy of controls?”",
-    "quickUrl": "https://www.ccohs.ca/oshanswers/hsprograms/hazard/hierarchy_controls.html#section-1-hdr",
-    "saq": "List the five levels of the hierarchy of controls in order. Give a workplace example at each level.",
-    "oral": "Workers in a noisy manufacturing plant rely on earplugs. Present three options to the joint health and safety committee and explain how you would evaluate their impact."
-  },
-  {
-    "id": "nuffield",
-    "subjects": [
-      "systems",
-      "health-promotion"
-    ],
-    "level": "Essential",
-    "title": "Public Health: Ethical Issues",
-    "publisher": "Nuffield Council on Bioethics",
-    "edition": "United Kingdom",
-    "url": "https://www.nuffieldbioethics.org/publication/public-health-ethical-issues/",
-    "focus": "Read the stewardship model and the intervention ladder. Apply the ladder to a Canadian policy debate while keeping the legal contexts distinct.",
-    "format": "Website",
-    "year": 2007,
-    "quick": "Read the two paragraphs after the case study list on the stewardship model and intervention ladder.",
-    "saq": "Define stewardship in public health and give three interventions in order of increasing intrusiveness.",
-    "oral": "Council is considering restricting sales of sugary drinks in municipal facilities. Compare three policy options and explain how you would assess proportionality and fairness."
-  },
-  {
-    "id": "cdc",
-    "subjects": [
-      "methods",
-      "communicable"
-    ],
-    "level": "Essential",
-    "title": "Updated Guidelines for Evaluating Public Health Surveillance Systems",
-    "publisher": "US Centers for Disease Control and Prevention",
-    "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm",
-    "focus": "Start with the purpose and users of a system. Choose attributes to evaluate and identify the trade-offs between them.",
-    "keywords": "CDC",
-    "format": "Website",
-    "year": 2001,
-    "quick": "Read the opening “Summary”, particularly the sentence listing surveillance system attributes.",
-    "saq": "Name five attributes of a public health surveillance system and define two of them.",
-    "oral": "Reports from a surveillance system arrive too late for local planning. Describe how you would measure timeliness, locate delays and assess a trade-off with completeness."
-  },
-  {
-    "id": "logic",
-    "subjects": [
-      "management",
-      "health-promotion"
-    ],
-    "level": "Essential",
-    "title": "Logic Models: A Planning and Evaluation Tool",
-    "publisher": "Public Health Ontario",
-    "url": "https://www.publichealthontario.ca/-/media/documents/F/2016/focus-on-logic-model.pdf?la=en",
-    "focus": "Sketch the chain from resources and activities to outputs and outcomes. Name the assumption behind each link.",
-    "keywords": "PHO",
-    "format": "PDF",
-    "year": 2025,
-    "yearType": "Revised",
-    "quick": "Read the opening paragraph and component definitions on page 2.",
-    "quickUrl": "https://www.publichealthontario.ca/-/media/documents/F/2016/focus-on-logic-model.pdf?la=en#page=2",
-    "saq": "Distinguish inputs, activities, outputs and outcomes. Give one example of each for a school breakfast program.",
-    "oral": "A program met its attendance target. Explain to the funder how a logic model could help assess whether it improved food security."
-  },
-  {
-    "id": "heat",
-    "subjects": [
-      "emergency",
-      "environment"
-    ],
-    "level": "Essential",
-    "title": "Heat Alert and Response Systems to Protect Health",
-    "publisher": "Health Canada",
-    "edition": "Best practices guidebook",
-    "url": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/climate-change-health/heat-alert-response-systems-protect-health-best-practices-guidebook.html",
-    "focus": "Read the sections on community partnerships, alert systems and evaluation. Check current thresholds and procedures in your own jurisdiction.",
-    "format": "Website",
-    "year": 2011,
-    "quick": "Read section 1.1 and review figure 1 on community heat alert and response systems.",
-    "quickUrl": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/climate-change-health/heat-alert-response-systems-protect-health-best-practices-guidebook.html#a11",
-    "saq": "List the five core elements of a heat alert and response system and give one local activity for each.",
-    "oral": "A heat alert is expected this weekend. Brief the municipal emergency team on reaching people living alone and how you will assess whether support reached them."
-  },
-  {
-    "id": "rourke",
-    "subjects": [
-      "maternal"
-    ],
-    "level": "Essential",
-    "title": "Rourke Baby Record",
-    "publisher": "Rourke Baby Record team",
-    "edition": "National edition",
-    "url": "https://www.rourkebabyrecord.ca/",
-    "focus": "Follow one age interval across growth, development, prevention and family concerns. Identify links to local public health services.",
-    "format": "Website",
-    "year": 2024,
-    "quick": "Review the 18-month visit on guide IVA, PDF page 10 of the national one-visit-per-page version.",
-    "quickUrl": "https://www.rourkebabyrecord.ca/pdf/2024/RBR%202024%20NAT-EN-1vpp-May%2018-BLACK-Feb%209.pdf#page=10",
-    "saq": "Identify four areas covered at the 18-month visit and give one example of a public health referral or support for each.",
-    "oral": "Your region has low attendance at preventive visits. Explain how you would identify access barriers and support families who are missing developmental follow-up."
+    "oral": "Families are losing contact with services after hospital discharge. Describe how you would work with families, hospitals and community providers to improve the transition.",
+    "related": "systems",
+    "connection": "Identify policies that support informed choice and continuity of care."
   },
   {
     "id": "ocap",
     "subjects": [
-      "all",
-      "methods",
-      "systems"
+      "all"
     ],
     "level": "Essential",
     "title": "The First Nations Principles of OCAP®",
     "publisher": "First Nations Information Governance Centre",
+    "format": "Website",
+    "yearType": "Page published",
+    "year": 2020,
     "edition": "Principles established in 1998",
     "url": "https://fnigc.ca/ocap-training/",
-    "focus": "Distinguish ownership, control, access and possession. Consider how each applies to a First Nation’s decisions about its data.",
     "keywords": "FNIGC",
-    "format": "Website",
-    "year": 2020,
-    "yearType": "Page published",
     "rotation": "methods",
+    "focus": "Distinguish ownership, control, access and possession. Consider how each applies to a First Nation’s decisions about its data.",
     "quick": "Read the four definitions from “Ownership” through “Possession” under “Understanding OCAP®”.",
     "saq": "Expand OCAP® and give one example of how each principle could apply to a First Nation’s health survey.",
-    "oral": "A regional analyst wants to publish a community breakdown of survey results. The participating First Nation has questions about access to the data. Walk the analyst through what must be agreed upon before release."
+    "oral": "A regional analyst wants to publish a community breakdown of survey results. The participating First Nation has questions about access to the data. Walk the analyst through what must be agreed upon before release.",
+    "related": "methods",
+    "connection": "Discuss First Nations authority over collection, access, use and stewardship of data.",
+    "modes": [
+      "media"
+    ],
+    "links": [
+      {
+        "name": "Optional FNIGC course · Registration fee applies",
+        "url": "https://fnigc.ca/ocap-training/take-the-course/",
+        "action": "Paid course"
+      }
+    ]
+  },
+  {
+    "id": "trccalls",
+    "subjects": [
+      "all"
+    ],
+    "level": "Essential",
+    "title": "Truth and Reconciliation Commission of Canada: Calls to Action",
+    "publisher": "National Centre for Truth and Reconciliation",
+    "format": "Website",
+    "year": 2015,
+    "url": "https://nctr.ca/about/truth-and-reconciliation-commission-of-canada-calls-to-action/",
+    "keywords": "TRC",
+    "rotation": "systems",
+    "focus": "Start with health calls 18–24. Separate the responsibilities of governments, professional bodies and educators.",
+    "quick": "Read Calls 18 and 19 under “Health”.",
+    "saq": "Identify one responsibility in Call 18 and two types of health indicators named in Call 19.",
+    "oral": "Your board asks for a report on progress toward Call 19. Describe how you would agree on priorities, data governance and reporting with local First Nations, Inuit or Métis partners.",
+    "related": "maternal",
+    "connection": "Consider the relevance of the health calls to maternity services and child health."
+  },
+  {
+    "id": "alcohol",
+    "subjects": [
+      "health-promotion"
+    ],
+    "level": "Essential",
+    "title": "Canada’s Guidance on Alcohol and Health",
+    "publisher": "Canadian Centre on Substance Use and Addiction",
+    "format": "Website",
+    "year": 2023,
+    "url": "https://www.ccsa.ca/en/guidance-tools-resources/substances/alcohol/canadas-guidance-alcohol-and-health",
+    "keywords": "CCSA",
+    "focus": "Compare the public-facing guidance with its account of risk. Notice how the same evidence can inform individual decisions and population policy.",
+    "quick": "Read the risk continuum in the public summary infographic, Drinking Less Is Better.",
+    "quickUrl": "https://www.ccsa.ca/en/canadas-guidance-alcohol-and-health-public-summary-drinking-less-better-infographic",
+    "saq": "Identify three health risks associated with alcohol use and two ways to communicate risk without stigmatizing people who drink.",
+    "oral": "Council is considering longer alcohol sales hours. Brief councillors on potential harms, explain uncertainty and recommend two ways to monitor local effects.",
+    "related": "systems",
+    "connection": "Distinguish individual risk communication from population policies on pricing and availability."
   },
   {
     "id": "heia",
     "subjects": [
-      "health-promotion",
-      "systems",
-      "management"
+      "health-promotion"
     ],
     "level": "Essential",
     "title": "Health Equity Impact Assessment",
     "publisher": "Centre for Addiction and Mental Health",
+    "format": "Website",
+    "yearType": "Workbook",
+    "year": 2012,
     "edition": "Version 2.0",
     "url": "https://www.camh.ca/en/professionals/professionals--projects/heia",
-    "focus": "Work through the assessment for a real service change. Identify who might benefit, who could be missed and how to monitor the effects.",
     "keywords": "HEIA CAMH",
-    "format": "Website",
-    "year": 2012,
-    "yearType": "Workbook",
+    "focus": "Work through the assessment for a real service change. Identify who might benefit, who could be missed and how to monitor the effects.",
     "quick": "Read the opening prompts for step 1, “Scoping”, on PDF page 16 of the workbook.",
     "quickUrl": "https://www.camh.ca/-/media/professionals-files/heia/health-equity-impact-assessment-workbook2012-pdf.pdf#page=16",
     "saq": "List the five steps of the Health Equity Impact Assessment tool. Name two groups to consider when a clinic moves to online booking.",
-    "oral": "Your health unit proposes online-only booking. Walk the director through an equity impact assessment and recommend changes to prevent loss of access."
+    "oral": "Your health unit proposes online-only booking. Walk the director through an equity impact assessment and recommend changes to prevent loss of access.",
+    "related": "systems",
+    "connection": "Identify potential unintended effects of a policy before it is adopted.",
+    "modes": [
+      "tool",
+      "media"
+    ],
+    "links": [
+      {
+        "name": "CAMH webinar library · Equity in virtual care and access to services",
+        "url": "https://www.camh.ca/en/professionals/professionals--projects/heia/webinars",
+        "action": "Webinars"
+      }
+    ]
   },
   {
-    "id": "naci",
+    "id": "enteric-toolkit",
     "subjects": [
-      "communicable",
-      "systems"
+      "communicable"
     ],
     "level": "Essential",
-    "title": "NACI Statements and Publications",
-    "publisher": "National Advisory Committee on Immunization",
-    "edition": "Updated 2026",
-    "url": "https://www.canada.ca/en/public-health/services/immunization/national-advisory-committee-on-immunization-naci.html",
-    "focus": "Pick one recent statement. Find the population, strength of recommendation, evidence gaps and considerations for delivery.",
+    "title": "Enteric Outbreak Toolkit",
+    "publisher": "Outbreak Toolkit · Canada",
     "format": "Website",
+    "kind": "Toolkit",
+    "dateLabel": "Undated",
+    "url": "https://outbreaktools.ca/background/outbreak-investigation/",
+    "focus": "Review how organizations coordinate an enteric investigation. Use the companion four-module Canadian exercise to practise one decision at a time, from recognizing a cluster to closing an investigation.",
+    "quick": "Read the investigation overview through hypothesis generation. Try one of the four case modules when on rotation.",
+    "saq": "List four elements the overview recommends considering when defining cases in an outbreak.",
+    "oral": "Two neighbouring health units receive reports of illness after a festival. How would you agree on a shared investigation plan and communicate uncertainty to the organizers?",
+    "related": "methods",
+    "connection": "How a case is defined changes the denominator and the interpretation of associations.",
+    "modes": [
+      "tool"
+    ],
+    "links": [
+      {
+        "name": "Practice case",
+        "url": "https://outbreaktools.ca/case-study-overview/"
+      }
+    ]
+  },
+  {
+    "id": "water",
+    "subjects": [
+      "environment"
+    ],
+    "level": "Essential",
+    "title": "Canadian Drinking Water Guidelines",
+    "publisher": "Health Canada",
+    "format": "Website",
+    "yearType": "Summary tables",
     "year": 2025,
-    "yearType": "Page published",
-    "quick": "Read “What you need to know” in the October 2026 summary on routine pediatric hepatitis B vaccination.",
-    "quickUrl": "https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/national-advisory-committee-immunization-summary-recommendations-routine-pediatric-hepatitis-b-vaccination.html",
-    "saq": "For the selected NACI statement, identify the target population, the recommendation and two considerations for program delivery.",
-    "oral": "Your provincial program is reviewing a new NACI statement. Brief the director on what has changed, which groups are affected and what information is needed before implementation."
+    "url": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/water-quality/drinking-water/canadian-drinking-water-guidelines.html",
+    "focus": "Use the summary tables to distinguish health-based values from aesthetic objectives. Check how your jurisdiction adopts the guidelines.",
+    "quick": "Read the first two paragraphs of the summary tables’ introduction. Compare the abbreviations for maximum acceptable concentration and aesthetic objective.",
+    "quickUrl": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/water-quality/guidelines-canadian-drinking-water-quality-summary-table.html#a",
+    "saq": "Define a maximum acceptable concentration and an aesthetic objective. Explain one difference in how they inform public health advice.",
+    "oral": "Residents report discoloured tap water. A councillor asks whether appearance alone tells them the water is safe. Explain what you would clarify with the water utility and how you would communicate uncertainty.",
+    "related": "emergency",
+    "connection": "Prepare to explain the scope and timing of a local water advisory.",
+    "links": [
+      {
+        "name": "Boil water advisories",
+        "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/guidance-issuing-rescinding-boil-water-advisories-canadian-drinking-water-supplies.html"
+      }
+    ]
   },
   {
-    "id": "air",
+    "id": "control",
     "subjects": [
-      "environment",
-      "emergency"
+      "environment"
     ],
     "level": "Essential",
-    "title": "Air Quality Health Index",
-    "publisher": "Environment and Climate Change Canada",
-    "edition": "Updated 2026",
-    "url": "https://www.canada.ca/en/environment-climate-change/services/air-quality-health-index.html",
-    "focus": "Compare the health messages for the general population and people at higher risk. Consider who has access to cleaner indoor air.",
-    "keywords": "AQHI",
+    "title": "Hazard and Risk: Hierarchy of Controls",
+    "publisher": "Canadian Centre for Occupational Health and Safety",
     "format": "Website",
-    "year": 2008,
+    "year": 2022,
+    "edition": "Revised 2024",
+    "url": "https://www.ccohs.ca/oshanswers/hsprograms/hazard/hierarchy_controls.html",
+    "keywords": "CCOHS",
+    "focus": "Map each level of the hierarchy to a workplace exposure. Identify who has authority to make each change.",
+    "quick": "Read the hierarchy diagram and list in “What is the hierarchy of controls?”",
+    "quickUrl": "https://www.ccohs.ca/oshanswers/hsprograms/hazard/hierarchy_controls.html#section-1-hdr",
+    "saq": "List the five levels of the hierarchy of controls in order. Give a workplace example at each level.",
+    "oral": "Workers in a noisy manufacturing plant rely on earplugs. Present three options to the joint health and safety committee and explain how you would evaluate their impact.",
+    "related": "management",
+    "connection": "Link the hierarchy of controls to budget choices and employer responsibilities."
+  },
+  {
+    "id": "multi",
+    "subjects": [
+      "environment"
+    ],
+    "level": "Essential",
+    "title": "The Multi-Barrier Approach to Safe Drinking Water",
+    "publisher": "Health Canada",
+    "format": "Website",
     "yearType": "Page published",
-    "quick": "Read the AQHI health messages table. Compare the two audience columns at the same risk level.",
-    "quickUrl": "https://weather.gc.ca/airquality/healthmessage_e.html",
-    "saq": "Name the four AQHI risk categories and identify two populations who may be more sensitive to air pollution.",
-    "oral": "A school is planning an outdoor sports day during a smoky week. Explain how you would use the AQHI and local guidance to advise the principal and communicate with families."
+    "year": 2004,
+    "edition": "Updated 2017",
+    "url": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/water-quality/drinking-water/multi-barrier-approach-safe-drinking-water-environmental-workplace-health-health-canada.html",
+    "focus": "Follow the path from source to tap. Identify the partners responsible for protecting water quality at each stage.",
+    "quick": "Read the three opening paragraphs before “What information is available”.",
+    "saq": "Define a multi-barrier approach to drinking water safety. Give one example each at the source, treatment and distribution stages.",
+    "oral": "The mayor asks why the municipality should invest in watershed protection when it already treats drinking water. Explain the rationale and identify partners for a local plan.",
+    "related": "emergency",
+    "connection": "Identify which partners need to act when a barrier in the water system fails."
   },
   {
     "id": "policy",
     "subjects": [
-      "systems",
-      "management"
+      "systems"
     ],
     "level": "Essential",
     "title": "A Framework for Analyzing Public Policies",
     "publisher": "National Collaborating Centre for Healthy Public Policy",
-    "url": "https://ccnpps-ncchpp.ca/a-framework-for-analyzing-public-policies-practical-guide/",
-    "focus": "Use the six dimensions to compare two options. Separate evidence about likely effects from questions of cost, feasibility and acceptability.",
-    "keywords": "NCCHPP",
     "format": "Website",
     "year": 2012,
+    "url": "https://ccnpps-ncchpp.ca/a-framework-for-analyzing-public-policies-practical-guide/",
+    "keywords": "NCCHPP",
+    "focus": "Use the six dimensions to compare two options. Separate evidence about likely effects from questions of cost, feasibility and acceptability.",
     "quick": "Read table 1 on page 2 of the practical guide.",
     "quickUrl": "https://ccnpps-ncchpp.ca/docs/Guide_framework_analyzing_policies_En.pdf#page=2",
     "saq": "List the six dimensions of the policy analysis framework. Identify which describe effects and which address implementation.",
-    "oral": "A proposed housing policy could improve health but has limited political support. Brief the board of health on how you would compare it with a more acceptable alternative."
+    "oral": "A proposed housing policy could improve health but has limited political support. Brief the board of health on how you would compare it with a more acceptable alternative.",
+    "related": "management",
+    "connection": "Use implementation criteria to identify who controls the necessary resources.",
+    "modes": [
+      "tool",
+      "media"
+    ],
+    "links": [
+      {
+        "name": "Rapid analysis worksheet · 2022",
+        "url": "https://ccnpps-ncchpp.ca/public-policy-analysis-tool-for-rapid-decision-making-in-public-health/"
+      },
+      {
+        "name": "NCCHPP policy analysis course · Four modules, 6–8 hours",
+        "url": "https://ccnpps-ncchpp.ca/online-course-a-framework-for-analyzing-public-policies/",
+        "action": "Online course"
+      }
+    ]
   },
   {
-    "id": "grade",
+    "id": "cha",
     "subjects": [
-      "methods",
       "systems"
     ],
     "level": "Essential",
-    "title": "GRADE Handbook",
-    "publisher": "GRADE Working Group",
-    "url": "https://gdt.gradepro.org/app/handbook/handbook.html",
-    "focus": "Read the sections on rating certainty by outcome and moving from evidence to recommendations. Follow one outcome through the process. Check the publisher’s newer GRADE Book for updates.",
+    "title": "About the Canada Health Act",
+    "publisher": "Health Canada",
     "format": "Website",
-    "year": 2013,
+    "yearType": "Page published",
+    "year": 2004,
+    "edition": "Updated 2026",
+    "url": "https://www.canada.ca/en/health-canada/services/health-care-system/canada-health-care-system-medicare/canada-health-act.html",
+    "keywords": "CHA",
+    "focus": "Review the five criteria for provincial and territorial insurance plans. Follow the link to the statute to compare the wording.",
+    "quick": "Read the first paragraph and the two short paragraphs on coverage and insured services before “Contact us”.",
+    "saq": "List the five criteria of the Canada Health Act and briefly explain accessibility.",
+    "oral": "A resident says a clinic charged them for a service they expected to be insured. Explain what you need to establish, who has jurisdiction and how you would help them find an answer.",
+    "related": "all",
+    "connection": "Distinguish the financing of insured care from the broader mandate of public health."
+  },
+  {
+    "id": "profiles",
+    "subjects": [
+      "systems"
+    ],
+    "level": "Essential",
+    "title": "Profiles of Public Health Systems in Canada",
+    "publisher": "NCCHPP",
+    "format": "Website",
+    "kind": "Series",
+    "year": 2021,
+    "endYear": 2022,
+    "url": "https://ccnpps-ncchpp.ca/profiles-of-public-health-systems-in-canadian-provinces-and-territories/",
+    "focus": "Choose one of the five provincial profiles. If your jurisdiction is missing, use a comparator. Check current ministry and local agency responsibilities before applying these historical descriptions.",
+    "quick": "Pick one profile. Sketch the reporting lines, funding and decision authority. In Ontario, start with Organizational Structure on p. 5 and Governance on p. 13.",
+    "quickUrl": "https://ccnpps-ncchpp.ca/docs/2021-Profiles-of-Public-Health-Systems-in-Canada-Ontario.pdf#page=1",
+    "saq": "List four dimensions the provincial profiles use to describe a public health system.",
+    "oral": "A new board chair asks who can authorize, fund and deliver an expanded prevention program. Use one provincial profile to explain the relationships and identify what you would verify today.",
+    "related": "management",
+    "connection": "A reporting structure tells you who can authorize a program and who is accountable for its results.",
+    "modes": [
+      "series"
+    ],
+    "linksHeading": "Choose a provincial profile",
+    "links": [
+      {
+        "name": "Québec · 2022",
+        "url": "https://ccnpps-ncchpp.ca/docs/2022-Profiles-of-Public-Health-Systems-in-Canada-Quebec.pdf"
+      },
+      {
+        "name": "Ontario · 2021",
+        "url": "https://ccnpps-ncchpp.ca/docs/2021-Profiles-of-Public-Health-Systems-in-Canada-Ontario.pdf"
+      },
+      {
+        "name": "Alberta · 2022",
+        "url": "https://ccnpps-ncchpp.ca/docs/2022-Profiles-of-Public-Health-Systems-in-Canada-Alberta.pdf"
+      },
+      {
+        "name": "Nova Scotia · 2022",
+        "url": "https://ccnpps-ncchpp.ca/docs/2022-Profiles-publich-health-systems-Canada-Nova-Scotia.pdf"
+      },
+      {
+        "name": "British Columbia · 2022",
+        "url": "https://ccnpps-ncchpp.ca/docs/2022-Profiles-of-Public-Health-Systems-in-Canada-British-Columbia.pdf"
+      },
+      {
+        "name": "Methodology · 2021",
+        "url": "https://ccnpps-ncchpp.ca/docs/2021-Profiles-of-Public-Health-Systems-in-Canada-Methodology.pdf"
+      },
+      {
+        "name": "Structural profile · 2018",
+        "url": "https://ccnpps-ncchpp.ca/structural-profile-of-public-health-in-canada/"
+      },
+      {
+        "name": "Governing for the Public’s Health · 2022",
+        "url": "https://nccph.s3.amazonaws.com/uploads/2022/06/OCPHO-Report-Governance-2022-En.pdf"
+      }
+    ]
+  },
+  {
+    "id": "tcps",
+    "subjects": [
+      "systems"
+    ],
+    "level": "Essential",
+    "title": "Tri-Council Policy Statement on Research Ethics",
+    "publisher": "Canadian research funding agencies",
+    "format": "Website",
+    "year": 2022,
+    "edition": "TCPS 2",
+    "url": "https://srcr.canada.ca/policies/tcps/tri-council-policy-statement-ethical-conduct-research-involving-humans-tcps.html",
+    "keywords": "TCPS 2",
+    "focus": "Start with chapter 2 on scope and chapter 9 on research involving First Nations, Inuit and Métis peoples. Check local review processes.",
+    "quick": "Read articles 2.1 and 2.5 in chapter 2, especially the distinction between research and program evaluation.",
+    "quickUrl": "https://srcr.canada.ca/policies/tcps/tri-council-policy-statement-ethical-conduct-research-involving-humans-tcps-chapter-2-scope-a.html#5",
+    "saq": "State when research ethics board review is required under article 2.1. Give two examples of activities that may fall under article 2.5.",
+    "oral": "Your team wants to use an internal service evaluation to answer a new research question. Explain what you would clarify with the research ethics board and the data custodian before proceeding.",
+    "related": "methods",
+    "connection": "Examine whether a proposed evaluation is research and whether research ethics review is required.",
+    "modes": [
+      "media"
+    ],
+    "links": [
+      {
+        "name": "TCPS 2 CORE-2022 course · Nine modules, about 4 hours",
+        "url": "https://tcps2core.ca/welcome",
+        "action": "Online course"
+      }
+    ]
+  },
+  {
+    "id": "afmc",
+    "subjects": [
+      "methods"
+    ],
+    "level": "Essential",
+    "title": "Methods: Measuring Health",
+    "publisher": "Association of Faculties of Medicine of Canada",
+    "format": "Website",
+    "year": 2018,
+    "edition": "Chapter 6 · Updated 2024",
+    "url": "https://phprimer.afmc.ca/en/part-ii/chapter-6/",
+    "keywords": "AFMC epidemiology biostatistics biostats",
+    "focus": "Work through measures of disease frequency and population health. State the numerator, denominator and time period for each measure you use.",
+    "quick": "Read the first two paragraphs under “Incidence and Prevalence” in chapter 6.",
+    "quickUrl": "https://phprimer.afmc.ca/en/part-ii/chapter-6/#_incidenceandprevalance",
+    "saq": "Define incidence proportion and point prevalence. Specify the numerator, denominator and time reference for each.",
+    "oral": "A councillor interprets higher diabetes prevalence as proof that prevention has failed. Explain two other possible reasons and the data you would request.",
+    "related": "health-promotion",
+    "connection": "Choose a measure that can show change in a community prevention program."
+  },
+  {
+    "id": "cdc",
+    "subjects": [
+      "methods"
+    ],
+    "level": "Essential",
+    "title": "Updated Guidelines for Evaluating Public Health Surveillance Systems",
+    "publisher": "US Centers for Disease Control and Prevention",
+    "format": "Website",
+    "year": 2001,
+    "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5013a1.htm",
+    "keywords": "CDC",
+    "focus": "Start with the purpose and users of a system. Choose attributes to evaluate and identify the trade-offs between them.",
+    "quick": "Read the opening “Summary”, particularly the sentence listing surveillance system attributes.",
+    "saq": "Name five attributes of a public health surveillance system and define two of them.",
+    "oral": "Reports from a surveillance system arrive too late for local planning. Describe how you would measure timeliness, locate delays and assess a trade-off with completeness.",
+    "related": "communicable",
+    "connection": "Assess whether a communicable disease surveillance system supports timely action."
+  },
+  {
+    "id": "logic",
+    "subjects": [
+      "management"
+    ],
+    "level": "Essential",
+    "title": "Logic Models: A Planning and Evaluation Tool",
+    "publisher": "Public Health Ontario",
+    "format": "PDF",
     "yearType": "Revised",
-    "quick": "Read section 1.2 on confidence in effect estimates and strength of recommendations.",
-    "saq": "Distinguish certainty of evidence from strength of recommendation. List three factors that can lower certainty.",
-    "oral": "A guideline panel makes a conditional recommendation despite convincing evidence of benefit. Explain to a health unit director what else the panel may have considered."
+    "year": 2025,
+    "url": "https://www.publichealthontario.ca/-/media/documents/F/2016/focus-on-logic-model.pdf?la=en",
+    "keywords": "PHO",
+    "focus": "Sketch the chain from resources and activities to outputs and outcomes. Name the assumption behind each link.",
+    "quick": "Read the opening paragraph and component definitions on page 2.",
+    "quickUrl": "https://www.publichealthontario.ca/-/media/documents/F/2016/focus-on-logic-model.pdf?la=en#page=2",
+    "saq": "Distinguish inputs, activities, outputs and outcomes. Give one example of each for a school breakfast program.",
+    "oral": "A program met its attendance target. Explain to the funder how a logic model could help assess whether it improved food security.",
+    "related": "health-promotion",
+    "connection": "Explain how a planned health promotion activity could change a population outcome.",
+    "modes": [
+      "tool"
+    ]
+  },
+  {
+    "id": "plan6",
+    "subjects": [
+      "management"
+    ],
+    "level": "Essential",
+    "title": "Planning Health Promotion Programs",
+    "publisher": "Public Health Ontario",
+    "format": "PDF",
+    "year": 2024,
+    "url": "https://www.publichealthontario.ca/-/media/Documents/P/25/planning-health-promotion-programs.pdf",
+    "keywords": "PHO",
+    "focus": "Use the planning steps to connect a local needs assessment to a specific objective. Identify where community partners can shape decisions.",
+    "quick": "Read figure 1 on page 2 for the six planning steps.",
+    "quickUrl": "https://www.publichealthontario.ca/-/media/Documents/P/25/planning-health-promotion-programs.pdf#page=2",
+    "saq": "List the six steps in Public Health Ontario’s planning model. Give one example of an output from the situational assessment.",
+    "oral": "A partner has proposed a campaign before the problem has been defined. Lead the first planning meeting and explain how you would agree on a goal, an audience and an indicator.",
+    "related": "health-promotion",
+    "connection": "Choose health promotion strategies that address both individual and structural barriers."
   },
   {
     "id": "leads",
@@ -475,309 +657,725 @@
     "level": "Essential",
     "title": "The LEADS Framework",
     "publisher": "Canadian College of Health Leaders",
-    "edition": "Framework",
-    "url": "https://cchl-ccls.ca/pld-leads/the-leads-framework-2026/",
-    "focus": "Choose an example from your placement. Compare the capabilities needed to lead yourself, engage others and work across organizations.",
-    "keywords": "CCHL",
     "format": "Website",
     "year": 2026,
+    "edition": "Framework",
+    "url": "https://cchl-ccls.ca/pld-leads/the-leads-framework-2026/",
+    "keywords": "CCHL",
+    "focus": "Choose an example from your placement. Compare the capabilities needed to lead yourself, engage others and work across organizations.",
     "quick": "Read the five domain headings under “The LEADS Domains” and the capabilities under “Engage Others”.",
     "saq": "Expand the five LEADS domains. Give one example of a leadership behaviour for each.",
-    "oral": "You are leading a regional service change across agencies whose staff do not report to you. Explain how you would build a coalition and respond to resistance."
+    "oral": "You are leading a regional service change across agencies whose staff do not report to you. Explain how you would build a coalition and respond to resistance.",
+    "related": "emergency",
+    "connection": "Consider how leadership roles change during a prolonged emergency."
   },
   {
     "id": "cerc",
     "subjects": [
-      "emergency",
-      "management"
+      "emergency"
     ],
     "level": "Essential",
     "title": "Crisis and Emergency Risk Communication Manual",
     "publisher": "US Centers for Disease Control and Prevention",
+    "format": "Website",
+    "yearType": "Page published",
+    "year": 2024,
     "edition": "Manual website · Introduction updated 2018",
     "url": "https://www.cdc.gov/cerc/php/cerc-manual/index.html",
-    "focus": "Read the chapters on audiences and the spokesperson. Draft a short opening statement that acknowledges uncertainty and gives a time for the next update.",
     "keywords": "CDC CERC",
-    "format": "Website",
-    "year": 2024,
-    "yearType": "Page published",
+    "focus": "Read the chapters on audiences and the spokesperson. Draft a short opening statement that acknowledges uncertainty and gives a time for the next update.",
     "quick": "Read “The Six Principles of CERC” on PDF page 3 of the introduction.",
     "quickUrl": "https://www.cdc.gov/cerc/media/pdfs/CERC_Introduction.pdf#page=3",
     "saq": "List the six CERC principles. Demonstrate two of them in the opening lines of a public statement.",
-    "oral": "Advice has changed since yesterday’s briefing. Give a 60-second update that acknowledges uncertainty, explains the change and tells residents when they will hear more."
+    "oral": "Advice has changed since yesterday’s briefing. Give a 60-second update that acknowledges uncertainty, explains the change and tells residents when they will hear more.",
+    "related": "management",
+    "connection": "Agree on responsibilities for public communication and coordination among partner agencies."
+  },
+  {
+    "id": "healthrisk",
+    "subjects": [
+      "emergency"
+    ],
+    "level": "Essential",
+    "title": "Health Emergency and Disaster Risk Management Framework",
+    "publisher": "World Health Organization",
+    "format": "Website",
+    "year": 2019,
+    "url": "https://www.who.int/publications/i/item/9789241516181",
+    "keywords": "WHO",
+    "focus": "Map prevention, preparedness, response and recovery to a local hazard. Identify the roles of community organizations across these phases.",
+    "quick": "Read the two “Overview” paragraphs beginning “This Health Emergency” and “The Framework also”.",
+    "saq": "Name four phases of emergency management and give a public health responsibility in each.",
+    "oral": "A regional emergency plan assumes that all households have access to a car. Explain how you would involve residents without transportation in revising and testing the plan.",
+    "related": "management",
+    "connection": "Define accountability for preparedness, coordination and recovery.",
+    "links": [
+      {
+        "name": "Health impacts of drought",
+        "url": "https://ncceh.ca/resources/subject-guides/health-impacts-drought-canada"
+      }
+    ]
+  },
+  {
+    "id": "heat",
+    "subjects": [
+      "emergency"
+    ],
+    "level": "Essential",
+    "title": "Heat Alert and Response Systems to Protect Health",
+    "publisher": "Health Canada",
+    "format": "Website",
+    "year": 2011,
+    "edition": "Best practices guidebook",
+    "url": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/climate-change-health/heat-alert-response-systems-protect-health-best-practices-guidebook.html",
+    "focus": "Read the sections on community partnerships, alert systems and evaluation. Check current thresholds and procedures in your own jurisdiction.",
+    "quick": "Read section 1.1 and review figure 1 on community heat alert and response systems.",
+    "quickUrl": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/climate-change-health/heat-alert-response-systems-protect-health-best-practices-guidebook.html#a11",
+    "saq": "List the five core elements of a heat alert and response system and give one local activity for each.",
+    "oral": "A heat alert is expected this weekend. Brief the municipal emergency team on reaching people living alone and how you will assess whether support reached them.",
+    "related": "environment",
+    "connection": "Relate unequal heat exposure to housing, work and neighbourhood design."
   },
   {
     "id": "early",
     "subjects": [
-      "maternal",
-      "health-promotion"
+      "maternal"
     ],
     "level": "Essential",
     "title": "Nurturing Care for Early Childhood Development",
     "publisher": "World Health Organization, UNICEF and World Bank Group",
-    "edition": "Framework",
-    "url": "https://www.who.int/publications/i/item/9789241514064",
-    "focus": "Compare the five components of nurturing care with services available to families locally. Include supports outside health care.",
-    "keywords": "WHO",
     "format": "Website",
     "year": 2018,
+    "edition": "Framework",
+    "url": "https://www.who.int/publications/i/item/9789241514064",
+    "keywords": "WHO",
+    "focus": "Compare the five components of nurturing care with services available to families locally. Include supports outside health care.",
     "quick": "Review the “Components of nurturing care” diagram on printed page 12 (PDF page 18).",
     "quickUrl": "https://iris.who.int/server/api/core/bitstreams/781de51d-4cef-482e-bb3b-c2b3becf3c9f/content#page=18",
     "saq": "List the five components of nurturing care. Give a community program example for each.",
-    "oral": "An early years coalition can fund one new service. Describe how you would use the framework and family input to identify the most important gap."
+    "oral": "An early years coalition can fund one new service. Describe how you would use the framework and family input to identify the most important gap.",
+    "related": "health-promotion",
+    "connection": "Translate developmental needs into community policies that support caregivers."
   },
   {
     "id": "fnha",
     "subjects": [
-      "all",
-      "management"
+      "all"
     ],
     "level": "Recommended",
     "title": "Cultural Safety and Humility",
     "publisher": "First Nations Health Authority",
+    "format": "Website",
+    "yearType": "Page published",
+    "year": 2023,
     "edition": "British Columbia",
     "url": "https://fnha.ca/services-and-support/culturally-grounded-care/cultural-safety-and-humility/",
-    "focus": "Compare cultural humility as a practice with cultural safety as an experience of care. Look at how organizations can support both.",
     "keywords": "FNHA",
-    "format": "Website",
-    "year": 2023,
-    "yearType": "Page published",
     "rotation": "management",
+    "focus": "Compare cultural humility as a practice with cultural safety as an experience of care. Look at how organizations can support both.",
     "quick": "Read the definitions of cultural safety and cultural humility on PDF pages 5 and 7 of Creating a Climate for Change.",
     "quickUrl": "https://fnha.ca/wp-content/uploads/migrated/Documents/FNHA-Creating-a-Climate-For-Change-Cultural-Humility-Resource-Booklet.pdf#page=5",
     "saq": "Distinguish cultural safety from cultural humility. Give one example of each in a public health clinic.",
-    "oral": "A clinic wants to measure cultural safety using staff self-assessments. Advise the manager on how to include patients’ experiences and respond to what they report."
+    "oral": "A clinic wants to measure cultural safety using staff self-assessments. Advise the manager on how to include patients’ experiences and respond to what they report.",
+    "related": "management",
+    "connection": "Include people receiving care in decisions about how to improve service quality."
   },
   {
-    "id": "food",
+    "id": "inca",
     "subjects": [
-      "health-promotion",
-      "maternal"
+      "all"
     ],
     "level": "Recommended",
-    "title": "Canada’s Dietary Guidelines",
-    "publisher": "Health Canada",
-    "url": "https://www.canada.ca/en/health-canada/services/food-guide/explore/dietary-guidelines.html",
-    "focus": "Review the guidance for public institutions. Consider how food environments influence the options available to families.",
-    "format": "Website",
-    "year": 2019,
-    "quick": "Read the three guideline statements in Appendix B before the detailed considerations.",
-    "quickUrl": "https://www.canada.ca/en/health-canada/services/food-guide/explore/dietary-guidelines/appendix-b-summary.html",
-    "saq": "List the three dietary guidelines and give one implication of each for a school food program.",
-    "oral": "A school board is revising its food policy. Recommend three changes that support healthy eating and address affordability and cultural preferences."
+    "title": "Health and Health Care Implications of Systemic Racism on Indigenous Peoples in Canada",
+    "publisher": "Indigenous Health Working Group · College of Family Physicians of Canada",
+    "format": "PDF",
+    "kind": "Fact sheet",
+    "year": 2016,
+    "url": "https://www.cfpc.ca/CFPC/media/Resources/Indigenous-Health/SystemicRacism_ENG.pdf",
+    "focus": "Use the guide to connect cultural safety with institutional responsibility. Pair it with an Indigenous-led source and a locally identified priority.",
+    "quick": "Use one health system example to identify a policy that could change and how patients would judge its effect.",
+    "saq": "List three actions the CFPC working group describes for addressing racism in health care.",
+    "oral": "Indigenous patients report that a referral policy creates unequal access. How would you review the rule with those affected and test whether care improves?",
+    "related": "management",
+    "connection": "Use local patient experiences to set a measurable organizational improvement goal."
   },
   {
-    "id": "stbbi",
+    "id": "public-health-roles",
     "subjects": [
-      "communicable",
-      "health-promotion"
+      "all"
     ],
     "level": "Recommended",
-    "title": "Sexually Transmitted and Blood-Borne Infections",
-    "publisher": "Public Health Agency of Canada",
-    "edition": "Updated 2026",
-    "url": "https://www.canada.ca/en/public-health/services/infectious-diseases/sexual-health-sexually-transmitted-infections/canadian-guidelines.html",
-    "focus": "Review the guide to screening and counselling. Consider how stigma, confidentiality and access affect participation.",
-    "keywords": "STBBI PHAC",
+    "title": "Let’s Talk: Public Health Roles for Improving Health Equity",
+    "publisher": "NCCDH",
     "format": "Website",
-    "year": 2009,
-    "yearType": "Page published",
-    "quick": "Read the opening paragraphs above “Sexually transmitted and blood-borne infection guides”, especially the two limits on national guidance.",
-    "saq": "List three areas addressed by the PHAC guides and two sets of requirements to check locally.",
-    "oral": "Young adults report avoiding a sexual health clinic because they worry about privacy. Describe three changes to the service and how you would assess whether trust improves."
+    "kind": "Brief",
+    "year": 2013,
+    "url": "https://nccdh.ca/resources/entry/lets-talk-public-health-roles",
+    "focus": "Consider how public health teams assess inequities, change services, build partnerships and contribute to policy. Identify a partner and a practical action for each role.",
+    "quick": "Review the four roles. Apply one to a housing policy and one to the design of local services.",
+    "saq": "List the four public health roles for improving health equity described by NCCDH.",
+    "oral": "A local housing plan risks displacing low-income tenants. How would your unit use the four roles to shape the plan with residents?",
+    "related": "management",
+    "connection": "Turn an equity assessment into a change in service delivery with a named partner."
   },
   {
-    "id": "multi",
+    "id": "inuit-research",
     "subjects": [
-      "environment"
+      "all"
     ],
     "level": "Recommended",
-    "title": "The Multi-Barrier Approach to Safe Drinking Water",
-    "publisher": "Health Canada",
-    "edition": "Updated 2017",
-    "url": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/water-quality/drinking-water/multi-barrier-approach-safe-drinking-water-environmental-workplace-health-health-canada.html",
-    "focus": "Follow the path from source to tap. Identify the partners responsible for protecting water quality at each stage.",
-    "format": "Website",
-    "year": 2004,
-    "yearType": "Page published",
-    "quick": "Read the three opening paragraphs before “What information is available”.",
-    "saq": "Define a multi-barrier approach to drinking water safety. Give one example each at the source, treatment and distribution stages.",
-    "oral": "The mayor asks why the municipality should invest in watershed protection when it already treats drinking water. Explain the rationale and identify partners for a local plan."
-  },
-  {
-    "id": "tcps",
-    "subjects": [
-      "systems",
-      "methods"
-    ],
-    "level": "Recommended",
-    "title": "Tri-Council Policy Statement on Research Ethics",
-    "publisher": "Canadian research funding agencies",
-    "edition": "TCPS 2",
-    "url": "https://srcr.canada.ca/policies/tcps/tri-council-policy-statement-ethical-conduct-research-involving-humans-tcps.html",
-    "focus": "Start with chapter 2 on scope and chapter 9 on research involving First Nations, Inuit and Métis peoples. Check local review processes.",
-    "keywords": "TCPS 2",
-    "format": "Website",
-    "year": 2022,
-    "quick": "Read articles 2.1 and 2.5 in chapter 2, especially the distinction between research and program evaluation.",
-    "quickUrl": "https://srcr.canada.ca/policies/tcps/tri-council-policy-statement-ethical-conduct-research-involving-humans-tcps-chapter-2-scope-a.html#5",
-    "saq": "State when research ethics board review is required under article 2.1. Give two examples of activities that may fall under article 2.5.",
-    "oral": "Your team wants to use an internal service evaluation to answer a new research question. Explain what you would clarify with the research ethics board and the data custodian before proceeding."
-  },
-  {
-    "id": "survey",
-    "subjects": [
-      "methods",
-      "health-promotion"
-    ],
-    "level": "Recommended",
-    "title": "Canadian Community Health Survey",
-    "publisher": "Statistics Canada",
-    "edition": "Annual component · Updated 2026",
-    "url": "https://www.statcan.gc.ca/en/survey/household/3226",
-    "focus": "Review how Statistics Canada collects responses. Follow “Definitions, data sources and methods used” to check who is included, how the sample is weighted and whether cycles can be compared.",
-    "keywords": "CCHS StatCan",
-    "format": "Website",
-    "year": 2014,
-    "yearType": "Page published",
-    "quick": "Read “Collection period”, “Collection methods” and “Survey participation” on the survey overview.",
-    "saq": "Identify three potential sources of bias in a population health survey. Give one way to assess or reduce each.",
-    "oral": "A local CCHS estimate differs from the provincial estimate. Explain how you would assess comparability, precision and who may be missing from the survey."
-  },
-  {
-    "id": "cdcpev",
-    "subjects": [
-      "management",
-      "methods"
-    ],
-    "level": "Recommended",
-    "title": "CDC Program Evaluation Framework",
-    "publisher": "US Centers for Disease Control and Prevention",
-    "url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm",
-    "focus": "Read the framework steps and cross-cutting actions. Work backwards from a real decision the evaluation needs to inform.",
-    "keywords": "CDC",
-    "format": "Website",
-    "year": 2024,
-    "quick": "Study figure 1 and its caption for the steps, standards and cross-cutting actions.",
-    "quickUrl": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm#F1_down",
-    "saq": "List the six steps and three cross-cutting actions in the 2024 CDC Program Evaluation Framework.",
-    "oral": "A funder and community partners disagree about what success means. Describe how you would design an evaluation that addresses both perspectives and leads to a decision."
-  },
-  {
-    "id": "pandemic",
-    "subjects": [
-      "emergency",
-      "communicable"
-    ],
-    "level": "Recommended",
-    "title": "Pandemic Preparedness and Response",
-    "publisher": "Public Health Agency of Canada",
-    "edition": "Updated 2026",
-    "url": "https://www.canada.ca/en/public-health/services/emergency-preparedness-response.html",
-    "focus": "Review the federal resources and map the roles of partners in your own jurisdiction. Check publication dates and local plans.",
-    "keywords": "PHAC",
-    "format": "Website",
-    "year": 2004,
-    "yearType": "Page published",
-    "quick": "Read the “Canada” subsection under “Response planning” and the first paragraph of the linked overview of Canada’s new plan.",
-    "saq": "Name three levels of government involved in pandemic planning and give a planning responsibility for each.",
-    "oral": "A province has requested a joint briefing on pandemic preparedness. Explain which responsibilities and communication arrangements you would clarify with provincial and local partners."
-  },
-  {
-    "id": "cps",
-    "subjects": [
-      "maternal"
-    ],
-    "level": "Recommended",
-    "title": "Position Statements and Practice Points",
-    "publisher": "Canadian Paediatric Society",
-    "url": "https://cps.ca/en/documents",
-    "focus": "Choose one current statement on prevention. Identify the audience, the recommendations and the implications for services in your region.",
-    "keywords": "CPS",
-    "format": "Website",
-    "year": 2026,
-    "yearType": "Selected practice point",
-    "quick": "Read the abstract and the recommendations in “Teen dating violence among adolescents”.",
-    "quickUrl": "https://cps.ca/en/documents/position/teen-dating-violence-among-adolescents",
-    "saq": "Name three forms of teen dating violence and two opportunities for prevention.",
-    "oral": "A school board asks your health unit to help prevent teen dating violence. Outline a plan that includes youth participation, safe ways to seek help and a measure of progress."
+    "title": "National Inuit Strategy on Research",
+    "publisher": "Inuit Tapiriit Kanatami",
+    "format": "PDF",
+    "kind": "Strategy",
+    "year": 2018,
+    "url": "https://www.itk.ca/wp-content/uploads/2020/10/ITK-National-Inuit-Strategy-on-Research.pdf",
+    "focus": "Compare the Inuit-led research priorities with First Nations OCAP®. Ask how the relevant Inuit partners would define the question and set conditions for sharing results.",
+    "quick": "Compare priority areas 1 and 4. Identify one decision about research governance and another about data control.",
+    "saq": "List the five priority areas of the National Inuit Strategy on Research.",
+    "oral": "Your team is invited to analyse data from Inuit Nunangat. How would you establish research priorities and data access agreements with the relevant Inuit partners?",
+    "related": "methods",
+    "connection": "Research questions and decisions about sharing data should reflect Inuit governance and priorities.",
+    "links": [
+      {
+        "name": "ITK release",
+        "url": "https://itk.ca/national-strategy-on-research-launched/"
+      }
+    ]
   },
   {
     "id": "publichealth",
     "subjects": [
-      "all",
-      "management"
+      "all"
     ],
     "level": "Recommended",
     "title": "Public Health: A Conceptual Framework",
     "publisher": "Canadian Public Health Association",
-    "edition": "2nd edition",
-    "url": "https://www.cpha.ca/sites/default/files/uploads/policy/ph-framework/phcf_e.pdf",
-    "focus": "Map your placement’s work onto the framework. Look for functions that depend on partners outside the health sector.",
-    "keywords": "CPHA",
-    "format": "PDF",
-    "year": 2017,
+    "format": "Website",
+    "kind": "Framework",
+    "year": 2026,
+    "edition": "Third edition",
+    "url": "https://www.cpha.ca/public-health-conceptual-framework",
+    "keywords": "CPHA Canadian public health association functions conceptual framework 2026",
     "rotation": "health-promotion",
-    "quick": "Read the first paragraph of “Foundation of Public Health” on page 5.",
-    "quickUrl": "https://www.cpha.ca/sites/default/files/uploads/policy/ph-framework/phcf_e.pdf#page=5",
-    "saq": "Name the two lenses at the foundation of the framework and list three of its five building blocks.",
-    "oral": "A city plans to close two neighbourhood recreation centres. Using the framework, explain to council what evidence and equity considerations you would bring to the decision."
+    "focus": "Start with “Defining public health practice” on page 4. Use page 11 to connect the six core functions with the four inputs to evidence-informed decision-making. Apply them to a community priority.",
+    "quick": "Read the six core functions and examine the decision-making diagram together on printed page 11.",
+    "quickUrl": "https://www.cpha.ca/sites/default/files/uploads/policy/ph-framework/26-phcf_e.pdf#page=11",
+    "saq": "List the six core public health functions in the 2026 CPHA framework.",
+    "oral": "A new board chair equates public health with health care delivery. Using a heat emergency, explain how three public health functions work together and what informs your decisions.",
+    "related": "management",
+    "connection": "Map the six public health functions to the programs and staff of a local health unit.",
+    "links": [
+      {
+        "name": "Download the third edition (PDF)",
+        "url": "https://www.cpha.ca/sites/default/files/uploads/policy/ph-framework/26-phcf_e.pdf"
+      }
+    ]
+  },
+  {
+    "id": "population-model",
+    "subjects": [
+      "all"
+    ],
+    "level": "Recommended",
+    "title": "The Population-Centered Medical Model",
+    "publisher": "Ranade et al. · European Journal of Public Health",
+    "format": "Website",
+    "kind": "Conference abstract",
+    "year": 2024,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11517610/",
+    "focus": "Read how Canadian public health physicians describe the relationship between population diagnosis, intervention and prevention. Consider how the model changes who you involve in decisions.",
+    "quick": "Read Results and Key messages. Reframe one decision with the population as the patient. Name the relationships needed to act.",
+    "saq": "List three features of caring for populations in the Results section of Ranade and colleagues’ abstract.",
+    "oral": "A new medical officer is asked what a physician contributes to a housing strategy. Use the population-centred model to explain your role and its limits to community partners.",
+    "related": "management",
+    "connection": "Use a population diagnosis to define objectives and identify community partners."
+  },
+  {
+    "id": "nccih",
+    "subjects": [
+      "all"
+    ],
+    "level": "Recommended",
+    "title": "Understanding Indigenous Health Inequalities through a Social Determinants Model",
+    "publisher": "Loppie and Wien · NCCIH",
+    "format": "PDF",
+    "kind": "Report",
+    "year": 2022,
+    "url": "https://www.nccih.ca/Publications/Lists/Publications/Attachments/10373/Health_Inequalities_EN_Web_2022-04-26.pdf",
+    "keywords": "NCCIH Indigenous health inequality determinants of health root core stem",
+    "focus": "Follow Loppie and Wien’s tree metaphor from structural conditions through systems to everyday circumstances. Relate one example to a priority chosen by the community.",
+    "quick": "Start with The Tree Metaphor on p. 11. Pick one structural determinant and relate it to an everyday service barrier.",
+    "saq": "List the three levels of determinants represented by the tree metaphor in the NCCIH report.",
+    "oral": "A community-led housing partnership asks why individual counselling has limited impact on housing-related illness. Use the model to explain potential actions at more than one level.",
+    "related": "health-promotion",
+    "connection": "Move from a description of unequal outcomes to a community-led change in living conditions."
+  },
+  {
+    "id": "food",
+    "subjects": [
+      "health-promotion"
+    ],
+    "level": "Recommended",
+    "title": "Canada’s Dietary Guidelines",
+    "publisher": "Health Canada",
+    "format": "Website",
+    "year": 2019,
+    "url": "https://www.canada.ca/en/health-canada/services/food-guide/explore/dietary-guidelines.html",
+    "focus": "Review the guidance for public institutions. Consider how food environments influence the options available to families.",
+    "quick": "Read the three guideline statements in Appendix B before the detailed considerations.",
+    "quickUrl": "https://www.canada.ca/en/health-canada/services/food-guide/explore/dietary-guidelines/appendix-b-summary.html",
+    "saq": "List the three dietary guidelines and give one implication of each for a school food program.",
+    "oral": "A school board is revising its food policy. Recommend three changes that support healthy eating and address affordability and cultural preferences.",
+    "related": "maternal",
+    "connection": "Apply the guidance to food environments in schools and child care."
   },
   {
     "id": "substance",
     "subjects": [
-      "health-promotion",
-      "systems"
+      "health-promotion"
     ],
     "level": "Recommended",
     "title": "Canadian Drugs and Substances Strategy",
     "publisher": "Health Canada",
+    "format": "Website",
+    "year": 2023,
     "edition": "Updated 2024",
     "url": "https://www.canada.ca/en/health-canada/services/substance-use/canadian-drugs-substances-strategy.html",
     "focus": "Identify the main areas of action and the role of evidence. Map one local initiative to the broader federal strategy.",
-    "format": "Website",
-    "year": 2023,
     "quick": "Read the four headings under “Foundational elements” and the first paragraph of each.",
     "saq": "Name the four foundational elements of the Canadian Drugs and Substances Strategy. Give an example of a local action under each.",
-    "oral": "A municipality is reviewing its substance use strategy. Outline how you would involve people with lived experience and select two meaningful indicators of progress."
+    "oral": "A municipality is reviewing its substance use strategy. Outline how you would involve people with lived experience and select two meaningful indicators of progress.",
+    "related": "systems",
+    "connection": "Distinguish the scope of federal policy from provincial and local service delivery."
+  },
+  {
+    "id": "partnerships",
+    "subjects": [
+      "health-promotion"
+    ],
+    "level": "Recommended",
+    "title": "Guidelines for Partnering with People with Lived and Living Experience of Substance Use and Their Families and Friends",
+    "publisher": "Canadian Centre on Substance Use and Addiction",
+    "format": "PDF",
+    "kind": "Guide",
+    "year": 2021,
+    "url": "https://www.ccsa.ca/sites/default/files/2021-04/CCSA-Partnering-with-People-Lived-Living-Experience-Substance-Use-Guide-en.pdf",
+    "focus": "Consider who can influence decisions, what resources they need to participate and how they will know what changed as a result of their input.",
+    "quick": "Read the executive summary’s minimum requirements. Redesign a meeting invitation so participants can shape decisions.",
+    "saq": "List four minimum requirements for respectful engagement in the CCSA executive summary.",
+    "oral": "Your public health unit has invited people with lived experience to a committee after its priorities were set. How would you redesign the partnership and share decision-making?",
+    "related": "management",
+    "connection": "Give community partners a role in setting priorities, budgets and evaluation questions."
+  },
+  {
+    "id": "mpower",
+    "subjects": [
+      "health-promotion"
+    ],
+    "level": "Recommended",
+    "title": "MPOWER tobacco control measures",
+    "publisher": "World Health Organization",
+    "format": "Website",
+    "kind": "Video",
+    "year": 2021,
+    "url": "https://www.who.int/multi-media/details/mpower-tobacco-control-measures",
+    "focus": "Balance individual behaviour change with policy options. Consider the evidence and local legal scope before extending a measure to other products.",
+    "quick": "Watch the short WHO video and recall the six MPOWER measures. Identify which government could implement one of them.",
+    "saq": "List the six tobacco control measures in MPOWER.",
+    "oral": "A provincial minister wants to focus the tobacco budget on cessation alone. How would you use MPOWER to develop a broader package and assess its reach?",
+    "related": "systems",
+    "connection": "Identify which level of government can implement a proposed tobacco control measure.",
+    "modes": [
+      "media"
+    ]
+  },
+  {
+    "id": "safer",
+    "subjects": [
+      "health-promotion"
+    ],
+    "level": "Recommended",
+    "title": "The SAFER technical package",
+    "publisher": "World Health Organization",
+    "format": "Website",
+    "kind": "Technical package",
+    "year": 2019,
+    "url": "https://www.who.int/publications/i/item/9789241516419",
+    "keywords": "WHO alcohol policy harmful use pricing advertising marketing drink driving",
+    "focus": "Compare the five interventions with the policy options for tobacco in MPOWER. Identify one provincial lever, one municipal contribution and a way of measuring unequal impacts.",
+    "quick": "Read the overview on printed page 1. Cover the headings and reconstruct the five SAFER actions.",
+    "saq": "List the five alcohol policy interventions in WHO’s SAFER technical package.",
+    "oral": "Your province is considering expanding alcohol retail hours. Use SAFER to advise the minister on complementary measures, implementation authority and how you would assess effects on different communities.",
+    "related": "systems",
+    "connection": "Identify which alcohol policy levers are available to municipal, provincial and federal partners.",
+    "modes": [
+      "tool"
+    ],
+    "links": [
+      {
+        "name": "SAFER intervention overview",
+        "url": "https://www.who.int/initiatives/SAFER"
+      }
+    ],
+    "exercise": {
+      "name": "SAFER exercise",
+      "intro": "Your province is considering longer alcohol retail hours. A committee asks which measures in SAFER address availability and price directly.",
+      "question": "Choose the two measures that address those levers.",
+      "choices": [
+        "Maintain restrictions on sales hours",
+        "Expand access to brief intervention",
+        "Raise prices through excise taxes or pricing policies",
+        "Enforce drink-driving measures"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "feedback": "Sales hours affect availability. Excise taxes and pricing policies affect price. The other options address treatment access and drink-driving. The fifth SAFER area covers advertising, sponsorship and promotion. Consider who holds authority for each policy where you practise.",
+      "source": "Read the SAFER package"
+    }
+  },
+  {
+    "id": "eefa",
+    "subjects": [
+      "communicable"
+    ],
+    "level": "Recommended",
+    "title": "A framework for the systematic consideration of ethics, equity, feasibility, and acceptability in vaccine program recommendations",
+    "publisher": "Ismail et al. · Vaccine",
+    "format": "Website",
+    "kind": "Paper",
+    "year": 2020,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7283073/",
+    "focus": "Work through ethics, equity, feasibility and acceptability alongside a current NACI statement. Identify where the four questions could change program design.",
+    "quick": "Use table 1. Choose one question for each of the four factors and apply them to a proposed immunization program.",
+    "saq": "List the four programmatic factors in Ismail and colleagues’ EEFA framework.",
+    "oral": "A province proposes expanding eligibility for an immunization program delivered mainly through pharmacies. How would you use EEFA to advise on a rollout in remote communities?",
+    "related": "systems",
+    "connection": "Identify whose values and access constraints are represented in an immunization recommendation."
+  },
+  {
+    "id": "tb",
+    "subjects": [
+      "communicable"
+    ],
+    "level": "Recommended",
+    "title": "Canadian Tuberculosis Standards",
+    "publisher": "Canadian Thoracic Society and PHAC",
+    "format": "Website",
+    "year": 2022,
+    "edition": "8th edition",
+    "url": "https://www.canada.ca/en/public-health/services/diseases/tuberculosis/health-professionals/canadian-tuberculosis-standards.html",
+    "keywords": "TB PHAC",
+    "focus": "Start with chapters 11, 12 and 15. Connect the public health responsibilities in a contact investigation with cultural safety and program evaluation. Revisit these chapters during exam preparation.",
+    "quick": "Read “Key points” and section 2, “Objectives of contact investigation”, in chapter 11.",
+    "quickUrl": "https://www.canada.ca/en/public-health/services/diseases/tuberculosis/health-professionals/canadian-tuberculosis-standards/contact-investigation-outbreak-management.html#a2",
+    "saq": "List the three objectives of a tuberculosis contact investigation. Name two measures of equitable access to follow-up.",
+    "oral": "Your region has low attendance at TB follow-up appointments. Describe how you would work with community partners to understand barriers, improve access and evaluate the changes.",
+    "related": "all",
+    "connection": "Relate differences in TB burden to housing, access and community leadership."
+  },
+  {
+    "id": "foodbook",
+    "subjects": [
+      "communicable"
+    ],
+    "level": "Recommended",
+    "title": "Foodbook 2.0 data map and report",
+    "publisher": "Public Health Agency of Canada",
+    "format": "Website",
+    "kind": "Interactive map",
+    "year": 2024,
+    "yearType": "Report",
+    "url": "https://health-infobase.canada.ca/foodbook/",
+    "focus": "Use the seven-day exposure estimates as a comparison when investigating a suspected foodborne illness. Match the question, geography, recall period and population. Ask what other evidence would support an association.",
+    "quick": "In the Foodbook 2.0 map select “Eggs”. Compare “Any eggs” with “Raw or undercooked eggs” for Ontario and Canada, then check table 7 in the report.",
+    "quickUrl": "https://www.canada.ca/en/public-health/services/publications/food-nutrition/foodbook-report-2.html",
+    "saq": "List three ways the Foodbook 2.0 report breaks down seven-day exposure estimates in tables 7 to 9.",
+    "oral": "Most people interviewed after a suspected foodborne illness report eating eggs. Which Foodbook comparison would you choose, and how would you explain its limits to a local health officer?",
+    "related": "methods",
+    "connection": "Choose an exposure comparator that matches the geography, wording and recall period of the interviews.",
+    "modes": [
+      "tool"
+    ],
+    "links": [
+      {
+        "name": "Foodbook 2.0 report",
+        "url": "https://www.canada.ca/en/public-health/services/publications/food-nutrition/foodbook-report-2.html"
+      },
+      {
+        "name": "Data user guide",
+        "url": "https://open.canada.ca/data/en/dataset/1efcd118-a3df-4cd0-86ae-e4233386b0c6/resource/6fb32454-71ac-45ec-be63-b8b587bbf3ea"
+      }
+    ],
+    "exercise": {
+      "name": "Foodbook exercise",
+      "intro": "You are reviewing a suspected foodborne illness in Ontario. The questionnaire asks whether people ate raw or undercooked eggs in the previous seven days. Open the Foodbook 2.0 report and use table 7.",
+      "question": "Which estimate best matches that exposure and geography?",
+      "choices": [
+        "88.5% · Ontario, any eggs",
+        "26.3% · Canada, raw or undercooked eggs",
+        "23.6% · Ontario, raw or undercooked eggs"
+      ],
+      "answer": [
+        2
+      ],
+      "feedback": "Table 7 gives 23.6% for raw or undercooked eggs in Ontario. The high background frequency of eating any eggs illustrates why wording matters. Check the recall period, age mix and season. Exposure frequency alone cannot establish a cause.",
+      "source": "Open the Foodbook 2.0 report"
+    }
+  },
+  {
+    "id": "federal-stbbi",
+    "subjects": [
+      "communicable"
+    ],
+    "level": "Recommended",
+    "title": "Government of Canada’s STBBI Action Plan 2024–2030",
+    "publisher": "Public Health Agency of Canada",
+    "format": "Website",
+    "kind": "Action plan",
+    "year": 2024,
+    "url": "https://www.canada.ca/en/public-health/services/publications/diseases-conditions/sexually-transmitted-blood-borne-infections-action-plan-2024-2030.html",
+    "keywords": "HIV hepatitis C HCV STBBI blood borne infections federal STBBIs action tracker prevention",
+    "focus": "Start with the foundation and four pillars of the national response to sexually transmitted and blood-borne infections. Connect a federal action in section 3 with an indicator in Appendix A. The tracker describes implementation. Population outcomes need separate evidence.",
+    "quick": "Read “Action plan in brief” and find the four pillars under the enabling environment in section 3.",
+    "saq": "List the four pillars and the enabling foundation in Canada’s 2024–2030 STBBI action plan.",
+    "oral": "A local coalition finds that people who test positive for hepatitis C often lose contact with services. Use the federal plan to recommend a coordinated response and explain what the national tracker can and cannot tell you.",
+    "related": "health-promotion",
+    "connection": "Examine how stigma and service design affect access across the four pillars.",
+    "modes": [
+      "tool"
+    ],
+    "links": [
+      {
+        "name": "Explore the federal progress indicators",
+        "url": "https://health-infobase.canada.ca/stbbi/action-plan-tracker-reporting/",
+        "action": "Explore the tracker"
+      }
+    ]
+  },
+  {
+    "id": "naci",
+    "subjects": [
+      "communicable"
+    ],
+    "level": "Recommended",
+    "title": "NACI methods and process",
+    "publisher": "National Advisory Committee on Immunization",
+    "format": "Website",
+    "kind": "Decision framework",
+    "year": 2021,
+    "edition": "Updated 2026",
+    "url": "https://www.canada.ca/en/public-health/services/immunization/national-advisory-committee-on-immunization-naci/methods-process.html",
+    "keywords": "NACI methods process vaccine immunization decision diagram figure 1",
+    "focus": "Study Figure 1 at the top of the page. Reconstruct the ten considerations and explain the difference between efficacy and effectiveness. Use the text description to check any that you missed.",
+    "quick": "Open Figure 1, “NACI decision framework”, and its text description. Apply one scientific and one program consideration to a proposed vaccine program.",
+    "quickUrl": "https://www.canada.ca/en/public-health/services/immunization/national-advisory-committee-on-immunization-naci/methods-process.html#a1",
+    "saq": "List the ten considerations shown in Figure 1 of NACI’s decision framework.",
+    "oral": "A province is considering a publicly funded vaccine for older adults. Use Figure 1 to explain how evidence of benefit, access and delivery constraints would affect your advice.",
+    "related": "systems",
+    "connection": "Compare the scientific basis of a recommendation with the practical and ethical choices in a publicly funded program.",
+    "modes": [
+      "tool"
+    ],
+    "links": [
+      {
+        "name": "NACI statements and publications",
+        "url": "https://www.canada.ca/en/public-health/services/immunization/national-advisory-committee-on-immunization-naci.html"
+      },
+      {
+        "name": "Figure 1 and accessible text description",
+        "url": "https://www.canada.ca/en/public-health/services/immunization/national-advisory-committee-on-immunization-naci/methods-process.html#a1"
+      }
+    ],
+    "exercise": {
+      "name": "Figure 1 recall",
+      "intro": "Before opening the figure, recall the ten considerations NACI uses to assess an immunization program. Then try this distinction.",
+      "question": "Which consideration asks how well a vaccine prevents disease under real-world conditions?",
+      "choices": [
+        "Immunogenicity",
+        "Effectiveness",
+        "Efficacy"
+      ],
+      "answer": [
+        1
+      ],
+      "feedback": "Effectiveness concerns real-world use. Efficacy concerns optimal conditions. Immunogenicity concerns the immune response. Check the rest of your list against burden of disease, safety, ethics, equity, economics, feasibility and acceptability.",
+      "source": "Check Figure 1"
+    }
   },
   {
     "id": "ipc",
     "subjects": [
-      "communicable",
-      "management"
+      "communicable"
     ],
     "level": "Recommended",
     "title": "Routine Practices and Additional Precautions",
     "publisher": "Public Health Agency of Canada",
-    "edition": "Report",
-    "url": "https://www.canada.ca/en/public-health/services/publications/diseases-conditions/routine-practices-precautions-healthcare-associated-infections.html",
-    "focus": "Review the sections on organizational responsibilities and the role of the care environment. Compare the guidance with local policy.",
-    "keywords": "PHAC",
     "format": "Website",
     "year": 2017,
+    "edition": "Report",
+    "url": "https://www.canada.ca/en/public-health/services/publications/diseases-conditions/routine-practices-precautions-healthcare-associated-infections.html",
+    "keywords": "PHAC",
+    "focus": "Review the sections on organizational responsibilities and the role of the care environment. Compare the guidance with local policy.",
     "quick": "Read the opening recommendations in part B, section I, “Role of organization”. Check the current notices on the main page.",
     "quickUrl": "https://www.canada.ca/en/public-health/services/publications/diseases-conditions/routine-practices-precautions-healthcare-associated-infections/part-b.html#B.I",
     "saq": "List four organizational responsibilities for supporting routine practices in health care settings.",
-    "oral": "An audit finds inconsistent routine practices across community clinics. Brief the director on how you would identify organizational barriers, support staff and measure improvement."
+    "oral": "An audit finds inconsistent routine practices across community clinics. Brief the director on how you would identify organizational barriers, support staff and measure improvement.",
+    "related": "management",
+    "connection": "Identify who is responsible for training, auditing and responding to practice gaps."
+  },
+  {
+    "id": "stbbi",
+    "subjects": [
+      "communicable"
+    ],
+    "level": "Recommended",
+    "title": "STBBI guides for health professionals",
+    "publisher": "Public Health Agency of Canada",
+    "format": "Website",
+    "yearType": "Page published",
+    "year": 2009,
+    "edition": "Updated 2026",
+    "url": "https://www.canada.ca/en/public-health/services/infectious-diseases/sexual-health-sexually-transmitted-infections/canadian-guidelines.html",
+    "keywords": "STBBI clinical guides sexually transmitted blood borne infections HIV hepatitis C health professionals",
+    "focus": "Review the guide to screening and counselling. Consider how stigma, confidentiality and access affect participation.",
+    "quick": "Read the opening paragraphs above “Sexually transmitted and blood-borne infection guides”, especially the two limits on national guidance.",
+    "saq": "List three areas addressed by the PHAC guides and two sets of requirements to check locally.",
+    "oral": "Young adults report avoiding a sexual health clinic because they worry about privacy. Describe three changes to the service and how you would assess whether trust improves.",
+    "related": "health-promotion",
+    "connection": "Plan services that address stigma, prevention and access alongside clinical care."
+  },
+  {
+    "id": "who-tb",
+    "subjects": [
+      "communicable"
+    ],
+    "level": "Recommended",
+    "title": "Towards tuberculosis elimination in low-incidence countries",
+    "publisher": "World Health Organization",
+    "format": "Website",
+    "kind": "Action framework",
+    "year": 2014,
+    "url": "https://www.who.int/publications/i/item/9789241507707",
+    "keywords": "WHO End TB strategy tuberculosis elimination plan low incidence",
+    "focus": "Use the WHO low-incidence framework to translate the global End TB Strategy into policy priorities. Compare national progress with inequities between communities. Use current Canadian standards for practice guidance.",
+    "quick": "Read the summary of the eight priority action areas in section 4.2. Choose two that would matter in your region.",
+    "saq": "List four of the eight priority action areas in WHO’s TB elimination framework for low-incidence countries.",
+    "oral": "A Canadian province has low overall TB incidence but persistent inequities between communities. How would you work with affected communities to select priorities and measure progress toward elimination?",
+    "related": "all",
+    "connection": "Consider how community leadership and structural determinants shape equitable elimination goals.",
+    "links": [
+      {
+        "name": "The global End TB Strategy",
+        "url": "https://www.who.int/publications/i/item/WHO-HTM-TB-2015.19"
+      }
+    ]
+  },
+  {
+    "id": "air",
+    "subjects": [
+      "environment"
+    ],
+    "level": "Recommended",
+    "title": "Air Quality Health Index",
+    "publisher": "Environment and Climate Change Canada",
+    "format": "Website",
+    "yearType": "Page published",
+    "year": 2008,
+    "edition": "Updated 2026",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/air-quality-health-index.html",
+    "keywords": "AQHI",
+    "focus": "Compare the health messages for the general population and people at higher risk. Consider who has access to cleaner indoor air.",
+    "quick": "Read the AQHI health messages table. Compare the two audience columns at the same risk level.",
+    "quickUrl": "https://weather.gc.ca/airquality/healthmessage_e.html",
+    "saq": "Name the four AQHI risk categories and identify two populations who may be more sensitive to air pollution.",
+    "oral": "A school is planning an outdoor sports day during a smoky week. Explain how you would use the AQHI and local guidance to advise the principal and communicate with families.",
+    "related": "emergency",
+    "connection": "Translate AQHI risk categories into accessible advice during wildfire smoke events.",
+    "modes": [
+      "tool",
+      "media"
+    ],
+    "links": [
+      {
+        "name": "AQHI video series · Start with the 73-second overview",
+        "url": "https://www.canada.ca/en/environment-climate-change/services/air-quality-health-index/videos.html",
+        "action": "Watch videos"
+      }
+    ]
   },
   {
     "id": "roads",
     "subjects": [
-      "environment",
-      "systems"
+      "environment"
     ],
     "level": "Recommended",
     "title": "Global Status Report on Road Safety",
     "publisher": "World Health Organization",
-    "url": "https://www.who.int/publications/i/item/9789240086517",
-    "focus": "Read the executive summary through a safe systems lens. Consider road design, vehicles, speeds and the needs of vulnerable road users.",
-    "keywords": "WHO",
     "format": "Website",
     "year": 2023,
+    "url": "https://www.who.int/publications/i/item/9789240086517",
+    "keywords": "WHO",
+    "focus": "Read the executive summary through a safe systems lens. Consider road design, vehicles, speeds and the needs of vulnerable road users.",
     "quick": "Read the single “Overview” paragraph, focusing on the age group and road users most affected.",
     "saq": "Name three groups of vulnerable road users and propose one injury prevention measure for each.",
-    "oral": "After several near misses around a school, council requests a road safety plan. Outline how you would use local data, engage families and evaluate three proposed changes."
+    "oral": "After several near misses around a school, council requests a road safety plan. Outline how you would use local data, engage families and evaluate three proposed changes.",
+    "related": "systems",
+    "connection": "Compare changes in road design with regulatory approaches to injury prevention."
+  },
+  {
+    "id": "recreational-water",
+    "subjects": [
+      "environment"
+    ],
+    "level": "Recommended",
+    "title": "Guidelines for Canadian recreational water quality. Summary document",
+    "publisher": "Health Canada",
+    "format": "Website",
+    "kind": "Guideline",
+    "year": 2024,
+    "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/guidelines-canadian-recreational-water-quality-summary-document.html",
+    "focus": "Distinguish a beach decision from drinking water and treated splash facilities. Know where to find the setting-specific requirements.",
+    "quick": "Read the introduction and “Understanding and managing risks in recreational waters”. Check which natural waters the guideline covers.",
+    "saq": "List three elements of Health Canada’s preventive approach to managing risk at natural beaches.",
+    "oral": "Following heavy rainfall, a municipality asks whether to post a beach advisory. How would you explain the information needed to advise the public and when to reassess?",
+    "related": "communicable",
+    "connection": "Link environmental conditions to the risk of illness among people who use natural swimming areas."
+  },
+  {
+    "id": "walk",
+    "subjects": [
+      "environment"
+    ],
+    "level": "Recommended",
+    "title": "Report of the Walkerton Inquiry",
+    "publisher": "Dennis R. O’Connor · Ontario Ministry of the Attorney General",
+    "format": "Website",
+    "kind": "Inquiry",
+    "year": 2002,
+    "url": "https://archive.org/details/31761118501469",
+    "focus": "Ask who should have known, notified and acted. Connect an operational failure to governance and prevention. Use current guidance for a live advisory.",
+    "quick": "In Part One, A Summary, read §2, pp. 3–5. Then choose one failure and find its counterpart in Part Two, chapter 3 on multiple barriers.",
+    "saq": "List three contributors to the Walkerton tragedy identified in the Part One summary of conclusions.",
+    "oral": "A municipal council wants to know why a safe water program needs independent oversight. Trace one Walkerton failure and explain the safeguards you would prioritize today.",
+    "related": "systems",
+    "connection": "Identify how inspection, oversight and notification duties interact in a drinking water system.",
+    "modes": [
+      "series"
+    ],
+    "linksHeading": "Parts of the Walkerton report",
+    "links": [
+      {
+        "name": "Part One · full report",
+        "url": "https://archive.org/details/31761118494897"
+      },
+      {
+        "name": "Part Two · strategy",
+        "url": "https://archive.org/details/31761118494889"
+      }
+    ]
   },
   {
     "id": "goc",
@@ -787,37 +1385,245 @@
     "level": "Recommended",
     "title": "About Canada’s Health Care System",
     "publisher": "Health Canada",
+    "format": "Website",
+    "yearType": "Page published",
+    "year": 2016,
     "edition": "Updated 2025",
     "url": "https://www.canada.ca/en/health-canada/services/canada-health-care-system.html",
     "focus": "Trace the roles of federal, provincial and territorial governments. Distinguish funding responsibilities from delivery of care.",
-    "format": "Website",
-    "year": 2016,
-    "yearType": "Page published",
     "quick": "Read the four numbered headings and their opening sentences under “Canada’s role in the health care system”.",
     "quickUrl": "https://www.canada.ca/en/health-canada/services/canada-health-care-system.html#a3",
     "saq": "Name three federal responsibilities and two provincial or territorial responsibilities in Canadian health care.",
-    "oral": "A municipal committee wants to expand access to primary care. Explain which partners control funding, service delivery and local supports, then propose a first step."
+    "oral": "A municipal committee wants to expand access to primary care. Explain which partners control funding, service delivery and local supports, then propose a first step.",
+    "related": "all",
+    "connection": "Separate the organization of clinical services from population health responsibilities."
+  },
+  {
+    "id": "ethics",
+    "subjects": [
+      "systems"
+    ],
+    "level": "Recommended",
+    "title": "An Introduction to Public Health Ethics",
+    "publisher": "National Collaborating Centre for Healthy Public Policy (NCCHPP)",
+    "format": "Website",
+    "kind": "Course",
+    "year": 2020,
+    "url": "https://ccnpps-ncchpp.ca/online-course-an-introduction-to-public-health-ethics/",
+    "focus": "Use the six self-paced modules to practise recognizing conflicting values, weighing alternatives and explaining a decision. The course includes videos, quizzes and case exercises. Allow about five hours after registration.",
+    "quick": "Start with the learning objectives or the introductory webinar. Bring one dilemma from your rotation to the first module.",
+    "quickUrl": "https://ccnpps-ncchpp.ca/webinar-online-course-an-introduction-to-public-health-ethics/",
+    "saq": "List three skills the NCCHPP course aims to develop for ethical decision-making.",
+    "oral": "The board proposes publishing neighbourhood-level substance use data. Talk your team through the competing values and how residents could influence your recommendation.",
+    "related": "health-promotion",
+    "connection": "Use a dilemma about equitable access to prevention services for one of the course discussions.",
+    "modes": [
+      "media"
+    ],
+    "links": [
+      {
+        "name": "Introductory webinar recording · 2021",
+        "url": "https://ccnpps-ncchpp.ca/webinar-online-course-an-introduction-to-public-health-ethics/",
+        "action": "Webinar"
+      }
+    ]
+  },
+  {
+    "id": "krever",
+    "subjects": [
+      "systems"
+    ],
+    "level": "Recommended",
+    "title": "Commission of Inquiry on the Blood System in Canada, final report",
+    "publisher": "Horace Krever · Commission of Inquiry",
+    "format": "Website",
+    "kind": "Inquiry",
+    "year": 1997,
+    "url": "https://archive.org/details/00007037",
+    "focus": "Use the HIV and hepatitis C tainted blood tragedy to examine precaution, accountability to recipients and the design of a blood service. Separate historical recommendations from current policy.",
+    "quick": "Volume 3, chapter 40, pp. 1046–49. For a second pass, contrast compensation for harm with the basic principles for a new blood service.",
+    "saq": "List the five basic principles Krever sets out for the Canadian blood supply in chapter 40.",
+    "oral": "After a blood safety concern, a provincial minister asks how the system should be accountable to recipients. Use two Krever recommendations to frame your advice.",
+    "related": "communicable",
+    "connection": "Trace how delays in acting on emerging HIV and hepatitis C evidence affected blood recipients.",
+    "modes": [
+      "series"
+    ],
+    "linksHeading": "Volumes of the Krever report",
+    "links": [
+      {
+        "name": "Volume 1",
+        "url": "https://archive.org/details/00007035"
+      },
+      {
+        "name": "Volume 2",
+        "url": "https://archive.org/details/00007036"
+      }
+    ]
+  },
+  {
+    "id": "standardization",
+    "subjects": [
+      "methods"
+    ],
+    "level": "Recommended",
+    "title": "Age-standardized Rates",
+    "publisher": "Statistics Canada",
+    "format": "Website",
+    "kind": "Worked example",
+    "year": 2016,
+    "edition": "Updated 2026",
+    "url": "https://www.statcan.gc.ca/en/statistical-programs/document/3233_D6_V1",
+    "focus": "Calculate and interpret a rate using a common reference population. Identify the standard used in each new dataset before comparing rates.",
+    "quick": "Follow table 1 and the two-age-group calculation. Explain why crude and adjusted trends can point in opposite directions.",
+    "saq": "List three inputs used in the Statistics Canada worked example to calculate age-standardized mortality rates.",
+    "oral": "Your region’s crude cancer mortality rate is higher than a neighbouring region’s. How would you assess whether age structure accounts for the difference and present your conclusion?",
+    "related": "health-promotion",
+    "connection": "Compare chronic disease mortality across populations with different age structures.",
+    "modes": [
+      "tool"
+    ]
+  },
+  {
+    "id": "survey",
+    "subjects": [
+      "methods"
+    ],
+    "level": "Recommended",
+    "title": "Canadian Community Health Survey",
+    "publisher": "Statistics Canada",
+    "format": "Website",
+    "yearType": "Page published",
+    "year": 2014,
+    "edition": "Annual component · Updated 2026",
+    "url": "https://www.statcan.gc.ca/en/survey/household/3226",
+    "keywords": "CCHS StatCan",
+    "focus": "Review how Statistics Canada collects responses. Follow “Definitions, data sources and methods used” to check who is included, how the sample is weighted and whether cycles can be compared.",
+    "quick": "Read “Collection period”, “Collection methods” and “Survey participation” on the survey overview.",
+    "saq": "Identify three potential sources of bias in a population health survey. Give one way to assess or reduce each.",
+    "oral": "A local CCHS estimate differs from the provincial estimate. Explain how you would assess comparability, precision and who may be missing from the survey.",
+    "related": "health-promotion",
+    "connection": "Identify populations missed by a survey before planning a health promotion response."
   },
   {
     "id": "cihi",
     "subjects": [
-      "methods",
-      "systems"
+      "methods"
     ],
     "level": "Recommended",
     "title": "Discharge Abstract Database Metadata",
     "publisher": "Canadian Institute for Health Information",
+    "format": "Website",
+    "yearType": "Closed-year report",
+    "year": 2026,
     "edition": "2025–26 data",
     "url": "https://www.cihi.ca/en/discharge-abstract-database-dad-metadata",
-    "focus": "Review coverage, the unit of observation and data quality. Distinguish counts of discharges from counts of individuals.",
     "keywords": "CIHI DAD",
-    "format": "Website",
-    "year": 2026,
-    "yearType": "Closed-year report",
+    "focus": "Review coverage, the unit of observation and data quality. Distinguish counts of discharges from counts of individuals.",
     "quick": "Read “Purpose” and the opening description of the database on pages 5–6 of the 2025–26 closed-year report.",
     "quickUrl": "https://www.cihi.ca/sites/default/files/document/dad-data-quality-closed-year-information-2025-2026-report-en.pdf#page=5",
     "saq": "State the unit of observation in the Discharge Abstract Database. Give two reasons why discharge counts may differ from the number of people hospitalized.",
-    "oral": "A region reports more hospital discharges than its neighbour. Describe the checks you would make before attributing the difference to a greater burden of disease."
+    "oral": "A region reports more hospital discharges than its neighbour. Describe the checks you would make before attributing the difference to a greater burden of disease.",
+    "related": "systems",
+    "connection": "Consider which funding and service decisions discharge data can support.",
+    "links": [
+      {
+        "name": "Canadian Chronic Disease Surveillance System",
+        "url": "https://www.canada.ca/en/public-health/services/publications/canadian-chronic-disease-surveillance-system-factsheet.html"
+      }
+    ]
+  },
+  {
+    "id": "egap",
+    "subjects": [
+      "methods"
+    ],
+    "level": "Recommended",
+    "title": "Engagement, Governance, Access, and Protection (EGAP)",
+    "publisher": "Black Health Equity Working Group",
+    "format": "PDF",
+    "kind": "Framework",
+    "year": 2021,
+    "url": "https://blackhealthequity.ca/wp-content/uploads/2021/03/Report_EGAP_framework.pdf",
+    "focus": "Distinguish governance of Black community data in Ontario from First Nations OCAP® and Inuit-led approaches. Establish the local agreement first.",
+    "quick": "Review the four elements and decide who has the authority to approve a proposed use of locally collected data.",
+    "saq": "List the four elements of the EGAP framework.",
+    "oral": "A local health agency proposes publishing a dashboard of race-based service access data. How would you work with Black community partners on governance and release decisions?",
+    "related": "systems",
+    "connection": "Agree with community partners on who can authorize access to data and release of findings.",
+    "links": [
+      {
+        "name": "Black Health Equity Working Group",
+        "url": "https://blackhealthequity.ca/"
+      }
+    ]
+  },
+  {
+    "id": "evidence-informed",
+    "subjects": [
+      "methods"
+    ],
+    "level": "Recommended",
+    "title": "Evidence-informed decision making in public health",
+    "publisher": "NCCMT",
+    "format": "Website",
+    "kind": "Learning tool",
+    "dateLabel": "Undated",
+    "url": "https://www.nccmt.ca/tools/eiph",
+    "focus": "Take a public health question through the seven stages from definition to evaluation. Consider the local context, community priorities and resources before acting on research evidence.",
+    "quick": "Open the Evidence-Informed Decision Making Checklist on Health Evidence. Read the seven stages and choose a local decision for the exercise.",
+    "quickUrl": "https://www.healthevidence.org/practice-tools.aspx",
+    "saq": "List the seven stages of evidence-informed public health in the linked decision-making checklist.",
+    "oral": "A school board wants to adopt a sleep program developed elsewhere. How would you appraise its relevance, adapt it locally and judge whether to sustain it?",
+    "related": "management",
+    "connection": "Use local evidence and organizational capacity together when implementing a program.",
+    "modes": [
+      "tool"
+    ],
+    "links": [
+      {
+        "name": "Health Evidence practice tools",
+        "url": "https://www.healthevidence.org/practice-tools.aspx"
+      },
+      {
+        "name": "Evidence-informed decision making checklist · Word document",
+        "url": "https://www.healthevidence.org/documents/practice-tools/HETools_EIDMChecklist_EN.docx"
+      },
+      {
+        "name": "CPHA decision-making diagram · Page 11",
+        "url": "https://www.cpha.ca/sites/default/files/uploads/policy/ph-framework/26-phcf_e.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "cihi-inequality",
+    "subjects": [
+      "methods"
+    ],
+    "level": "Recommended",
+    "title": "Measuring Health Inequalities",
+    "publisher": "Canadian Institute for Health Information",
+    "format": "Website",
+    "kind": "Toolkit",
+    "year": 2026,
+    "url": "https://www.cihi.ca/en/measuring-health-inequalities-a-toolkit",
+    "focus": "Use this toolkit alongside the Health Equity Impact Assessment. Quantify an observed gap and explain what the comparison can tell you about the underlying causes.",
+    "quick": "Go to Analyze your data. Compare an absolute and a relative measure, then use Report your findings to describe the difference.",
+    "saq": "List three stages in CIHI’s workflow for measuring health inequalities.",
+    "oral": "A district’s absolute hospitalization gap is shrinking while the relative gap is growing. How would you explain both findings to the board and decide where to act?",
+    "related": "health-promotion",
+    "connection": "Use absolute and relative measures to judge whether a prevention program is narrowing a gap.",
+    "modes": [
+      "tool",
+      "media"
+    ],
+    "links": [
+      {
+        "name": "Why Measuring Health Inequalities Matters · Video and transcript",
+        "url": "https://www.cihi.ca/en/why-measuring-health-inequalities-matters-tools-and-resources-to-support-you",
+        "action": "Watch video"
+      }
+    ]
   },
   {
     "id": "ihi",
@@ -827,96 +1633,377 @@
     "level": "Recommended",
     "title": "Model for Improvement",
     "publisher": "Institute for Healthcare Improvement",
+    "format": "Website",
+    "yearType": "Cited guide",
+    "year": 2009,
     "edition": "2nd edition",
     "url": "https://www.ihi.org/library/model-for-improvement",
-    "focus": "Use the three questions to define an aim, measures and a possible change. Plan a small test using a Plan-Do-Study-Act cycle.",
     "keywords": "IHI",
-    "format": "Website",
-    "year": 2009,
-    "yearType": "Cited guide",
+    "focus": "Use the three questions to define an aim, measures and a possible change. Plan a small test using a Plan-Do-Study-Act cycle.",
     "quick": "Read the three questions in the model diagram and the paragraph introducing the PDSA cycle.",
     "saq": "State the three Model for Improvement questions and expand PDSA.",
-    "oral": "Your clinic wants to reduce waiting times. Propose a small test of change and specify an outcome, a process measure and a balancing measure."
+    "oral": "Your clinic wants to reduce waiting times. Propose a small test of change and specify an outcome, a process measure and a balancing measure.",
+    "related": "methods",
+    "connection": "Specify a process measure, an outcome measure and a balancing measure before testing a change.",
+    "modes": [
+      "tool"
+    ]
+  },
+  {
+    "id": "progressive-discipline",
+    "subjects": [
+      "management"
+    ],
+    "level": "Recommended",
+    "title": "Progressive discipline",
+    "publisher": "Government of Canada · Labour Program",
+    "format": "Website",
+    "kind": "Guide",
+    "year": 2015,
+    "edition": "Updated 2024",
+    "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/programs/labour-standards/reports/progressive-discipline.html",
+    "focus": "Start by clarifying expectations and barriers. For an actual employee, check accommodation duties, local law, the collective agreement and HR policy.",
+    "quick": "Read the opening guidance and the distinction between performance and misconduct. Plan the first private conversation.",
+    "saq": "List three early steps in the federal guide for addressing poor performance fairly.",
+    "oral": "A team member repeatedly misses deadlines after a reorganization. Describe your first conversation, how you would explore barriers and when you would involve HR.",
+    "related": "systems",
+    "connection": "Consider accommodation, procedural fairness and local employment obligations."
+  },
+  {
+    "id": "kotter",
+    "subjects": [
+      "management"
+    ],
+    "level": "Recommended",
+    "title": "The 8 Steps for Leading Change",
+    "publisher": "Kotter",
+    "format": "Website",
+    "yearType": "Page published",
+    "year": 2022,
+    "edition": "Updated 2026",
+    "url": "https://www.kotterinc.com/methodology/8-steps/",
+    "focus": "Read the change model alongside a recent organizational change. Identify whose support was needed and how early progress was recognized.",
+    "quick": "Read the eight step headings under “The Framework”, then the description of the guiding coalition.",
+    "saq": "List the first four steps in Kotter’s change model. Give one example of a short-term win.",
+    "oral": "Two public health units are combining intake teams. Describe how you would engage staff who oppose the change and demonstrate early progress.",
+    "related": "systems",
+    "connection": "Consider how to sustain a policy change after initial implementation."
+  },
+  {
+    "id": "reaim",
+    "subjects": [
+      "management"
+    ],
+    "level": "Recommended",
+    "title": "What is RE-AIM?",
+    "publisher": "RE-AIM research team",
+    "format": "Website",
+    "kind": "Framework",
+    "dateLabel": "Living resource",
+    "url": "https://re-aim.org/learn/what-is-re-aim/",
+    "focus": "Use the five RE-AIM dimensions to decide whether a successful pilot could work elsewhere and continue over time. Compare reach among eligible people with adoption by sites.",
+    "quick": "Use the five definitions. Compare reach among residents with adoption by service sites for one intervention.",
+    "saq": "List the five dimensions of RE-AIM.",
+    "oral": "A cessation program works well for participants, yet few clinics offer it. How would you distinguish adoption from reach and recommend a sustainable next step?",
+    "related": "health-promotion",
+    "connection": "Distinguish the people reached by a prevention program from the organizations that adopt it.",
+    "modes": [
+      "tool"
+    ]
   },
   {
     "id": "heatcom",
     "subjects": [
-      "emergency",
-      "environment"
+      "emergency"
     ],
     "level": "Recommended",
     "title": "Communicating the Health Risks of Extreme Heat Events",
     "publisher": "Health Canada",
+    "format": "Website",
+    "year": 2011,
     "edition": "Communication toolkit",
     "url": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/climate-change-health/communicating-health-risks-extreme-heat-events-toolkit-public-health-emergency-management-officials-health-canada-2011.html",
     "focus": "Compare messages for different audiences. Consider where a message will be seen, who will deliver it and whether the advice is feasible.",
-    "format": "Website",
-    "year": 2011,
     "quick": "Read the opening of section 2.8 and one public message from appendix C.",
     "quickUrl": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/climate-change-health/communicating-health-risks-extreme-heat-events-toolkit-public-health-emergency-management-officials-health-canada-2011.html#a2.8",
     "saq": "Name three factors that increase vulnerability to extreme heat. For each, identify a suitable communication channel or partner.",
-    "oral": "Tenants in several high-rise buildings have limited internet access. Outline a communication plan and deliver a short message that takes their living conditions into account."
+    "oral": "Tenants in several high-rise buildings have limited internet access. Outline a communication plan and deliver a short message that takes their living conditions into account.",
+    "related": "environment",
+    "connection": "Tailor warnings to people working outdoors or living in housing that overheats."
+  },
+  {
+    "id": "hira",
+    "subjects": [
+      "emergency"
+    ],
+    "level": "Recommended",
+    "title": "Hazard Identification and Risk Assessment Framework",
+    "publisher": "Public Health Ontario",
+    "format": "PDF",
+    "kind": "Practice tool",
+    "yearType": "Framework developed in",
+    "year": 2018,
+    "url": "https://www.publichealthontario.ca/-/media/Documents/H/2020/HIRA-overview.pdf",
+    "keywords": "HIRA risk mass gathering emergency preparedness",
+    "focus": "Review the PHO assessment process for infectious disease risks at mass gatherings. Decide what information you would request and who needs the assessment to make a decision.",
+    "quick": "Use the process diagram on p. 1 and the components on p. 2. Identify what information a mass gathering organizer would need to supply.",
+    "saq": "List three components available in the PHO HIRA framework overview.",
+    "oral": "A municipality wants advice on an outdoor festival. How would you use the HIRA process to prioritize concerns and communicate uncertainty to the organizers?",
+    "related": "communicable",
+    "connection": "Link mass gathering preparedness to public health services and the local communicable disease team.",
+    "modes": [
+      "tool"
+    ]
+  },
+  {
+    "id": "pandemic",
+    "subjects": [
+      "emergency"
+    ],
+    "level": "Recommended",
+    "title": "Pandemic Preparedness and Response",
+    "publisher": "Public Health Agency of Canada",
+    "format": "Website",
+    "yearType": "Page published",
+    "year": 2004,
+    "edition": "Updated 2026",
+    "url": "https://www.canada.ca/en/public-health/services/emergency-preparedness-response.html",
+    "keywords": "PHAC",
+    "focus": "Review the federal resources and map the roles of partners in your own jurisdiction. Check publication dates and local plans.",
+    "quick": "Read the “Canada” subsection under “Response planning” and the first paragraph of the linked overview of Canada’s new plan.",
+    "saq": "Name three levels of government involved in pandemic planning and give a planning responsibility for each.",
+    "oral": "A province has requested a joint briefing on pandemic preparedness. Explain which responsibilities and communication arrangements you would clarify with provincial and local partners.",
+    "related": "communicable",
+    "connection": "Use current communicable disease guidance alongside the broader preparedness plan."
+  },
+  {
+    "id": "preparedness-workbook",
+    "subjects": [
+      "emergency"
+    ],
+    "level": "Recommended",
+    "title": "Public Health Emergency Preparedness Framework and Indicators",
+    "publisher": "Public Health Ontario",
+    "format": "PDF",
+    "kind": "Workbook",
+    "year": 2020,
+    "url": "https://www.publichealthontario.ca/-/media/documents/w/2020/workbook-emergency-preparedness.pdf?la=en",
+    "focus": "Choose a preparedness indicator and use it to assess whether an organization could keep a critical service running during a disruption.",
+    "quick": "Search for “business continuity”. Pick one preparedness indicator and identify what evidence a unit could produce today.",
+    "saq": "List five elements of public health emergency preparedness identified in the PHO workbook.",
+    "oral": "A flood closes your main office. Which continuity arrangements would you assess first and how would you demonstrate preparedness to the board afterwards?",
+    "related": "management",
+    "connection": "Assign responsibility for service continuity and identify evidence that a plan works.",
+    "modes": [
+      "tool"
+    ]
   },
   {
     "id": "equitybaby",
     "subjects": [
-      "maternal",
-      "methods",
-      "health-promotion"
+      "maternal"
     ],
     "level": "Recommended",
     "title": "Inequalities in Infant Mortality in Canada",
     "publisher": "Public Health Agency of Canada",
-    "edition": "Infographic",
-    "url": "https://www.canada.ca/en/public-health/services/publications/science-research-data/inequalities-infant-mortality-infographic.html",
-    "focus": "Identify the comparison groups, reference period and measure of inequality. Check for more recent estimates before describing present conditions.",
-    "keywords": "PHAC",
     "format": "Website",
     "year": 2019,
+    "edition": "Infographic",
+    "url": "https://www.canada.ca/en/public-health/services/publications/science-research-data/inequalities-infant-mortality-infographic.html",
+    "keywords": "PHAC",
+    "focus": "Identify the comparison groups, reference period and measure of inequality. Check for more recent estimates before describing present conditions.",
     "quick": "Read the comparison by income and the source line showing the data years. Check the footnote for geographic exclusions.",
     "saq": "Define the infant mortality rate. Identify its numerator, denominator and usual multiplier. Give two ways to express the gap between groups.",
-    "oral": "A reporter asks whether the infographic proves that low income causes infant deaths. Explain what the comparison shows, its limitations and what more recent data you would seek."
+    "oral": "A reporter asks whether the infographic proves that low income causes infant deaths. Explain what the comparison shows, its limitations and what more recent data you would seek.",
+    "related": "methods",
+    "connection": "Compare infant mortality rates and consider the effects of small numbers and stratification."
   },
   {
-    "id": "nccih",
+    "id": "cps",
     "subjects": [
-      "all",
-      "health-promotion",
-      "methods"
+      "maternal"
+    ],
+    "level": "Recommended",
+    "title": "Position Statements and Practice Points",
+    "publisher": "Canadian Paediatric Society",
+    "format": "Website",
+    "yearType": "Selected practice point",
+    "year": 2026,
+    "url": "https://cps.ca/en/documents",
+    "keywords": "CPS",
+    "focus": "Choose one current statement on prevention. Identify the audience, the recommendations and the implications for services in your region.",
+    "quick": "Read the abstract and the recommendations in “Teen dating violence among adolescents”.",
+    "quickUrl": "https://cps.ca/en/documents/position/teen-dating-violence-among-adolescents",
+    "saq": "Name three forms of teen dating violence and two opportunities for prevention.",
+    "oral": "A school board asks your health unit to help prevent teen dating violence. Outline a plan that includes youth participation, safe ways to seek help and a measure of progress.",
+    "related": "systems",
+    "connection": "Consider how a paediatric position statement could inform policy in a child care or school setting."
+  },
+  {
+    "id": "rourke",
+    "subjects": [
+      "maternal"
+    ],
+    "level": "Recommended",
+    "title": "Rourke Baby Record · Interactive Guides",
+    "publisher": "Rourke Baby Record team",
+    "format": "Website",
+    "kind": "Interactive guide",
+    "year": 2024,
+    "yearType": "Edition",
+    "url": "https://www.rourkebabyrecord.ca/interactive-guide/",
+    "keywords": "RBR infant well baby interactive guide children 18 months",
+    "focus": "Choose a visit by age, from the first week to five years. Compare growth, development, family concerns and injury prevention across two visits. Discuss what public health could offer families who have difficulty attending.",
+    "quick": "Choose 18 months and open one item under “Injury Prevention” to see its evidence and resources for parents.",
+    "quickUrl": "https://www.rourkebabyrecord.ca/interactive-guide/guide-4a",
+    "saq": "List four injury prevention topics in the Rourke Baby Record’s 18-month guide.",
+    "oral": "Several families miss the 18-month visit in your rural region. How would you use the interactive guide to plan a community nursing partnership and evaluate who it reaches?",
+    "related": "environment",
+    "connection": "Use the 18-month injury prevention topics to identify changes to the home environment.",
+    "modes": [
+      "tool"
+    ],
+    "quickAction": "18-month visit",
+    "links": [
+      {
+        "name": "Printable national and Ontario forms",
+        "url": "https://www.rourkebabyrecord.ca/downloads"
+      }
+    ]
+  },
+  {
+    "id": "baby-friendly",
+    "subjects": [
+      "maternal"
+    ],
+    "level": "Recommended",
+    "title": "Ten steps to successful breastfeeding",
+    "publisher": "WHO and UNICEF",
+    "format": "Website",
+    "kind": "Practice guide",
+    "year": 2018,
+    "yearType": "Revision",
+    "url": "https://www.who.int/teams/nutrition-and-food-safety/food-and-nutrition-actions-in-health-systems/ten-steps-to-successful-breastfeeding",
+    "keywords": "BFHI Baby Friendly Initiative breastfeeding WHO UNICEF",
+    "focus": "Compare the policy responsibilities of a maternity facility with the practical support available to families after discharge. Consider informed choice and continuity of care.",
+    "quick": "Compare the critical management procedures with the clinical practices. Pick a facility policy and identify one change after discharge.",
+    "saq": "List five of the revised Ten Steps to Successful Breastfeeding.",
+    "oral": "A regional hospital wants to improve continuity of infant feeding support after discharge. How would you work with families, hospital staff and community services on a change?",
+    "related": "health-promotion",
+    "connection": "Facility policies and discharge support can shape feeding choices beyond the individual visit."
+  },
+  {
+    "id": "built",
+    "subjects": [
+      "all"
     ],
     "level": "Further reading",
-    "title": "Health Inequalities and the Social Determinants of Aboriginal Peoples’ Health",
-    "publisher": "National Collaborating Centre for Indigenous Health",
-    "edition": "Updated 2013 · Historical report",
-    "url": "https://www.nccih.ca/495/Health_inequalities_and_social_determinants_of_Aboriginal_Peoples_health.nccih?id=46",
-    "focus": "Trace one link between colonial policy, living conditions and health. Pair this historical reading with current, community-led perspectives.",
-    "keywords": "NCCIH",
+    "title": "Chief Public Health Officer reports on the state of public health in Canada",
+    "publisher": "Public Health Agency of Canada",
     "format": "Website",
-    "year": 2009,
-    "rotation": "methods",
-    "quick": "Read the opening paragraphs of section 2 on page 7, then find the definitions of proximal, intermediate and distal determinants.",
-    "quickUrl": "https://www.nccih.ca/docs/determinants/RPT-HealthInequalities-Reading-Wien-EN.pdf#page=7",
-    "saq": "Define proximal, intermediate and distal determinants of health. Give one example of each from the report.",
-    "oral": "A team has drafted a report on food insecurity that focuses on individual choices. Explain how you would revise it with community partners to address historical context, structural factors and local strengths."
+    "kind": "Series",
+    "year": 2016,
+    "endYear": 2026,
+    "url": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada.html",
+    "keywords": "CPHO annual reports Chief Public Health Officer family violence housing community resilience environment climate prevention vaccination",
+    "notice": "PGY5 priority · Leave these reports until you have completed all Essential and Recommended readings and all other exam preparation.",
+    "focus": "Choose a single issue that helps you understand a current population health question. The 2017 report, Designing Healthy Living, explores the built environment. The 2023 issue explores community resilience.",
+    "quick": "Choose one annual report and read its opening message or executive summary. Identify one implication for a local public health unit.",
+    "quickUrl": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada/state-public-health-canada-2023.html",
+    "saq": "List three public health opportunities for improving community resilience discussed in the 2023 CPHO report.",
+    "oral": "A municipality wants to prepare for repeated evacuations. Use the 2023 report to explain how one upstream investment could reduce unequal impacts.",
+    "related": "environment",
+    "connection": "The 2017 report illustrates how local planning decisions shape population health.",
+    "modes": [
+      "series"
+    ],
+    "linksHeading": "Choose an annual report",
+    "links": [
+      {
+        "name": "2026 · The state of public health in Canada",
+        "url": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada/public-health-2026.html"
+      },
+      {
+        "name": "2025 · Well-being and public health",
+        "url": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada/working-together-thrive-well-being-public-health-2025.html"
+      },
+      {
+        "name": "2024 · The future of vaccination",
+        "url": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada/state-public-health-canada-2024.html"
+      },
+      {
+        "name": "2023 · Resilient communities",
+        "url": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada/state-public-health-canada-2023.html"
+      },
+      {
+        "name": "2022 · Climate change",
+        "url": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada/state-public-health-canada-2022.html"
+      },
+      {
+        "name": "2021 · Transforming public health",
+        "url": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada/state-public-health-canada-2021.html"
+      },
+      {
+        "name": "2020 · An equity approach to COVID-19",
+        "url": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada/from-risk-resilience-equity-approach-covid-19.html"
+      },
+      {
+        "name": "2019 · Addressing stigma",
+        "url": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada/addressing-stigma-toward-more-inclusive-health-system.html"
+      },
+      {
+        "name": "2018 · Substance use prevention in youth",
+        "url": "https://www.canada.ca/en/public-health/corporate/publications/chief-public-health-officer-reports-state-public-health-canada/2018-preventing-problematic-substance-use-youth.html"
+      },
+      {
+        "name": "2017 · Designing Healthy Living",
+        "url": "https://www.canada.ca/en/public-health/services/publications/chief-public-health-officer-reports-state-public-health-canada/2017-designing-healthy-living.html"
+      },
+      {
+        "name": "2016 · Family violence",
+        "url": "https://www.canada.ca/en/public-health/services/publications/chief-public-health-officer-reports-state-public-health-canada/2016-focus-family-violence-canada.html"
+      }
+    ],
+    "timing": "PGY5 · Only after all other exam preparation"
+  },
+  {
+    "id": "treaty",
+    "subjects": [
+      "all"
+    ],
+    "level": "Further reading",
+    "title": "The Treaty Right to Health: A Sacred Obligation",
+    "publisher": "Craft and Lebihan · NCCIH",
+    "format": "PDF",
+    "kind": "Report",
+    "year": 2021,
+    "url": "https://www.nccih.ca/Publications/Lists/Publications/Attachments/10361/Treaty-Right-to-Health_EN_Web_2021-02-02.pdf",
+    "focus": "Start with the differences between treaty contexts. For a care decision, identify the relevant rights holders, commitments and local partners.",
+    "quick": "Start with part 3 on p. 9. Then compare the Treaty 6 discussion in §5.1 with the other numbered treaties in §5.2.",
+    "saq": "List two distinctions the authors draw between Treaty 6 and other numbered treaties in part 5.",
+    "oral": "A provincial team is planning long-term care services with a First Nation. Explain how you would approach treaty context and decision-making with the rights holders.",
+    "related": "systems",
+    "connection": "Consider the legal and policy implications of the specific treaty relationship."
   },
   {
     "id": "mental",
     "subjects": [
-      "health-promotion",
-      "systems"
+      "health-promotion"
     ],
     "level": "Further reading",
     "title": "Changing Directions, Changing Lives",
     "publisher": "Mental Health Commission of Canada",
-    "edition": "National strategy",
-    "url": "https://mentalhealthcommission.ca/resource/mental-health-strategy-for-canada/",
-    "focus": "Choose a strategic direction from this national mental health strategy and compare it with the priorities in your jurisdiction today.",
-    "keywords": "MHCC",
     "format": "Website",
     "year": 2012,
+    "edition": "National strategy",
+    "url": "https://mentalhealthcommission.ca/resource/mental-health-strategy-for-canada/",
+    "keywords": "MHCC",
+    "focus": "Choose a strategic direction from this national mental health strategy and compare it with the priorities in your jurisdiction today.",
     "quick": "Read the six strategic directions under “Transforming Canada’s mental health system”.",
     "saq": "List three strategic directions and give one public health activity aligned with each.",
-    "oral": "Your region is developing a mental health promotion plan for young adults. Describe how you would select priorities and work with two partners outside health care."
+    "oral": "Your region is developing a mental health promotion plan for young adults. Describe how you would select priorities and work with two partners outside health care.",
+    "related": "systems",
+    "connection": "Compare a historical national strategy with current jurisdictional responsibilities."
   },
   {
     "id": "bccdc",
@@ -926,57 +2013,103 @@
     "level": "Further reading",
     "title": "Communicable Disease Control Manual",
     "publisher": "BC Centre for Disease Control",
-    "url": "https://www.bccdc.ca/health-professionals/clinical-resources/communicable-disease-control-manual",
-    "focus": "Choose a topic familiar from your placement. Compare the roles assigned to provincial and local teams with those in your jurisdiction.",
-    "keywords": "BCCDC BC CDC",
     "format": "Website",
-    "year": 2024,
     "yearType": "Introduction",
+    "year": 2024,
+    "url": "https://www.bccdc.ca/health-professionals/clinical-resources/communicable-disease-control-manual",
+    "keywords": "BCCDC BC CDC",
+    "focus": "Choose a topic familiar from your placement. Compare the roles assigned to provincial and local teams with those in your jurisdiction.",
     "quick": "Read the preamble in section 1.0 on page 2 of the manual’s introduction.",
     "quickUrl": "https://www.bccdc.ca/resource-gallery/Documents/Guidelines%20and%20Forms/Guidelines%20and%20Manuals/Epid/CD%20Manual/CD_Control_Manual_Introduction.pdf#page=2",
     "saq": "Name three groups involved in developing BC’s communicable disease guidance. Give two reasons local procedures may differ across provinces.",
-    "oral": "A team wants to adopt a BC guideline in another province. Explain how you would check its legal context, local responsibilities and fit with existing services."
+    "oral": "A team wants to adopt a BC guideline in another province. Explain how you would check its legal context, local responsibilities and fit with existing services.",
+    "related": "systems",
+    "connection": "Identify which recommendations depend on local legal powers and reporting obligations."
   },
   {
-    "id": "built",
+    "id": "weight-of-evidence",
     "subjects": [
-      "environment",
-      "health-promotion"
+      "communicable"
     ],
     "level": "Further reading",
-    "title": "Designing Healthy Living",
-    "publisher": "Chief Public Health Officer of Canada",
-    "edition": "Archived report",
-    "url": "https://www.canada.ca/en/public-health/services/publications/chief-public-health-officer-reports-state-public-health-canada/2017-designing-healthy-living.html",
-    "focus": "Use this report as a historical case study. Trace a path from neighbourhood design to physical activity and social connection.",
-    "keywords": "CPHO",
+    "title": "Weight of Evidence in a Foodborne Illness Outbreak Investigation",
+    "publisher": "Health Canada, PHAC and CFIA",
     "format": "Website",
-    "year": 2017,
-    "quick": "Read “Key messages” at the start of the report.",
-    "quickUrl": "https://www.canada.ca/en/public-health/services/publications/chief-public-health-officer-reports-state-public-health-canada/2017-designing-healthy-living.html#a2",
-    "saq": "Give three pathways by which the built environment affects health. Name a health indicator for each pathway.",
-    "oral": "A proposed cycling route would mainly serve affluent neighbourhoods. Advise the planning committee on how to assess and improve the equity of the proposal."
+    "kind": "Decision guide",
+    "year": 2011,
+    "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/reports-publications/food-safety/weight-evidence-factors-consider-appropriate-timely-action-foodborne-illness-outbreak-investigation-2011.html",
+    "focus": "Consider when different sources of evidence support action and what remains uncertain after comparing reported exposures with Foodbook estimates. Check current guidance for practice.",
+    "quick": "Read Interpreting Decision Diagram and one example in section H. Check current protocols before applying the historical examples.",
+    "saq": "List the three streams of evidence combined in the federal weight-of-evidence diagram.",
+    "oral": "The sources of evidence in a suspected foodborne illness investigation disagree. How would you advise your medical officer about a public advisory and the uncertainties to disclose?",
+    "related": "environment",
+    "connection": "Connect epidemiological findings to environmental evidence when advising on food safety."
+  },
+  {
+    "id": "ai-policy",
+    "subjects": [
+      "systems"
+    ],
+    "level": "Further reading",
+    "title": "Laying the Groundwork for Artificial Intelligence to Advance Public Health in Canada",
+    "publisher": "Yip, Rosella and colleagues",
+    "format": "PDF",
+    "kind": "Workshop report",
+    "year": 2024,
+    "url": "https://ai4ph-hrtp.ca/wp-content/uploads/2024/06/AI-to-advance-public-health-in-Canada-2024-FINAL.pdf",
+    "focus": "Use the workshop themes to develop questions about data quality, accountability and public benefit before introducing an AI system.",
+    "quick": "Read the executive summary and identify one governance decision before adopting a surveillance tool.",
+    "saq": "List three themes identified in the workshop report’s executive summary.",
+    "oral": "A health authority wants to use an AI service to allocate outreach visits. How would you assess readiness, accountability and the risk of inequitable allocation?",
+    "related": "methods",
+    "connection": "Audit the quality and representativeness of data used for a public health prediction."
   },
   {
     "id": "trauma",
     "subjects": [
-      "systems",
-      "management"
+      "systems"
     ],
     "level": "Further reading",
     "title": "Trauma and Violence-Informed Approaches to Policy and Practice",
     "publisher": "Public Health Agency of Canada",
+    "format": "Website",
+    "yearType": "Page published",
+    "year": 2018,
     "edition": "Updated 2025",
     "url": "https://www.canada.ca/en/public-health/services/publications/health-risks-safety/trauma-violence-informed-approaches-policy-practice.html",
-    "focus": "Compare the principles with a real intake process. Pay attention to choice, physical and emotional safety, and the burden of retelling personal histories.",
     "keywords": "PHAC",
-    "format": "Website",
-    "year": 2018,
-    "yearType": "Page published",
+    "focus": "Compare the principles with a real intake process. Pay attention to choice, physical and emotional safety, and the burden of retelling personal histories.",
     "quick": "Read the four numbered principles under “How to implement trauma and violence-informed approaches”.",
     "quickUrl": "https://www.canada.ca/en/public-health/services/publications/health-risks-safety/trauma-violence-informed-approaches-policy-practice.html#s5",
     "saq": "List the four principles of trauma and violence-informed practice. Give one example of how to apply each at intake.",
-    "oral": "Clients at a community clinic repeatedly have to recount painful experiences. Recommend changes to intake, staff training and information sharing that preserve choice and privacy."
+    "oral": "Clients at a community clinic repeatedly have to recount painful experiences. Recommend changes to intake, staff training and information sharing that preserve choice and privacy.",
+    "related": "management",
+    "connection": "Change an intake process to improve choice, safety and trust.",
+    "links": [
+      {
+        "name": "NCCEH historical encampment guidance",
+        "url": "https://ncceh.ca/sites/default/files/Homeless%20encampment%20guidance%20document_July_EN_JY%20%282%29.pdf"
+      }
+    ]
+  },
+  {
+    "id": "grade",
+    "subjects": [
+      "methods"
+    ],
+    "level": "Further reading",
+    "title": "GRADE Handbook",
+    "publisher": "GRADE Working Group",
+    "format": "Website",
+    "yearType": "Revised",
+    "year": 2013,
+    "url": "https://gdt.gradepro.org/app/handbook/handbook.html",
+    "focus": "Read the sections on rating certainty by outcome and moving from evidence to recommendations. Follow one outcome through the process. Check the publisher’s newer GRADE Book for updates.",
+    "quick": "Read section 1.2 on confidence in effect estimates and strength of recommendations.",
+    "saq": "Distinguish certainty of evidence from strength of recommendation. List three factors that can lower certainty.",
+    "oral": "A guideline panel makes a conditional recommendation despite convincing evidence of benefit. Explain to a health unit director what else the panel may have considered.",
+    "related": "systems",
+    "connection": "Separate certainty in evidence from the policy judgment involved in a recommendation."
   },
   {
     "id": "prisma",
@@ -986,70 +2119,105 @@
     "level": "Further reading",
     "title": "PRISMA 2020 Statement",
     "publisher": "PRISMA Group",
+    "format": "Website",
+    "year": 2021,
     "edition": "PRISMA 2020",
     "url": "https://www.prisma-statement.org/prisma-2020-statement",
     "focus": "Use the checklist and flow diagram to trace study selection. Distinguish reporting completeness from appraisal of the review methods.",
-    "format": "Website",
-    "year": 2021,
     "quick": "Read the opening paragraph and the study selection items 8 and 16 in the PRISMA 2020 checklist.",
     "saq": "Name three counts shown in a PRISMA flow diagram. Explain why a transparent selection process matters.",
-    "oral": "A review used in a policy brief does not explain why many full-text articles were excluded. Explain what you would request from its authors and how the gap affects your advice."
+    "oral": "A review used in a policy brief does not explain why many full-text articles were excluded. Explain what you would request from its authors and how the gap affects your advice.",
+    "related": "systems",
+    "connection": "Check how transparently a review used in a policy brief describes study selection."
   },
   {
-    "id": "kotter",
+    "id": "modelling",
     "subjects": [
-      "management"
+      "methods"
     ],
     "level": "Further reading",
-    "title": "The 8 Steps for Leading Change",
-    "publisher": "Kotter",
-    "edition": "Updated 2026",
-    "url": "https://www.kotterinc.com/methodology/8-steps/",
-    "focus": "Read the change model alongside a recent organizational change. Identify whose support was needed and how early progress was recognized.",
+    "title": "Understanding and Assessing Quantitative Modelling Research",
+    "publisher": "NCCID",
     "format": "Website",
-    "year": 2022,
-    "yearType": "Page published",
-    "quick": "Read the eight step headings under “The Framework”, then the description of the guiding coalition.",
-    "saq": "List the first four steps in Kotter’s change model. Give one example of a short-term win.",
-    "oral": "Two public health units are combining intake teams. Describe how you would engage staff who oppose the change and demonstrate early progress."
+    "kind": "Appraisal guide",
+    "year": 2024,
+    "url": "https://nccid.ca/publications/understanding-and-assessing-quantitative-modelling-research/",
+    "focus": "Use the quick reference to assess the assumptions, uncertainty and local relevance of a model before presenting its conclusions to a decision-maker.",
+    "quick": "Use the Quick Reference Guide on p. 23 to inspect assumptions, uncertainty and relevance to your population.",
+    "quickUrl": "https://nccid.ca/wp-content/uploads/sites/2/2024/04/Understanding-and-Assessing-Quantitative-Modelling-Reasearch_mar2024_nccid.pdf",
+    "saq": "List three features of a modelling study to examine using the NCCID quick reference guide.",
+    "oral": "A regional board receives sharply different forecasts of winter hospital demand. How would you appraise the evidence and explain the uncertainty before allocating services?",
+    "related": "communicable",
+    "connection": "Ask which assumptions limit the usefulness of a model for a local communicable disease decision.",
+    "modes": [
+      "tool"
+    ],
+    "links": [
+      {
+        "name": "Quick reference guide",
+        "url": "https://nccid.ca/wp-content/uploads/sites/2/2024/04/Understanding-and-Assessing-Quantitative-Modelling-Reasearch_mar2024_nccid.pdf"
+      }
+    ]
   },
   {
     "id": "influenza",
     "subjects": [
-      "emergency",
-      "communicable"
+      "emergency"
     ],
     "level": "Further reading",
     "title": "Canadian Pandemic Influenza Preparedness",
     "publisher": "Public Health Agency of Canada",
-    "url": "https://www.canada.ca/en/public-health/services/flu-influenza/canadian-pandemic-influenza-preparedness-planning-guidance-health-sector.html",
-    "focus": "Review the planning assumptions and the roles of different levels of government. Compare them with current local arrangements.",
-    "keywords": "PHAC",
     "format": "Website",
-    "year": 2018,
     "yearType": "Revised",
+    "year": 2018,
+    "url": "https://www.canada.ca/en/public-health/services/flu-influenza/canadian-pandemic-influenza-preparedness-planning-guidance-health-sector.html",
+    "keywords": "PHAC",
+    "focus": "Review the planning assumptions and the roles of different levels of government. Compare them with current local arrangements.",
     "quick": "Read section 1.2 on the purpose of the guidance. Check the notice on the main page about Canada’s new preparedness plan.",
     "quickUrl": "https://www.canada.ca/en/public-health/services/flu-influenza/canadian-pandemic-influenza-preparedness-planning-guidance-health-sector/table-of-contents.html#a1b",
     "saq": "Give three planning assumptions that may differ between a remote community and an urban centre during an influenza pandemic.",
-    "oral": "A remote community is updating its influenza plan. Explain how you would review assumptions with local leaders and reconcile older guidance with the latest provincial and federal plans."
+    "oral": "A remote community is updating its influenza plan. Explain how you would review assumptions with local leaders and reconcile older guidance with the latest provincial and federal plans.",
+    "related": "communicable",
+    "connection": "Use current PHAC advice to check historical assumptions about influenza preparedness."
+  },
+  {
+    "id": "wildfires",
+    "subjects": [
+      "emergency"
+    ],
+    "level": "Further reading",
+    "title": "Wildfires in Canada: Toolkit for Public Health Authorities",
+    "publisher": "Public Health Agency of Canada",
+    "format": "Website",
+    "kind": "Toolkit",
+    "year": 2024,
+    "yearType": "Revision",
+    "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/wildfires-canada-toolkit-public-health-authorities.html",
+    "focus": "Compare immediate smoke advice with longer-term needs for housing, continuity of services and recovery. Identify a group that might need additional support.",
+    "quick": "Choose one action from §3.2 on preparedness and one from §3.4 on recovery. Compare the populations reached.",
+    "saq": "List the four phases of public health action in section 3 of the wildfire toolkit.",
+    "oral": "A community is returning after a prolonged wildfire evacuation. What would you prioritize for equitable recovery and what information would guide your advice?",
+    "related": "environment",
+    "connection": "Combine outdoor air quality information with housing and workplace conditions."
   },
   {
     "id": "newborn",
     "subjects": [
-      "maternal",
-      "systems"
+      "maternal"
     ],
     "level": "Further reading",
     "title": "Newborn Screening Ontario",
     "publisher": "Newborn Screening Ontario",
+    "format": "Website",
+    "yearType": "Pamphlet edition",
+    "year": 2025,
     "url": "https://www.newbornscreening.on.ca/en",
     "focus": "Follow the information available to families from the offer of screening to follow-up. Compare this provincial example with your jurisdiction.",
-    "format": "Website",
-    "year": 2025,
-    "yearType": "Pamphlet edition",
     "quick": "Read the paragraphs on screen-negative and screen-positive results on the first PDF page of the Ontario parent pamphlet.",
     "quickUrl": "https://media-001-ca.cdn.govstack.com/newbornscreening-002-ca/media/kdqjachv/nso-brochure-2025.pdf",
     "saq": "Distinguish a positive screening result from a diagnosis. Name two steps needed to ensure follow-up after a positive screen.",
-    "oral": "A regional review finds longer follow-up times for families in rural areas. Outline how you would investigate the gap and work with families and providers to improve timely access."
+    "oral": "A regional review finds longer follow-up times for families in rural areas. Outline how you would investigate the gap and work with families and providers to improve timely access.",
+    "related": "methods",
+    "connection": "Consider screening benefits, harms and the difference between detection and improved outcomes."
   }
 ]
