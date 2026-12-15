@@ -61,10 +61,7 @@
     "saq": "Identify the roles of NACI, PHAC and provincial or territorial governments in Canadian immunization programs.",
     "oral": "A parent asks why a vaccine recommended nationally is absent from the publicly funded schedule. Explain how recommendations become programs and where you would verify local eligibility.",
     "related": "maternal",
-    "connection": "Find age-specific recommendations and consider barriers to access for children and families.",
-    "modes": [
-      "tool"
-    ]
+    "connection": "Find age-specific recommendations and consider barriers to access for children and families."
   },
   {
     "id": "one-health",
@@ -167,9 +164,6 @@
     "oral": "An Ontario hospital reports an unusual cluster of severe acute respiratory illness of unknown cause with pandemic potential. Several patients need intensive care. Apply Annex 2, explain Canada’s notification responsibilities and distinguish them from a PHEIC determination.",
     "related": "communicable",
     "connection": "Consider why an unusual respiratory cluster might warrant international notification before the cause is known.",
-    "modes": [
-      "tool"
-    ],
     "links": [
       {
         "name": "How Canada implements the IHR",
@@ -240,9 +234,6 @@
     "oral": "A regional analyst wants to publish a community breakdown of survey results. The participating First Nation has questions about access to the data. Walk the analyst through what must be agreed upon before release.",
     "related": "methods",
     "connection": "Discuss First Nations authority over collection, access, use and stewardship of data.",
-    "modes": [
-      "media"
-    ],
     "links": [
       {
         "name": "Optional FNIGC course · Registration fee applies",
@@ -312,10 +303,6 @@
     "oral": "Your health unit proposes online-only booking. Walk the director through an equity impact assessment and recommend changes to prevent loss of access.",
     "related": "systems",
     "connection": "Identify potential unintended effects of a policy before it is adopted.",
-    "modes": [
-      "tool",
-      "media"
-    ],
     "links": [
       {
         "name": "CAMH webinar library · Equity in virtual care and access to services",
@@ -342,9 +329,6 @@
     "oral": "Two neighbouring health units receive reports of illness after a festival. How would you agree on a shared investigation plan and communicate uncertainty to the organizers?",
     "related": "methods",
     "connection": "How a case is defined changes the denominator and the interpretation of associations.",
-    "modes": [
-      "tool"
-    ],
     "links": [
       {
         "name": "Practice case",
@@ -438,10 +422,6 @@
     "oral": "A proposed housing policy could improve health but has limited political support. Brief the board of health on how you would compare it with a more acceptable alternative.",
     "related": "management",
     "connection": "Use implementation criteria to identify who controls the necessary resources.",
-    "modes": [
-      "tool",
-      "media"
-    ],
     "links": [
       {
         "name": "Rapid analysis worksheet · 2022",
@@ -495,9 +475,6 @@
     "oral": "A new board chair asks who can authorize, fund and deliver an expanded prevention program. Use one provincial profile to explain the relationships and identify what you would verify today.",
     "related": "management",
     "connection": "A reporting structure tells you who can authorize a program and who is accountable for its results.",
-    "modes": [
-      "series"
-    ],
     "linksHeading": "Choose a provincial profile",
     "links": [
       {
@@ -554,9 +531,6 @@
     "oral": "Your team wants to use an internal service evaluation to answer a new research question. Explain what you would clarify with the research ethics board and the data custodian before proceeding.",
     "related": "methods",
     "connection": "Examine whether a proposed evaluation is research and whether research ethics review is required.",
-    "modes": [
-      "media"
-    ],
     "links": [
       {
         "name": "TCPS 2 CORE-2022 course · Nine modules, about 4 hours",
@@ -624,10 +598,7 @@
     "saq": "Distinguish inputs, activities, outputs and outcomes. Give one example of each for a school breakfast program.",
     "oral": "A program met its attendance target. Explain to the funder how a logic model could help assess whether it improved food security.",
     "related": "health-promotion",
-    "connection": "Explain how a planned health promotion activity could change a population outcome.",
-    "modes": [
-      "tool"
-    ]
+    "connection": "Explain how a planned health promotion activity could change a population outcome."
   },
   {
     "id": "plan6",
@@ -985,10 +956,7 @@
     "saq": "List the six tobacco control measures in MPOWER.",
     "oral": "A provincial minister wants to focus the tobacco budget on cessation alone. How would you use MPOWER to develop a broader package and assess its reach?",
     "related": "systems",
-    "connection": "Identify which level of government can implement a proposed tobacco control measure.",
-    "modes": [
-      "media"
-    ]
+    "connection": "Identify which level of government can implement a proposed tobacco control measure."
   },
   {
     "id": "safer",
@@ -1009,9 +977,6 @@
     "oral": "Your province is considering expanding alcohol retail hours. Use SAFER to advise the minister on complementary measures, implementation authority and how you would assess effects on different communities.",
     "related": "systems",
     "connection": "Identify which alcohol policy levers are available to municipal, provincial and federal partners.",
-    "modes": [
-      "tool"
-    ],
     "links": [
       {
         "name": "SAFER intervention overview",
@@ -1096,9 +1061,6 @@
     "oral": "Most people interviewed after a suspected foodborne illness report eating eggs. Which Foodbook comparison would you choose, and how would you explain its limits to a local health officer?",
     "related": "methods",
     "connection": "Choose an exposure comparator that matches the geography, wording and recall period of the interviews.",
-    "modes": [
-      "tool"
-    ],
     "links": [
       {
         "name": "Foodbook 2.0 report",
@@ -1144,9 +1106,6 @@
     "oral": "A local coalition finds that people who test positive for hepatitis C often lose contact with services. Use the federal plan to recommend a coordinated response and explain what the national tracker can and cannot tell you.",
     "related": "health-promotion",
     "connection": "Examine how stigma and service design affect access across the four pillars.",
-    "modes": [
-      "tool"
-    ],
     "links": [
       {
         "name": "Explore the federal progress indicators",
@@ -1176,9 +1135,6 @@
     "oral": "A province is considering a publicly funded vaccine for older adults. Use Figure 1 to explain how evidence of benefit, access and delivery constraints would affect your advice.",
     "related": "systems",
     "connection": "Compare the scientific basis of a recommendation with the practical and ethical choices in a publicly funded program.",
-    "modes": [
-      "tool"
-    ],
     "links": [
       {
         "name": "NACI statements and publications",
@@ -1294,10 +1250,6 @@
     "oral": "A school is planning an outdoor sports day during a smoky week. Explain how you would use the AQHI and local guidance to advise the principal and communicate with families.",
     "related": "emergency",
     "connection": "Translate AQHI risk categories into accessible advice during wildfire smoke events.",
-    "modes": [
-      "tool",
-      "media"
-    ],
     "links": [
       {
         "name": "AQHI video series · Start with the 73-second overview",
@@ -1362,9 +1314,6 @@
     "oral": "A municipal council wants to know why a safe water program needs independent oversight. Trace one Walkerton failure and explain the safeguards you would prioritize today.",
     "related": "systems",
     "connection": "Identify how inspection, oversight and notification duties interact in a drinking water system.",
-    "modes": [
-      "series"
-    ],
     "linksHeading": "Parts of the Walkerton report",
     "links": [
       {
@@ -1417,9 +1366,6 @@
     "oral": "The board proposes publishing neighbourhood-level substance use data. Talk your team through the competing values and how residents could influence your recommendation.",
     "related": "health-promotion",
     "connection": "Use a dilemma about equitable access to prevention services for one of the course discussions.",
-    "modes": [
-      "media"
-    ],
     "links": [
       {
         "name": "Introductory webinar recording · 2021",
@@ -1446,9 +1392,6 @@
     "oral": "After a blood safety concern, a provincial minister asks how the system should be accountable to recipients. Use two Krever recommendations to frame your advice.",
     "related": "communicable",
     "connection": "Trace how delays in acting on emerging HIV and hepatitis C evidence affected blood recipients.",
-    "modes": [
-      "series"
-    ],
     "linksHeading": "Volumes of the Krever report",
     "links": [
       {
@@ -1479,10 +1422,7 @@
     "saq": "List three inputs used in the Statistics Canada worked example to calculate age-standardized mortality rates.",
     "oral": "Your region’s crude cancer mortality rate is higher than a neighbouring region’s. How would you assess whether age structure accounts for the difference and present your conclusion?",
     "related": "health-promotion",
-    "connection": "Compare chronic disease mortality across populations with different age structures.",
-    "modes": [
-      "tool"
-    ]
+    "connection": "Compare chronic disease mortality across populations with different age structures."
   },
   {
     "id": "survey",
@@ -1577,9 +1517,6 @@
     "oral": "A school board wants to adopt a sleep program developed elsewhere. How would you appraise its relevance, adapt it locally and judge whether to sustain it?",
     "related": "management",
     "connection": "Use local evidence and organizational capacity together when implementing a program.",
-    "modes": [
-      "tool"
-    ],
     "links": [
       {
         "name": "Health Evidence practice tools",
@@ -1613,10 +1550,6 @@
     "oral": "A district’s absolute hospitalization gap is shrinking while the relative gap is growing. How would you explain both findings to the board and decide where to act?",
     "related": "health-promotion",
     "connection": "Use absolute and relative measures to judge whether a prevention program is narrowing a gap.",
-    "modes": [
-      "tool",
-      "media"
-    ],
     "links": [
       {
         "name": "Why Measuring Health Inequalities Matters · Video and transcript",
@@ -1644,10 +1577,7 @@
     "saq": "State the three Model for Improvement questions and expand PDSA.",
     "oral": "Your clinic wants to reduce waiting times. Propose a small test of change and specify an outcome, a process measure and a balancing measure.",
     "related": "methods",
-    "connection": "Specify a process measure, an outcome measure and a balancing measure before testing a change.",
-    "modes": [
-      "tool"
-    ]
+    "connection": "Specify a process measure, an outcome measure and a balancing measure before testing a change."
   },
   {
     "id": "progressive-discipline",
@@ -1706,10 +1636,7 @@
     "saq": "List the five dimensions of RE-AIM.",
     "oral": "A cessation program works well for participants, yet few clinics offer it. How would you distinguish adoption from reach and recommend a sustainable next step?",
     "related": "health-promotion",
-    "connection": "Distinguish the people reached by a prevention program from the organizations that adopt it.",
-    "modes": [
-      "tool"
-    ]
+    "connection": "Distinguish the people reached by a prevention program from the organizations that adopt it."
   },
   {
     "id": "heatcom",
@@ -1750,10 +1677,7 @@
     "saq": "List three components available in the PHO HIRA framework overview.",
     "oral": "A municipality wants advice on an outdoor festival. How would you use the HIRA process to prioritize concerns and communicate uncertainty to the organizers?",
     "related": "communicable",
-    "connection": "Link mass gathering preparedness to public health services and the local communicable disease team.",
-    "modes": [
-      "tool"
-    ]
+    "connection": "Link mass gathering preparedness to public health services and the local communicable disease team."
   },
   {
     "id": "pandemic",
@@ -1793,10 +1717,7 @@
     "saq": "List five elements of public health emergency preparedness identified in the PHO workbook.",
     "oral": "A flood closes your main office. Which continuity arrangements would you assess first and how would you demonstrate preparedness to the board afterwards?",
     "related": "management",
-    "connection": "Assign responsibility for service continuity and identify evidence that a plan works.",
-    "modes": [
-      "tool"
-    ]
+    "connection": "Assign responsibility for service continuity and identify evidence that a plan works."
   },
   {
     "id": "equitybaby",
@@ -1860,9 +1781,6 @@
     "oral": "Several families miss the 18-month visit in your rural region. How would you use the interactive guide to plan a community nursing partnership and evaluate who it reaches?",
     "related": "environment",
     "connection": "Use the 18-month injury prevention topics to identify changes to the home environment.",
-    "modes": [
-      "tool"
-    ],
     "quickAction": "18-month visit",
     "links": [
       {
@@ -1914,9 +1832,6 @@
     "oral": "A municipality wants to prepare for repeated evacuations. Use the 2023 report to explain how one upstream investment could reduce unequal impacts.",
     "related": "environment",
     "connection": "The 2017 report illustrates how local planning decisions shape population health.",
-    "modes": [
-      "series"
-    ],
     "linksHeading": "Choose an annual report",
     "links": [
       {
@@ -2149,9 +2064,6 @@
     "oral": "A regional board receives sharply different forecasts of winter hospital demand. How would you appraise the evidence and explain the uncertainty before allocating services?",
     "related": "communicable",
     "connection": "Ask which assumptions limit the usefulness of a model for a local communicable disease decision.",
-    "modes": [
-      "tool"
-    ],
     "links": [
       {
         "name": "Quick reference guide",

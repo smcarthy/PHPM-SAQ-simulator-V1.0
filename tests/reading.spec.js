@@ -187,8 +187,8 @@ test('revised help, citations and both forms of practice are available for each 
   await page.locator('#help').click();
   const guide = page.getByRole('dialog');
   await expect(guide).toHaveAccessibleName('Getting the most out of the Reading Room');
-  await expect(guide.locator('h3')).toHaveCount(4);
-  await expect(guide).toContainText('Series & Historical Inquiries');
+  await expect(guide.locator('h3')).toHaveCount(3);
+  await expect(guide).toContainText('interactive tools, videos');
   await expect(guide).toContainText('Each resource has one primary subject');
   await expect(guide).toContainText('The goal is familiarity, not yet memorization.');
   await expect(guide.getByRole('link', { name: 'Public Health News' })).toHaveAttribute('href',
@@ -282,30 +282,31 @@ test('returning readers see the matching cards even with the previous assets cac
   expect(errors).toEqual([]);
 });
 
-test('study options filter existing cards and combine with subject, level, saved and search', async ({ page }) => {
+test('a single search row finds courses, series and inquiries with level, subject and saved filters', async ({ page }) => {
   await page.goto('/reading.html');
-  const modes = page.locator('#modes button');
-  await expect(modes.locator('span')).toHaveText(['All formats', 'Try a tool', 'Watch & learn', 'Series & Historical Inquiries']);
-  await expect(modes.locator('small')).toHaveText(['88', '20', '8', '4']);
+  await expect(page.locator('#count')).toHaveText('88');
+  await expect(page.locator('#modes, [data-mode]')).toHaveCount(0);
+  await expect(page.getByRole('button', { name: /All formats|Try a tool|Watch & learn|Series & Historical Inquiries/i })).toHaveCount(0);
+  const search = page.getByRole('searchbox');
   for (const [level, total] of [['Essential', 30], ['Recommended', 45], ['Further reading', 13]]) {
     await page.locator('#level').selectOption(level);
     await expect(page.locator('#count')).toHaveText(String(total));
   }
   await page.locator('#clear').click();
-  await modes.nth(3).click();
-  await expect(page.locator('#count')).toHaveText('4');
-  await expect(page.locator('article .expand')).toHaveText(Array(4).fill('Study guide'));
+  await search.fill('CPHO');
   const reports = page.locator('[data-key="built"]');
   await reports.locator('.expand').click();
   await expect(reports.locator('.companions a')).toHaveCount(11);
   await expect(reports.locator('.priority')).toContainText('all Essential and Recommended readings');
+  await search.fill('Walkerton');
+  await expect(page.locator('[data-key="walk"] .expand')).toHaveText('Study guide');
   await page.locator('[data-id="systems"]').click();
-  await expect(page.locator('article')).toHaveCount(2);
-  await expect(page.locator('article').first()).toHaveAttribute('data-key', 'profiles');
+  await search.fill('Profiles of Public Health Systems');
+  await expect(page.locator('article')).toHaveAttribute('data-key', 'profiles');
   await page.locator('#level').selectOption('Recommended');
+  await search.fill('Krever');
   await expect(page.locator('article')).toHaveAttribute('data-key', 'krever');
-  await modes.nth(2).click();
-  await page.getByRole('searchbox').fill('NCCHPP ethics');
+  await search.fill('NCCHPP ethics');
   const course = page.locator('[data-key="ethics"]');
   await expect(course.getByRole('link', { name: 'Webinar' })).toHaveAttribute('href', /ccnpps-ncchpp\.ca\/webinar-/);
   await course.locator('.save').click();
@@ -314,13 +315,13 @@ test('study options filter existing cards and combine with subject, level, saved
   await page.locator('#clear').click();
   await expect(page.locator('#count')).toHaveText('88');
   await expect(page.locator('#saved-count')).toHaveText('1');
-  await expect(modes.first()).toHaveAttribute('aria-pressed', 'true');
+  await expect(search).toHaveValue('');
 });
 
 test('each exercise gives feedback, resets and leaves both study questions available', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   await page.goto('/reading.html');
-  await page.locator('[data-mode="tool"]').click();
+  await expect(page.locator('article')).toHaveCount(9);
   while (await page.locator('#more').isVisible()) await page.locator('#more').click();
   await expect(page.locator('.jump')).toHaveCount(4);
   for (const [id, correct] of Object.entries({ ihr: [0, 1], naci: [1], foodbook: [2], safer: [0, 2] })) {

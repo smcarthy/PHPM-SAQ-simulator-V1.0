@@ -6,7 +6,6 @@ const levels = Array.from(byId('level').options).slice(1).map(option => option.v
 const list = byId('readings');
 const drawer = byId('browse');
 const savedFilter = byId('saved');
-const modeButtons = Array.from(byId('modes').children);
 const pageSize = 9;
 // Use the script's cache key for the matching guide data, even under a GitHub Pages subpath.
 const collectionUrl = 'content/reading.json' + new URL(document.currentScript.src).search;
@@ -14,7 +13,6 @@ const storageKey = 'phpm.reading.saved.v1';
 
 // 'all' is the first Applied subject, distinct from browsing the entire collection.
 let selected = 'entire';
-let mode = 'any';
 let readings = [];
 let matches = [];
 let saved = new Set();
@@ -97,8 +95,6 @@ function isReading(book) {
     (book.links === undefined || (Array.isArray(book.links) &&
       book.links.every(link => link && hasText(link.name) && isSource(link.url)))) &&
     (book.exercise === undefined || validExercise(book.exercise)) &&
-    (book.modes === undefined || (Array.isArray(book.modes) &&
-      book.modes.every(key => ['tool', 'media', 'series'].includes(key)))) &&
     ['PDF', 'Website'].includes(book.format) && (Number.isInteger(book.year) || hasText(book.dateLabel)) &&
     (book.rotation === undefined || Object.hasOwn(TOPIC_META, book.rotation)) &&
     levels.includes(book.level) && Array.isArray(book.subjects) && book.subjects.length === 1 &&
@@ -248,20 +244,12 @@ function showMatches(amount = pageSize) {
   const query = normalize(byId('query').value.trim());
   const words = query.split(/\s+/);
   const savedOnly = savedFilter.getAttribute('aria-pressed') === 'true';
-  const filtered = selected !== 'entire' || mode !== 'any' || savedOnly || level || query;
-  const base = readings.filter(book =>
+  const filtered = selected !== 'entire' || savedOnly || level || query;
+  matches = readings.filter(book =>
     (selected === 'entire' || book.subjects[0] === selected) &&
     (!level || book.level === level) && (!savedOnly || saved.has(book.id)) &&
     words.every(word => word.length === 2 ? book.searchText.split(/\W+/).includes(word) : book.searchText.includes(word))
   );
-  // Format counts show what each button would return under the other active filters.
-  for (const button of modeButtons) {
-    const key = button.dataset.mode;
-    const result = key === 'any' ? base : base.filter(book => book.modes?.includes(key));
-    button.setAttribute('aria-pressed', key === mode);
-    button.querySelector('small').textContent = result.length;
-    if (key === mode) matches = result;
-  }
   byId('clear').hidden = !filtered;
   byId('count').textContent = matches.length;
   byId('count').setAttribute('aria-label', matches.length + (matches.length === 1 ? ' reading' : ' readings'));
@@ -346,7 +334,7 @@ async function loadCollection() {
   readBookmarks();
   updateSavedCount();
   buildSubjects();
-  document.querySelector('aside').hidden = byId('filters').hidden = byId('modes').hidden = savedFilter.hidden = false;
+  document.querySelector('aside').hidden = byId('filters').hidden = savedFilter.hidden = false;
   showMatches();
 }
 
@@ -354,12 +342,6 @@ byId('help').hidden = false;
 byId('help').addEventListener('click', () => byId('guide').showModal());
 byId('query').addEventListener('input', () => showMatches());
 byId('level').addEventListener('change', () => showMatches());
-for (const button of modeButtons) {
-  button.addEventListener('click', () => {
-    mode = button.dataset.mode;
-    showMatches();
-  });
-}
 savedFilter.addEventListener('click', () => {
   savedFilter.setAttribute('aria-pressed', savedFilter.getAttribute('aria-pressed') !== 'true');
   updateSavedCount();
@@ -367,7 +349,6 @@ savedFilter.addEventListener('click', () => {
 });
 byId('clear').addEventListener('click', () => {
   byId('level').value = byId('query').value = '';
-  mode = 'any';
   savedFilter.setAttribute('aria-pressed', 'false');
   updateSavedCount();
   chooseSubject('entire');
